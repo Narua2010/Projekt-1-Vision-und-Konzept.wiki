@@ -1,0 +1,1 @@
+Das Projekt 1 - Vision und Konzept des Master Medieninformation Schwerpunkt Weaving the Web, befasst sich mit dem Lucas Cranach Archiv. Unter [Projekt Infos - Can't touch this](https://th-koeln.github.io/mi-master-wtw/projektthemen/2020-ws-project-1/index/) finden sich das initialen Projektdaten.
