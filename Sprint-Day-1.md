@@ -4,7 +4,9 @@
 
 #### Tooling
 
-Für den ersten Teil des Design Sprints wurden verschiedene Entscheidungen hinsichtlich der zu verwendeten Tools für das Remote-Arbeiten getroffen. Die Kommunikation (Text und Voice) findet dabei über Discord statt. Miro wird verwendet für die kollaborative Erstellung der in den Design Sprints zu entwerfenden Artefakte (Maps, Storyboards etc.). Die Projektorganisation soll - wenn sinnvoll - über GitHub Projekts geregelt und die Dokumentation wird via GitHub Repo und dessen Wiki abgebildet.
+Für den ersten Teil des Design Sprints wurden verschiedene Entscheidungen hinsichtlich der zu verwendeten Tools für das Remote-Arbeiten getroffen. Die Kommunikation (Text und Voice) findet dabei über **Discord** statt. **Miro** wird verwendet für die kollaborative Erstellung der in den Design Sprints zu entwerfenden Artefakte (Maps, Storyboards etc.). Die Projektorganisation soll - wenn sinnvoll - über GitHub Projekts geregelt und die Dokumentation wird via GitHub Repo und dessen Wiki abgebildet.
+
+<!-- Pascal: Links zu einzelnen Ausarbeitungen können im Laufe des Prozesses noch folgen -->
 
 #### Welche Personen sollen interviewt werden?
 
