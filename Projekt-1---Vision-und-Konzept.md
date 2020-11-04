@@ -1,0 +1,1 @@
+> Das Projekt 1 - Vision und Konzept des Master Medieninformation Schwerpunkt Weaving the Web, befasst sich mit dem Lucas Cranach Archiv.
