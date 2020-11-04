@@ -1,7 +1,29 @@
-Zusammenfassung der im ersten Design Sprint entworfenen Artefakte
+## Day 1
 
-## Day 1 - Montag
+### Part 1 - 4.11.2020 - 11-13 Uhr
 
-### Part 1 - 4.11.2020
+#### Tooling
+
+Für den ersten Teil des Design Sprints wurden verschiedene Entscheidungen hinsichtlich der zu verwendeten Tools für das Remote-Arbeiten getroffen. Die Kommunikation (Text und Voice) findet dabei über Discord statt. Miro wird verwendet für die kollaborative Erstellung der in den Design Sprints zu entwerfenden Artefakte (Maps, Storyboards etc.). Die Projektorganisation soll - wenn sinnvoll - über GitHub Projekts geregelt und die Dokumentation wird via GitHub Repo und dessen Wiki abgebildet.
+
+#### Welche Personen sollen interviewt werden?
+
+Die zu befragenden Personen differenzieren sich zwischen _Experten_ und _Kunstinteressierten_. Identifiziert wurden dabei:
+
+* Prof. Christian Noss (Experte - ProjectOwner)
+* Gunnar Heydenreich (Experte - Lucas Cranach Archiv)
+* Vertreter des Kunstpalasts Düsseldorf (Experte - Kurator?)
+* Absolventin der Kunstwissenschaften (Expertin Kunst / Kunstinteressierte)
+* Informatiker (Kunstinteressiert)
+
+<!-- Pascal: Anna baut Kontakt zu den beiden unteren Personen auf -->
+
+Demnach werden 4-6 Interviews angestrebt.
+
+#### Interviewfragen
+
+Ggf. sollten sich die Fragen je nach Typ (Experte / Interessierte) unterscheiden.
 
 ...
+
+
