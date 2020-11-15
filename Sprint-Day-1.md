@@ -1,5 +1,16 @@
 [Projektboard zu Sprint Day 1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/1)
 
+## Ziele für Tag 1
+
+- [x] Tooling, Orga und Rollen auswählen sowie zuweisen
+- [ ] Longterm Ziel festgelegt haben (siehe [Issue #2](../../issues/2))
+- [ ] verschiedene Nutzer Journey entwerfen
+- [ ] Interviewfragen konzipieren und ordnen (siehe [Issue #1](../../issues/1))
+- [ ] Experten ermitteln und kontaktieren (siehe Miro Board)
+- [ ] Experten befragen
+- [ ] aus Informationen _How Might We's_ entwerden
+- [ ] Auswahl eines Ziels
+
 ## Teil 1 - 4.11. | 11-13 Uhr
 
 ### Tooling
@@ -17,6 +28,8 @@ Die zu befragenden Personen differenzieren sich zwischen _Experten_ und _Kunstin
 * Vertreter des Kunstpalasts Düsseldorf (Experte - Kurator?)
 * Absolventin der Kunstwissenschaften (Expertin Kunst / Kunstinteressierte)
 * Informatiker (Kunstinteressiert)
+* [Dominik Deimel](https://github.com/Dominikdeimel) (Experte aus LCA Projekt)
+* [Anja Bertels](https://github.com/AnleAnja) (Expertin aus LCA Projekt)
 
 <!-- Pascal: Anna baut Kontakt zu den beiden unteren Personen auf -->
 
@@ -33,3 +46,21 @@ Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vis
 ...
 
 
+---
+
+## Teil 3 - 9.12. | 11-13 Uhr
+
+...
+
+
+---
+
+## Teil 4 - 16.12. | 11-13 Uhr
+
+...
+
+---
+
+## Teil 5 - 6.1.21 | 11-13 Uhr
+
+...
