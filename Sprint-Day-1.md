@@ -4,9 +4,10 @@
 
 - [x] Tooling, Orga und Rollen auswählen sowie zuweisen
 - [ ] Longterm Ziel festgelegt haben (siehe [Issue #2](../../issues/2))
+- [ ] Longterm Ziel festgelegt haben (siehe [Issue #2](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/2))
 - [ ] verschiedene Nutzer Journey entwerfen
 - [ ] Interviewfragen konzipieren und ordnen (siehe [Issue #1](../../issues/1))
-[ ] Interviewfragen konzipieren und ordnen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1))
+- [ ] Interviewfragen konzipieren und ordnen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1))
 - [ ] Experten ermitteln und kontaktieren (siehe Miro Board)
 - [ ] Experten befragen
 - [ ] aus Informationen _How Might We's_ entwerden
