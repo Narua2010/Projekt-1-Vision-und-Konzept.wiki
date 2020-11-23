@@ -8,7 +8,7 @@
 - [ ] Interviewfragen konzipieren und ordnen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1))
 - [ ] Experten ermitteln und kontaktieren (siehe Miro Board)
 - [ ] Experten befragen
-- [ ] aus Informationen _How Might We's_ entwerden
+- [ ] aus Informationen _How Might We's_ entwerfen
 - [ ] Auswahl eines Ziels
 
 ## Teil 1 - 4.11. | 11-13 Uhr
