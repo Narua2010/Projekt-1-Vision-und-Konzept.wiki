@@ -39,6 +39,13 @@ Demnach werden 4-6 Interviews angestrebt.
 
 Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) gesammelt.
 
+
+### Interviews & Zusammenfassung
+
+* Interview mit Anja Bertels [Zusammenfassung](.), [Aufzeichnung](https://th-koeln.sciebo.de/s/N4Pr3nKGsVp6EOz) Passwort im Discord
+* Interview mit Olga und Igor Gorodinski [Ideensammlung-und-Interview-22.11.2020](./Ideensammlung-und-Interview-22.11.2020.md)
+
+
 ---
 
 ## Teil 2 - 25.11. | 11-13 Uhr
