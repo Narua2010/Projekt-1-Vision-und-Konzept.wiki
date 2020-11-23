@@ -43,7 +43,7 @@ Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vis
 ### Interviews & Zusammenfassung
 
 * Interview mit Anja Bertels [Zusammenfassung](.), [Aufzeichnung](https://th-koeln.sciebo.de/s/N4Pr3nKGsVp6EOz) Passwort im Discord
-* Interview mit Olga und Igor Gorodinski [Ideensammlung-und-Interview-22.11.2020](./Ideensammlung-und-Interview-22.11.2020.md)
+* Interview mit Olga und Igor Gorodinski [Ideensammlung-und-Interview-22.11.2020](./Ideensammlung-und-Interview-22.11.2020)
 
 
 ---
