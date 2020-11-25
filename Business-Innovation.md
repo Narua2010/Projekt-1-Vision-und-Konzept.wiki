@@ -32,6 +32,48 @@
    * seriös und spannend
    * zugänglich für alle
      * Barrierefrei
-   
 
- 
+**Angebote**
+* Welche Kombination von Produkten und Dienstleistungen bieten wir unseren Zielgruppen an ? 
+   * Wissen 
+   * Kunst 
+   * neue Erfahrungen im digitalen Raum
+
+**Ressourcen** 
+ * Welche internen Ressourcen müssen wir zur Verfügung stellen , um unsere Angebote zu erstellen und liefern ? 
+   * Webservers 
+   * Datenbak mit den Artefakten 
+   * VR Hardware und Anwendungen
+
+**Prozesse** 
+* Welche internen Prozess müssen wir zur Verfügung stellen , um unsere Angebote zu erstellen und liefern ?
+     
+**Partner**
+* Wer sind unsere externen partner , um unsere Angebot zu erstellen ? 
+  * Cranach Archiv Düsseldorf
+
+**Betrieb** 
+* Wer sind unsere externen partner , um unsere Angebot zu liefern ?
+
+**Ausgaben** 
+
+*Investitionen* 
+
+* Wie viel Geld müssen wir ausgeben , bevor wir verdienen ? 
+  * Geld für Entwicklung
+  * Geld für Experten , Designer
+  * Geld für Ausstattung 
+
+*Betriebkosten* 
+
+* Wie viel Geld müssen wir ausgeben , um die Angebote zu erstellen und zu liefern ? 
+  * Bereitstellung/ Hosting
+  * Geld für Hardware, Bandbreiten und Supports
+  * PR
+
+*Preisgestaltung*
+* Wie viel , wann und wie oft berechnen wir etwas unseren Kunden ? 
+  * Kann man dies kostenlos für alle anbieten?
+    * bevorzugt ja!
+  * Kann man Sponsoren haben?
+    * TH? Kunstpalast? Öffentliche Gelder?
