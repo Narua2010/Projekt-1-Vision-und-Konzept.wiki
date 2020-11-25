@@ -7,7 +7,7 @@
    * Ansprechpartner CICS Institut für Restaurierungs- und Konservierungswissenschaft Technische Hochschule Köln: Gunnar Heydenreich
    * PO(Th-Koeln): Prof. Noss
 **Nutzer**
-  * wer macht von unserem Angebot Gebrauch ? 
-    * Kunstinteressierte
+* wer macht von unserem Angebot Gebrauch ? 
+   * Kunstinteressierte
 
  
