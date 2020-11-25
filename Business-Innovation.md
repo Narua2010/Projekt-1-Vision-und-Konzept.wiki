@@ -47,20 +47,16 @@
 
 **Prozesse** 
 * Welche internen Prozess müssen wir zur Verfügung stellen , um unsere Angebote zu erstellen und liefern ?
-   *  
-   *
-
+     
 **Partner**
 * Wer sind unsere externen partner , um unsere Angebot zu erstellen ? 
   * Cranach Archiv Düsseldorf
 
 **Betrieb** 
 * Wer sind unsere externen partner , um unsere Angebot zu liefern ?
-  *
-  * 
 
 **Ausgaben** 
-** Investitionen 
+**Investitionen 
  * Wie viel Geld müssen wir ausgeben , bevor wir verdienen ? 
   * Geld für Entwicklung
   * Geld für Experten , Designer
