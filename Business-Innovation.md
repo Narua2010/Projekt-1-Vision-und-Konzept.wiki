@@ -64,4 +64,16 @@
   * Geld für Experten , Designer
   * Geld für Ausstattung 
 
- 
+*Betriebkosten* 
+
+* Wie viel Geld müssen wir ausgeben , um die Angebote zu erstellen und zu liefern ? 
+  * Bereitstellung/ Hosting
+  * Geld für Hardware, Bandbreiten und Supports
+  * PR
+
+*Preisgestaltung*
+* Wie viel , wann und wie oft berechnen wir etwas unseren Kunden ? 
+  * Kann man dies kostenlos für alle anbieten?
+    * bevorzugt ja!
+  * Kann man Sponsoren haben?
+    * TH? Kunstpalast? Öffentliche Gelder?
