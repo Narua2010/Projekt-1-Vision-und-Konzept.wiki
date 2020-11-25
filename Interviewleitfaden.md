@@ -1,4 +1,4 @@
-Todo: Fragen sind zu strukturieren aus den Prios vom Miro Board.
+## Übersicht aller Fragen aus Issue
 
 **Kunden & Nutzer**
 
@@ -34,7 +34,7 @@ Todo: Fragen sind zu strukturieren aus den Prios vom Miro Board.
 * Wird das Archive primär über den Browser besucht? Oder soll eine Art Desktopanwendung geben die darauf zugreift?
 
 
-**Leitfaden von Valeria**
+## Leitfaden von Valeria
 
 * Allgemeine Fragen:
     * Wie alt sind Sie?
