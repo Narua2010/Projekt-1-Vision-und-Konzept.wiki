@@ -9,5 +9,20 @@
 **Nutzer**
 * wer macht von unserem Angebot Gebrauch ? 
    * Kunstinteressierte
+   * Studenten/innen der Kunstgeschichte
+   * Kunstwissenschaftler
+   * Maler 
+   * Bühnenbildner o.ä.
+   * Restauratoren
+   * Geist Wissenschaftler
+**Kanäle**
+* Über welche Kanäle erreichen wir unsere Zielgruppe ?
+   * Internetseite
+   * Werbung in Flughafen , DB, Flixbus
+   * Fernsehen 
+   * App 
+   * soziale netzwerk wie Facebook , instagram , whatsApp
+   * Integrieren für Suchmaschinen
+   
 
  
