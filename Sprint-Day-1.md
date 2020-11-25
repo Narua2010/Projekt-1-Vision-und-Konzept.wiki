@@ -51,10 +51,10 @@ ToDos
 
 * Interviews durchführen
     * 2.12. Prof. Heydenreich (Shabnam, Valeria und Anna)?
-    * Dominik Deimel (Pascal und Javad)?
+    * Herr Görres ()?
     * Prof. Noss ()?
 
-Für den zweiten Teil des 1. Sprinttages statt die konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](../Interviewleitfaden). Als nächsten steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lassen, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss und Herrn Prof. Heydenreich zu beschränken (in Ordnung?).
+Für den zweiten Teil des 1. Sprinttages statt die konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächsten steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lassen, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Heern Görres zu beschränken (in Ordnung?).
 
 ### HMW-Fragen erstellen und clustern
 
