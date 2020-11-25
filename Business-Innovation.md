@@ -56,8 +56,10 @@
 * Wer sind unsere externen partner , um unsere Angebot zu liefern ?
 
 **Ausgaben** 
+
 *Investitionen* 
- * Wie viel Geld müssen wir ausgeben , bevor wir verdienen ? 
+
+* Wie viel Geld müssen wir ausgeben , bevor wir verdienen ? 
   * Geld für Entwicklung
   * Geld für Experten , Designer
   * Geld für Ausstattung 
