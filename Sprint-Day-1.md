@@ -50,7 +50,13 @@ Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vis
 
 ## Teil 2 - 25.11. | 11-13 Uhr
 
-...
+ToDos
+
+* Interviewleitfaden erstellen siehe [Issue #3](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/3)
+* Interviews durchführen
+ * 2.12. Prof. Heydenreich (Shabnam und Valeria)?
+ * Dominik Deimel (Pascal und Javad)?
+ * Prof. Noss ()?
 
 
 ---
