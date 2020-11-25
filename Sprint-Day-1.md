@@ -55,7 +55,7 @@ ToDos
 * Interviewleitfaden erstellen siehe [Issue #4](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/4)
 * Interview Anja Bertels zusammenfassen
 * Interviews durchführen
-    * 2.12. Prof. Heydenreich (Shabnam und Valeria)?
+    * 2.12. Prof. Heydenreich (Shabnam, Valeria und Anna)?
     * Dominik Deimel (Pascal und Javad)?
     * Prof. Noss ()?
 
