@@ -1,4 +1,4 @@
-Anja ist Expertin des LCA insoweit, dass Sie im Rahmen des Studiums ein vorangegangenes Projekt I und II bereits entwickelt hat. Sie kann Einblicke nicht nur inhatlich sondern insbesondere auch technisch geben.
+Anja ist Expertin des LCA insoweit, dass Sie im Rahmen des Studiums am vorangegangenes Projekt I und II entwickelt hat. Sie kann Einblicke nicht nur inhatlich sondern insbesondere auch technisch geben.
 
 
 * Wie alt bist Du?
