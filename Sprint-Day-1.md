@@ -52,7 +52,7 @@ Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vis
 
 ToDos
 
-* Interviewleitfaden erstellen siehe [Issue #3](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/3)
+* Interviewleitfaden erstellen siehe [Issue #4](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/4)
 * Interviews durchführen
  * 2.12. Prof. Heydenreich (Shabnam und Valeria)?
  * Dominik Deimel (Pascal und Javad)?
