@@ -1,5 +1,13 @@
 [Projektboard zu Sprint Day 1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/1)
 
+## Zwischenstand mögliche Ideen
+
+* Bild-Slider der zu einem Artefakt die verschiedenen Darstellungen anzeigt und vergleichbar macht. (z.B. https://quasar.dev/vue-components/splitter#Fun-examples)
+* Die Schaffung eines Artefakts fand häufig an vielen verschiedenen Orten statt. Aus den GPS Koordinaten könnte eine virtuelle Reise der Entstehung entwickelt werden.
+* Symbolen aus dem Christentum als Elemente in den Bildern rausnehmen und nach diesen wenn möglich Filtern oder sich gezielt dazu Kunstwerke anzeigen lassen.
+* Darstellung von Blumen und Pflanzen in den Kunstwerken von Cranach. Interaktive Gestaltung indem man einen Punkt wählt und diesen in den Gemälden sucht und dazu Hintergründe bekommen.
+* Audio Dateien zu Kunstwerken hinzufügen. So das sich der Blick auf das Kunstwerk konzentriert und BetrachterInnen alle Informationen im Hintergrund bekommen ohne einen Informationstext lesen zu müssen.
+
 ## Ziele für Tag 1
 
 - [x] Tooling, Orga und Rollen auswählen sowie zuweisen
@@ -61,13 +69,6 @@ ToDos
 
 Für den zweiten Teil des 1. Sprinttages statt die konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](../Interviewleitfaden). Als nächsten steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lassen, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss und Herrn Prof. Heydenreich zu beschränken (in Ordnung?).
 
-### Zwischenstand mögliche Ideen
-
-* Bild-Slider der zu einem Artefakt die verschiedenen Darstellungen anzeigt und vergleichbar macht. (z.B. https://quasar.dev/vue-components/splitter#Fun-examples)
-* Die Schaffung eines Artefakts fand häufig an vielen verschiedenen Orten statt. Aus den GPS Koordinaten könnte eine virtuelle Reise der Entstehung entwickelt werden.
-* Symbolen aus dem Christentum als Elemente in den Bildern rausnehmen und nach diesen wenn möglich Filtern oder sich gezielt dazu Kunstwerke anzeigen lassen.
-* Darstellung von Blumen und Pflanzen in den Kunstwerken von Cranach. Interaktive Gestaltung indem man einen Punkt wählt und diesen in den Gemälden sucht und dazu Hintergründe bekommen.
-* Audio Dateien zu Kunstwerken hinzufügen. So das sich der Blick auf das Kunstwerk konzentriert und BetrachterInnen alle Informationen im Hintergrund bekommen ohne einen Informationstext lesen zu müssen.
 
 ### HMW-Fragen erstellen und clustern
 
