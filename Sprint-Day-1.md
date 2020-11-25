@@ -68,6 +68,7 @@ Für den zweiten Teil des 1. Sprinttages statt die konkretisierung eines strukti
 * Symbolen aus dem Christentum als Elemente in den Bildern rausnehmen und nach diesen wenn möglich Filtern oder sich gezielt dazu Kunstwerke anzeigen lassen.
 * Darstellung von Blumen und Pflanzen in den Kunstwerken von Cranach. Interaktive Gestaltung indem man einen Punkt wählt und diesen in den Gemälden sucht und dazu Hintergründe bekommen.
 * Audio Dateien zu Kunstwerken hinzufügen. So das sich der Blick auf das Kunstwerk konzentriert und BetrachterInnen alle Informationen im Hintergrund bekommen ohne einen Informationstext lesen zu müssen.
+* Integration von Metainformationen in das Artefakt.
 
 ### HMW-Fragen erstellen und clustern
 
