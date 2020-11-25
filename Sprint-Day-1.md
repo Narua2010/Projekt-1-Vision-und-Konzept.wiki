@@ -53,10 +53,11 @@ Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vis
 ToDos
 
 * Interviewleitfaden erstellen siehe [Issue #4](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/4)
+* Interview Anja Bertels zusammenfassen
 * Interviews durchführen
- * 2.12. Prof. Heydenreich (Shabnam und Valeria)?
- * Dominik Deimel (Pascal und Javad)?
- * Prof. Noss ()?
+    * 2.12. Prof. Heydenreich (Shabnam und Valeria)?
+    * Dominik Deimel (Pascal und Javad)?
+    * Prof. Noss ()?
 
 Für den zweiten Teil des 1. Sprinttages statt die konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](../Interviewleitfaden). Als nächsten steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lassen, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss und Herrn Prof. Heydenreich zu beschränken (in Ordnung?).
 
