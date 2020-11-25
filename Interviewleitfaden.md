@@ -114,3 +114,30 @@
     * Was versprechen sich die Interviewten kurzfristig von dem Projekt?
     * Und langfristig?
     * Welche Zielgruppe kommen Ihrer Meinung nach in Betracht (z.B. verschiedenen Erfahrungen und Informationen über Kunst, Jungendliche die sich für Kunst interessieren, andere Künstler)?
+
+## Leitfaden für Noss
+
+* Allgemeine Fragen:
+    * Was ist Ihre Rolle in diesem Projekt? (Projekt Owner)
+    * Wie oft suchen sie nach künstlerischen Artefakten im Netz?
+    * Was können Sie zu den relevanten Artefakten erzählen? Sind Sie damit vertraut?
+    * Fallen Ihnen weitere mögliche Darstellungen/Artefakte ein, die für das Archive in Frage kommen?
+    * Was waren Ihres Erachtens nach Probleme des Projekts? Gibt es Punkte auf die wir als (zweite) Projektgruppe zum Thema Cranach achten sollten?
+
+* Konzept:
+    * Die Darstellung welcher Inhalte interessiert Sie am meisten wenn Sie diese Anwendung in Anspruch nehmen würden? (z.B. Texte zu den Kunstwerken, die Kunstwerke selber oder Schichtaufnahmen)
+    * Wie stellen sich die Interviewpartner die Darstellung vor? - Ggf. Diskussion? Vorschläge und Gegenvorschläge? Was ist möglich?
+    * Wäre Partizipation in einer raffinierten Darstellung gewünscht?
+    * Wie kann die Darstellung für Menschen mit Behinderung aussehen? Zum Beispiel für Menschen mit Sehbehinderung?
+
+* Technisches:
+    * Welche technische Hardware steht Ihnen zur Verfügung wenn Sie im Internet künstlerische Artefakte ansehen?
+    * Welchen Browser benutzen Sie wenn Sie im Web surfen?
+    * Wird das Archive primär über den Browser besucht? Oder soll eine Art Desktopanwendung geben die darauf zugreift? Welche Form würden Sie bevorzugen?
+
+* Erwartungen
+    * Welche Erkenntnisse erwarten Sie sich aus einer raffinierten Darstellung erschließen zu können, die physisch nicht möglich wäre?
+    * Was versprechen sich die Interviewten kurzfristig von dem Projekt?
+    * Und langfristig?
+    * Welche Zielgruppe kommen Ihrer Meinung nach in Betracht (z.B. verschiedenen Erfahrungen und Informationen über Kunst, Jungendliche die sich für Kunst interessieren, andere Künstler)? Haben Sie eine Gruppe auf welche wir uns spezialeren sollten?
+
