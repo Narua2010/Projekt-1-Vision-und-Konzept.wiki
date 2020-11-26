@@ -50,9 +50,9 @@ Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vis
 ToDos
 
 * Interviews durchführen
-    * 2.12. Prof. Heydenreich (Shabnam, Valeria und Anna)?
-    * Herr Görres ()?
-    * Prof. Noss ()?
+    * Prof. Heydenreich | Wann: 2.12. 15 Uhr | Wer: Shabnam, Valeria und Anna
+    * Herr Görres | Wann: | Wer: ?
+    * Prof. Noss | Wann: 2.12. 8:30 | Wer: ?
 
 Für den zweiten Teil des 1. Sprinttages statt die konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächsten steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lassen, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Heern Görres zu beschränken (in Ordnung?).
 
@@ -60,6 +60,7 @@ Für den zweiten Teil des 1. Sprinttages statt die konkretisierung eines strukti
 
 ### Vorbereitung für Teil 3
 
+* ggf. bereits für Idee entschieden haben
 * Mapping
 * Sprint Questions
 * Long-Term Goal
