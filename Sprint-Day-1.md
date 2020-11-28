@@ -1,17 +1,17 @@
 [Projektboard zu Sprint Day 1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/1)
 
-## Ziele für Tag 1
+## Ziele/Deliverables für Sprint Tag 1
 
 - [x] Tooling, Orga und Rollen auswählen sowie zuweisen
+- [ ] Interviewfragen konzipieren und ordnen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1))
+- [ ] Interviewpartner ermitteln und kontaktieren (siehe Miro Board)
+- [ ] Interviewpartner befragen
 - [ ] [Ideensammeln](./Ideensammlung)
-- [ ] Ideen auswählen
+- [ ] Ideen auswählen / Gruppen bilden
+- [ ] aus Informationen _How Might We's_ entwerfen
 - [ ] Longterm Ziel festgelegt haben (siehe [Issue #2](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/2))
 - [ ] verschiedene Nutzer Journey entwerfen
-- [ ] Interviewfragen konzipieren und ordnen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1))
-- [ ] Experten ermitteln und kontaktieren (siehe Miro Board)
-- [ ] Experten befragen
-- [ ] aus Informationen _How Might We's_ entwerfen
-- [ ] Auswahl eines Ziels
+
 
 ## Teil 1 - 4.11. | 11-13 Uhr
 
@@ -23,13 +23,13 @@ Für den ersten Teil des Design Sprints wurden verschiedene Entscheidungen hinsi
 
 Die zu befragenden Personen differenzieren sich zwischen _Experten_ und _Kunstinteressierten_. Identifiziert wurden dabei:
 
-* Prof. Christian Noss (Experte - ProjectOwner)
-* Gunnar Heydenreich (Experte - Lucas Cranach Archiv)
+* Herr Prof. Christian Noss (Experte - ProjectOwner)
+* Herr Prof. Dr. Gunnar Heydenreich (Experte - Lucas Cranach Archiv)
 * Vertreter des Kunstpalasts Düsseldorf (Experte - Kurator?)
+* Herr Daniel Görres (Experte in Kunstgeschichte und Lucas Cranach)
 * Absolventin der Kunstwissenschaften (Expertin Kunst / Kunstinteressierte)
 * Informatiker (Kunstinteressiert)
-* [Dominik Deimel](https://github.com/Dominikdeimel) (Experte aus LCA Projekt)
-* [Anja Bertels](https://github.com/AnleAnja) (Expertin aus LCA Projekt)
+* Frau [Anja Bertels](https://github.com/AnleAnja) (Expertin aus LCA Projekt)
 
 Demnach werden 4-6 Interviews angestrebt.
 
@@ -51,10 +51,10 @@ ToDos
 
 * Interviews durchführen
     * Prof. Heydenreich | Wann: 2.12. 15 Uhr | Wer: Shabnam, Valeria und Anna
-    * Herr Görres | Wann: | Wer: ?
-    * Prof. Noss | Wann: 2.12. 8:30 | Wer: ?
+    * Herr Görres | Wann: 3.12. 10 Uhr | Wer: Valeria und Anna
+    * Prof. Noss | Wann: 2.12. 8:30 Uhr | Wer: Pascal und ?
 
-Für den zweiten Teil des 1. Sprinttages statt die konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächsten steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lassen, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Heern Görres zu beschränken (in Ordnung?).
+Für den zweiten Teil des 1. Sprinttages statt die Konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächstes steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lässt, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Herrn Görres zu reduzieren. Aus den Interviews erhoffen wir uns weitere [Projektideen](./Ideensammlung).
 
 ### HMW-Fragen erstellen und clustern
 
