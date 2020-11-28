@@ -15,4 +15,4 @@ Coden: [Javad Alamdar](https://github.com/javadalam)
 
 ## Design Sprints
 
-[Sprint Tag 1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/wiki/Sprint-Day-1)
+### [Sprint Tag 1](Sprint-Day-1)
