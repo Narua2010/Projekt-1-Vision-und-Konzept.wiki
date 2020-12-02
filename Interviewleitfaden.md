@@ -68,13 +68,13 @@
     * Was ist Ihre Rolle in diesem Projekt?
     * Wie oft suchen sie nach künstlerischen Artefakten im Netz?
     * Was können Sie zu den relevanten Artefakten erzählen? Sind Sie damit vertraut? (was sind die relevantesten Artefakte ihrer Meinung nach?)
-* Soll der Zugriff auf das umgesetzte Projekt der Allgemeinheit zur Verfügung gestellt werden?
+    * Soll der Zugriff auf das umgesetzte Projekt der Allgemeinheit zur Verfügung gestellt werden?
     * Fallen Ihnen weitere mögliche Darstellungen/Artefakte ein, die für das Archive in Frage kommen?
     * Was waren Ihres Erachtens nach Probleme des Projekts?
 
 * Konzept:
     * Die Darstellung welcher Inhalte interessiert Sie am meisten wenn Sie diese Anwendung in Anspruch nehmen würden? (z.B. Texte zu den Kunstwerken, die Kunstwerke selber oder Schichtaufnahmen)
-* Was sind ihrer Meinung nach die Top 10 oder Top 3 Artefakte des Archivs? Welche sind am interessantesten, zu welchen gab es beispielsweise viele Diskussionen oder die meisten Hintergründe? (Abgeleitet aus Noss Interview)
+    * Was sind ihrer Meinung nach die Top 10 oder Top 3 Artefakte des Archivs? Welche sind am interessantesten, zu welchen gab es beispielsweise viele Diskussionen oder die meisten Hintergründe? (Abgeleitet aus Noss Interview)
     * Wie stellen sich die Interviewpartner die Darstellung vor? - Ggf. Diskussion? Vorschläge und Gegenvorschläge? Was ist möglich?
     * Wäre Partizipation in einer raffinierten Darstellung gewünscht?
     * Wie kann die Darstellung für Menschen mit Behinderung aussehen? Zum Beispiel für Menschen mit Sehbehinderung?
