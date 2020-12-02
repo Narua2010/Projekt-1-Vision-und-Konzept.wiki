@@ -30,6 +30,7 @@ Die zu befragenden Personen differenzieren sich zwischen _Experten_ und _Kunstin
 * Absolventin der Kunstwissenschaften (Expertin Kunst / Kunstinteressierte)
 * Informatiker (Kunstinteressiert)
 * Frau [Anja Bertels](https://github.com/AnleAnja) (Expertin aus LCA Projekt)
+* Art Designer
 
 Demnach werden 4-6 Interviews angestrebt.
 
