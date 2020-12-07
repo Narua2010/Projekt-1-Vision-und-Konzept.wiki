@@ -3,11 +3,11 @@
 ## Ziele/Deliverables für Sprint Tag 1
 
 - [x] Tooling, Orga und Rollen auswählen sowie zuweisen
-- [ ] Interviewfragen konzipieren und ordnen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1))
-- [ ] Interviewpartner ermitteln und kontaktieren (siehe Miro Board)
-- [ ] Interviewpartner befragen
-- [ ] [Ideensammeln](./Ideensammlung)
-- [ ] Ideen auswählen / Gruppen bilden
+- [x] Interviewfragen konzipieren und ordnen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1))
+- [x] Interviewpartner ermitteln und kontaktieren
+- [x] Interviewpartner befragen
+- [x] [Ideensammeln](./Ideensammlung)
+- [x] Ideen auswählen / Gruppen bilden
 - [ ] aus Informationen _How Might We's_ entwerfen
 - [ ] Longterm Ziel festgelegt haben (siehe [Issue #2](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/2))
 - [ ] verschiedene Nutzer Journey entwerfen
@@ -57,11 +57,25 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
 
 Für den zweiten Teil des 1. Sprinttages statt die Konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächstes steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lässt, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Herrn Görres zu reduzieren. Aus den Interviews erhoffen wir uns weitere [Projektideen](./Ideensammlung).
 
-Nachdem die offenen Interviews durchgeführt und während des _Busniess Innovations_ nochmal ein Brainstorming durchgeführt wurde, konnten eine handvoll Ideen zum Thema gefunden werden (siehe Miroboard -link).
+Nachdem die offenen Interviews durchgeführt und während des _Busniess Innovations_ nochmal ein Brainstorming durchgeführt wurde, konnten wir einige Ideen zum Thema identifizieren.
 
 ![Ideensammlung aus Whiteboard](ideensammlung-wtw.png "Ideensammlung aus Whiteboard")
 
+Für das weitere Vorgehen wird sich vertiefend mit einem *Bildvergleich* beschäftigt. Insbesondere aus den Experten Interviews konnte der Bedarf für solch eine Funktionalität wahrgenommen werden.
+
+
 ### HMW-Fragen erstellen und clustern
+
+Auf Basis der gemachten Interviews und den eigenen Gedanken der Teammitgliedern wollen wir nun diese kollektivieren und ordnen, um die interessantesn Aspekte für den weiteren Prozess zu erarbeiten. Dies erreichen wir mit der Methode der _How Might We ..._ Fragen. Diese Methode wird wie folgt durchgeführt:
+
+1. Jedes Teammitglied nimmt sich ein Sticknote mit dem HMW-Tag 
+2. Einmal tief durchatmen
+3. Wenn einem etwas interessantes Einfällt oder etwas Interessantes hört, soll dies in eine Frage umformuliert werden
+4. Diese Frage wird auf das Sticknote geschrieben
+5. Das Sticknote wird auf Seite gelegt und der Prozess wiederholt
+
+Zum Beispiel: _Wie könnten wir einen Bildvergleich technisch realisieren?_
+
 
 ### Vorbereitung für Teil 3
 
