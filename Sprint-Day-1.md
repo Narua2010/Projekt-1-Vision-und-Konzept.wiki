@@ -48,7 +48,7 @@ Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vis
 
 ## Teil 2 - 25.11. | 11-13 Uhr
 
-ToDos
+Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept/p1-25-11/
 
 * Interviews durchführen
     * Prof. Noss | Wann: 2.12. 8:30 Uhr | Wer: Pascal, Javad und Anna | [Zusammenfassung](./Interview-Herr-Prof.-Noss-02.12.2020)
@@ -56,6 +56,10 @@ ToDos
     * Herr Görres | Wann: 3.12. 10 Uhr | Wer: Valeria und Anna
 
 Für den zweiten Teil des 1. Sprinttages statt die Konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächstes steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lässt, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Herrn Görres zu reduzieren. Aus den Interviews erhoffen wir uns weitere [Projektideen](./Ideensammlung).
+
+Nachdem die offenen Interviews durchgeführt und während des _Busniess Innovations_ nochmal ein Brainstorming durchgeführt wurde, konnten eine handvoll Ideen zum Thema gefunden werden (siehe Miroboard -link).
+
+![Ideensammlung aus Whiteboard](ideensammlung-wtw.png "Ideensammlung aus Whiteboard")
 
 ### HMW-Fragen erstellen und clustern
 
