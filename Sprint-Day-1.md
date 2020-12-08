@@ -52,8 +52,8 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
 
 * Interviews durchführen
     * Prof. Noss | Wann: 2.12. 8:30 Uhr | Wer: Pascal, Javad und Anna | [Zusammenfassung](./Interview-Herr-Prof.-Noss-02.12.2020)
-    * Prof. Heydenreich | Wann: 2.12. 15 Uhr | Wer: Shabnam, Valeria und Anna
-    * Herr Görres | Wann: 3.12. 10 Uhr | Wer: Valeria und Anna
+    * Prof. Heydenreich | Wann: 2.12. 15 Uhr | Wer: Shabnam, Valeria und Anna (auf Bitte von Herrn Heydenreich wird die Zusammenfassung nicht im Wiki veröffentlich)
+    * Herr Görres | Wann: 3.12. 10 Uhr | Wer: Valeria und Anna (Auf Bitte von Herrn Görres wird die Zusammenfassung nicht im Wiki veröffentlich)
 
 Für den zweiten Teil des 1. Sprinttages statt die Konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächstes steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lässt, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Herrn Görres zu reduzieren. Aus den Interviews erhoffen wir uns weitere [Projektideen](./Ideensammlung).
 
