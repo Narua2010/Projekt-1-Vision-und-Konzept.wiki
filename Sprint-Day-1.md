@@ -88,7 +88,11 @@ Zum Beispiel: _Wie könnten wir einen Bildvergleich technisch realisieren?_
 
 ## Teil 3 - 9.12. | 11-13 Uhr
 
-...
+Ziele:
+
+* Long-Term Goal grob definiert
+* erste Sprint Questions definiert
+* Session dokumentiert
 
 
 ---
