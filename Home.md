@@ -10,8 +10,7 @@ Das _Projekt 1 - Vision und Konzept_ des Masters Medieninformatik - Schwerpunkt 
 Facilitytor: [Anna Subach](https://github.com/annasubach)<br>
 Decider: Prof. Christian Noss / [Patrick Albus](https://github.com/Narua2010)  
 Documentory: [Pascal Schorde](https://github.com/p2sk)<br>
-Scribbeln: [Shabnam Ramzani](https://github.com/Shabnamramzani)<br>
-Coden: [Javad Alamdar](https://github.com/javadalam)
+Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ## Design Sprints
 
