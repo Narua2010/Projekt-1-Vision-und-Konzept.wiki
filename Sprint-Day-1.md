@@ -76,24 +76,29 @@ Auf Basis der gemachten Interviews und den eigenen Gedanken der Teammitgliedern 
 
 Zum Beispiel: _Wie könnten wir einen Bildvergleich technisch realisieren?_
 
-
-### Vorbereitung für Teil 3
-
-* ggf. bereits für Idee entschieden haben
-* Mapping
-* Sprint Questions
-* Long-Term Goal
+**todo: noch machen**
 
 ---
 
 ## Teil 3 - 9.12. | 11-13 Uhr
 
-Ziele:
+Für den dritten Teil standen die Entwicklung und Abstimmung des _Long-Term-Goals_ und der _Sprint Questions_.
 
-* Long-Term Goal grob definiert
-* erste Sprint Questions definiert
-* Session dokumentiert
+![Long-Term-Goal](long-term-goal.png "Long-Term-Goal")
 
+Für das Long-Term-Goal des Projektes konnten wir uns auf ein Ziel einigen:
+
+**Wir machen das Projekt, um den Menschen, die am und um das Lucas Cranach Archivs arbeiten und wirken eine neue Möglichkeit des Entdeckes zu ermöglichen.**
+
+![Sprint Questions](sprint-questions.png "Sprint Questions")
+
+Für die Sprint-Fragen, konnten wir drei 
+
+### Vorbereitung für Teil 4
+
+* Sprintfragen nochmal glattziehen
+* Mapping inhatlich vorbereiten
+* Costumer Journeys erstellen
 
 ---
 
