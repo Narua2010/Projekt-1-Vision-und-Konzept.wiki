@@ -8,10 +8,11 @@
 - [x] Interviewpartner befragen
 - [x] [Ideensammeln](./Ideensammlung)
 - [x] Ideen auswählen / Gruppen bilden
-- [ ] aus Informationen _How Might We's_ entwerfen
-- [ ] Longterm Ziel festgelegt haben (siehe [Issue #2](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/2))
+- [x] aus Informationen _How Might We's_ entwerfen
+- [x] Longterm Ziel festgelegt haben (siehe [Issue #2](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/2))
+- [x] Sprint Questions erstellen
+- [ ] Map erstellen
 - [ ] verschiedene Nutzer Journey entwerfen
-- [ ] Sprint Questions erstellen
 
 
 ## Teil 1 - 4.11. | 11-13 Uhr
