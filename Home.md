@@ -17,5 +17,5 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ### [Sprint Tag 1](Sprint-Day-1)
 
-### [Busniess Innovation](Busniess-Innovation)
+### [Busniess Innovation](Business-Innovation)
 
