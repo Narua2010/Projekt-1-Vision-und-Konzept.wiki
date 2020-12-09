@@ -84,17 +84,33 @@ Zum Beispiel: _Wie könnten wir einen Bildvergleich technisch realisieren?_
 
 ## Teil 3 - 9.12. | 11-13 Uhr
 
-Für den dritten Teil standen die Entwicklung und Abstimmung des _Long-Term-Goals_ und der _Sprint Questions_.
+Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept/p1-09-12/
+
+Für den dritten Teil stand die Entwicklung und Abstimmung des _Long-Term-Goals_ und der _Sprint Questions_ im Vordergrund.
+
+### Long-Term-Goals
 
 ![Long-Term-Goal](long-term-goal.png "Long-Term-Goal")
 
-Für das Long-Term-Goal des Projektes konnten wir uns auf ein Ziel einigen:
+Für das Long-Term-Goal des Projektes konnten wir uns auf das folgende Ziel einigen:
 
-**Wir machen das Projekt, um den Menschen, die am und um das Lucas Cranach Archivs arbeiten und wirken eine neue Möglichkeit des Entdeckes zu ermöglichen.**
+#### **Wir machen das Projekt, um den Menschen, die am und um das Lucas Cranach Archivs arbeiten und wirken eine neue Möglichkeit des Entdeckens zu ermöglichen.**
+
+Diese Vision soll für alle Beteiligten, die an diesem Projekt arbeiten, als _Motivation_ und _Richtschnur_ dienen.
+
+---
+
+### Sprint Questions
 
 ![Sprint Questions](sprint-questions.png "Sprint Questions")
 
-Für die Sprint-Fragen, konnten wir drei 
+Ebenso wir das Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den kommenden Sprint-Tage begleiten und zur Überprüfung und Erreichung unserer Ziele helfen soll.
+
+* Können wir es schaffen, dass die Darstellung verständlich ist?
+* Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
+* Kann ein Bildvergleich überhaupt einen Mehrwert schaffen? (@Patrick bitte deine Ausführung zu dem Begriff _Mehrwert_ nochmal reflektieren und ergänzen. Danke :))
+
+> Gerne sonst nochmal die Fragen umformulieren, um diese messbar zu machen.
 
 ### Vorbereitung für Teil 4
 
