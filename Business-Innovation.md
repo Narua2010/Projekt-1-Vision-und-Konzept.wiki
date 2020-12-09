@@ -1,21 +1,25 @@
 ## Termin 25.11.2020 
 
-### Geschäftsmodell
+## TODO
 
-todo: Grafik einbinden und weiter
+* Grafik einbinden
+* Punkte nochmal reflektieren und ausführlich textualisieren
+
+
+### Geschäftsmodell
 
 **Kunden**
 
-* wer kauft unser Angebot ? 
+* Wer kauft unser Angebot ? 
    * Verwalter des Lucas Cranach Digital Archive
    * Stiftung Museum Kunstpalast
    * Gemeinsam mit CICS Institut für Restaurierungs- und Konservierungswissenschaft Technische Hochschule Köln
    * Ansprechpartner CICS Institut für Restaurierungs- und Konservierungswissenschaft Technische Hochschule Köln: Gunnar Heydenreich
-   * PO(Th-Koeln): Prof. Noss
+   * ProjectOwner (TH-Köln): Prof. Christian Noss
 
 **Nutzer**
 
-* wer macht von unserem Angebot Gebrauch ? 
+* Wer macht von unserem Angebot Gebrauch ? 
    * Kunstinteressierte
    * Studenten/innen der Kunstgeschichte
    * Kunstwissenschaftler
@@ -26,17 +30,17 @@ todo: Grafik einbinden und weiter
 
 **Kanäle**
 
-* Über welche Kanäle erreichen wir unsere Zielgruppe ?
+* Über welche Kanäle erreichen wir unsere Zielgruppe?
    * Internetseite
-   * Werbung in Flughafen , DB, Flixbus
+   * Werbung in Flughafen, DB, Flixbus
    * Fernsehen 
    * App 
-   * soziale netzwerk wie Facebook , instagram , whatsApp
+   * Soziale Netzwerk wie Facebook, Instagram, WhatsApp
    * Integrieren für Suchmaschinen
 
 **Botschaft**
 
-* Wie sollte unser Angebot wahrgenommen werden ? 
+* Wie sollte unser Angebot wahrgenommen werden? 
    * innovativ
    * seriös und spannend
    * zugänglich für alle
@@ -44,30 +48,30 @@ todo: Grafik einbinden und weiter
 
 **Angebote**
 
-* Welche Kombination von Produkten und Dienstleistungen bieten wir unseren Zielgruppen an ? 
+* Welche Kombination von Produkten und Dienstleistungen bieten wir unseren Zielgruppen an? 
    * Wissen 
    * Kunst 
    * neue Erfahrungen im digitalen Raum
 
 **Ressourcen**
 
- * Welche internen Ressourcen müssen wir zur Verfügung stellen , um unsere Angebote zu erstellen und liefern ? 
+ * Welche internen Ressourcen müssen wir zur Verfügung stellen, um unsere Angebote zu erstellen und liefern? 
    * Webservers 
    * Datenbak mit den Artefakten 
    * VR Hardware und Anwendungen
 
 **Prozesse**
 
-* Welche internen Prozess müssen wir zur Verfügung stellen , um unsere Angebote zu erstellen und liefern ?
+* Welche internen Prozess müssen wir zur Verfügung stellen, um unsere Angebote zu erstellen und liefern?
      
 **Partner**
 
-* Wer sind unsere externen partner , um unsere Angebot zu erstellen ? 
+* Wer sind unsere externen partner, um unsere Angebot zu erstellen? 
   * Cranach Archiv Düsseldorf
 
 **Betrieb**
 
-* Wer sind unsere externen partner , um unsere Angebot zu liefern ?
+* Wer sind unsere externen partner, um unsere Angebot zu liefern?
 
 **Ausgaben** 
 
