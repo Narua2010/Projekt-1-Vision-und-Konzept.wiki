@@ -88,7 +88,7 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
 
 Für den dritten Teil stand die Entwicklung und Abstimmung des _Long-Term-Goals_ und der _Sprint Questions_ im Vordergrund.
 
-### Long-Term-Goals
+### Long-Term-Goal
 
 ![Long-Term-Goal](long-term-goal.png "Long-Term-Goal")
 
