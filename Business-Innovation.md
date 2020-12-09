@@ -1,5 +1,11 @@
-### Termin 25.11.2020 
-**Kunden** 
+## Termin 25.11.2020 
+
+### Geschäftsmodell
+
+todo: Grafik einbinden und weiter
+
+**Kunden**
+
 * wer kauft unser Angebot ? 
    * Verwalter des Lucas Cranach Digital Archive
    * Stiftung Museum Kunstpalast
@@ -8,6 +14,7 @@
    * PO(Th-Koeln): Prof. Noss
 
 **Nutzer**
+
 * wer macht von unserem Angebot Gebrauch ? 
    * Kunstinteressierte
    * Studenten/innen der Kunstgeschichte
@@ -18,6 +25,7 @@
    * Geist Wissenschaftler
 
 **Kanäle**
+
 * Über welche Kanäle erreichen wir unsere Zielgruppe ?
    * Internetseite
    * Werbung in Flughafen , DB, Flixbus
@@ -26,7 +34,8 @@
    * soziale netzwerk wie Facebook , instagram , whatsApp
    * Integrieren für Suchmaschinen
 
-**Botschaft** 
+**Botschaft**
+
 * Wie sollte unser Angebot wahrgenommen werden ? 
    * innovativ
    * seriös und spannend
@@ -34,25 +43,30 @@
      * Barrierefrei
 
 **Angebote**
+
 * Welche Kombination von Produkten und Dienstleistungen bieten wir unseren Zielgruppen an ? 
    * Wissen 
    * Kunst 
    * neue Erfahrungen im digitalen Raum
 
-**Ressourcen** 
+**Ressourcen**
+
  * Welche internen Ressourcen müssen wir zur Verfügung stellen , um unsere Angebote zu erstellen und liefern ? 
    * Webservers 
    * Datenbak mit den Artefakten 
    * VR Hardware und Anwendungen
 
-**Prozesse** 
+**Prozesse**
+
 * Welche internen Prozess müssen wir zur Verfügung stellen , um unsere Angebote zu erstellen und liefern ?
      
 **Partner**
+
 * Wer sind unsere externen partner , um unsere Angebot zu erstellen ? 
   * Cranach Archiv Düsseldorf
 
-**Betrieb** 
+**Betrieb**
+
 * Wer sind unsere externen partner , um unsere Angebot zu liefern ?
 
 **Ausgaben** 
@@ -77,3 +91,10 @@
     * bevorzugt ja!
   * Kann man Sponsoren haben?
     * TH? Kunstpalast? Öffentliche Gelder?
+
+
+### Experimente und Hypothesen 2.12.2020
+
+
+
+### Prototypen & Validierung 9.12.2020
