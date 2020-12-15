@@ -1,0 +1,1 @@
+Aus Datenschutzrechtlichen Gründen wird das Interview nicht in GitHub veröffentlicht. Verifizierte NutzerInnen können die Dokumentation des Interviews auf Ilias oder in Sciebo einsehen. (Link folgt)
