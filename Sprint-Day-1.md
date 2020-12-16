@@ -1,8 +1,3 @@
-[Projektboard zu Sprint Day 1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/1)
-
-[Miro Board unserer Gruppe](https://miro.com/app/board/o9J_kgM1N9U=/)
-
-
 ## Ziele/Deliverables für Sprint Tag 1
 
 - [x] Tooling, Orga und Rollen auswählen sowie zuweisen
@@ -14,7 +9,7 @@
 - [x] aus Informationen _How Might We's_ entwerfen
 - [x] Longterm Ziel festgelegt haben (siehe [Issue #2](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/2))
 - [x] Sprint Questions erstellen
-- [ ] Map erstellen
+- [x] Map erstellen
 - [ ] verschiedene Nutzer Journey entwerfen
 
 
@@ -23,6 +18,9 @@
 ### Tooling
 
 Für den ersten Teil des Design Sprints wurden verschiedene Entscheidungen hinsichtlich der zu verwendeten Tools für das Remote-Arbeiten getroffen. Die Kommunikation (Text und Voice) findet dabei über **Discord** statt. **Miro** wird verwendet für die kollaborative Erstellung der in den Design Sprints zu entwerfenden Artefakte (Maps, Storyboards etc.). Die Organisation des Projekts wird über [GitHub Projects](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects) verwaltet. Die Dokumentation wird via GitHub Repo und dessen Wiki abgebildet.
+
+[Projektboard zu Sprint Day 1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/1)  
+[Miro Board unserer Gruppe](https://miro.com/app/board/o9J_kgM1N9U=/)
 
 ### Welche Personen sollen interviewt werden?
 
@@ -81,7 +79,6 @@ Auf Basis der gemachten Interviews und den eigenen Gedanken der Teammitgliedern 
 
 Zum Beispiel: _Wie könnten wir einen Bildvergleich technisch realisieren?_
 
-**todo: noch machen**
 
 ---
 
