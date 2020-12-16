@@ -122,6 +122,9 @@ Ebenso wir das Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den
 
 ## Teil 4 - 16.12. | 11-13 Uhr
 
+<iframe width="768" height="432" src="https://miro.com/app/live-embed/o9J_kgM1N9U=/?moveToViewport=115486,-35777,4821,2786" frameBorder="0" scrolling="no" allowFullScreen></iframe>
+
+
 ...
 
 ---
