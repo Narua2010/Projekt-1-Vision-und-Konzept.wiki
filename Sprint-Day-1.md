@@ -58,9 +58,9 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
     * Prof. Heydenreich | Wann: 2.12. 15 Uhr | Wer: Shabnam, Valeria und Anna (auf Bitte von Herrn Heydenreich wird die Zusammenfassung nicht im Wiki veröffentlicht)
     * Herr Görres | Wann: 3.12. 10 Uhr | Wer: Valeria und Anna (auf Bitte von Herrn Görres wird die Zusammenfassung nicht im Wiki veröffentlicht)
 
-Für den zweiten Teil des 1. Sprinttages statt die Konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im Miro Board - Link) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächstes steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lässt, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Herrn Görres zu reduzieren. Aus den Interviews erhoffen wir uns weitere [Projektideen](./Ideensammlung).
+Für den zweiten Teil des 1. Sprinttages statt die Konkretisierung eines struktierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im [Miro Board](https://miro.com/app/board/o9J_kgM1N9U=/)) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächstes steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lässt, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Herrn Görres zu reduzieren. Aus den Interviews erhoffen wir uns weitere [Projektideen](./Ideensammlung).
 
-Nachdem die offenen Interviews durchgeführt und während des _Busniess Innovations_ nochmal ein Brainstorming durchgeführt wurde, konnten wir einige Ideen zum Thema identifizieren.
+Nachdem die offenen Interviews durchgeführt und während des _Business Innovations_ nochmal ein Brainstorming durchgeführt wurde, konnten wir einige Ideen zum Thema identifizieren.
 
 ![Ideensammlung aus Whiteboard](ideensammlung-wtw.png "Ideensammlung aus Whiteboard")
 
@@ -79,6 +79,7 @@ Auf Basis der gemachten Interviews und den eigenen Gedanken der Teammitgliedern 
 
 Zum Beispiel: _Wie könnten wir einen Bildvergleich technisch realisieren?_
 
+![How Might We](how-might-we.png "How Might We")
 
 ---
 
@@ -104,7 +105,7 @@ Diese Vision soll für alle Beteiligten, die an diesem Projekt arbeiten, als _Mo
 
 ![Sprint Questions](sprint-questions.png "Sprint Questions")
 
-Ebenso wir das Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den kommenden Sprint-Tage begleiten und zur Überprüfung und Erreichung unserer Ziele helfen soll.
+Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den kommenden Sprint-Tage begleiten und zur Überprüfung und Erreichung unserer Ziele helfen sollen.
 
 * Können wir es schaffen, dass die Darstellung verständlich ist?
 * Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
@@ -112,19 +113,11 @@ Ebenso wir das Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den
 
 > Gerne sonst nochmal die Fragen umformulieren, um diese messbar zu machen.
 
-### Vorbereitung für Teil 4
-
-* Sprintfragen nochmal glattziehen
-* Mapping inhatlich vorbereiten
-* Costumer Journeys erstellen
-
 ---
 
 ## Teil 4 - 16.12. | 11-13 Uhr
 
-
-
-...
+![Mapping](mapping.png "Mapping")
 
 ---
 
