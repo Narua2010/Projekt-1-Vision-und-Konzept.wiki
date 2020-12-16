@@ -1,5 +1,8 @@
 [Projektboard zu Sprint Day 1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/1)
 
+[Miro Board unserer Gruppe](https://miro.com/app/board/o9J_kgM1N9U=/)
+
+
 ## Ziele/Deliverables für Sprint Tag 1
 
 - [x] Tooling, Orga und Rollen auswählen sowie zuweisen
@@ -122,7 +125,6 @@ Ebenso wir das Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den
 
 ## Teil 4 - 16.12. | 11-13 Uhr
 
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/o9J_kgM1N9U=/?moveToViewport=115486,-35777,4821,2786" frameBorder="0" scrolling="no" allowFullScreen></iframe>
 
 
 ...
