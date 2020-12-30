@@ -81,6 +81,14 @@ Zum Beispiel: _Wie könnten wir einen Bildvergleich technisch realisieren?_
 
 ![How Might We](how-might-we.png "How Might We")
 
+Nachdem wir die _How might we_ Fragen aus den Interviews extrahiert und auf dem Miroboard zusammengestellt und sortiert haben, sind wir in die Abstimmung gegangen. Die folgenden HMWs wurden die meisten Punkte zugewiesen:
+
+* Wie Würden wir die Darstellung für nicht-ITler verständlich machen?
+* Wie würden wir die Informationen einfacher darstellen?
+* ... enable a more effective comparison of images?
+* Wie können wir einen Bildvergleich technisch realisieren?
+* ... connect different types of data?
+
 ---
 
 ## Teil 3 - 9.12. | 11-13 Uhr
