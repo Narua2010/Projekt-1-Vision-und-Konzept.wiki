@@ -119,7 +119,7 @@ Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den komm
 
 * Können wir es schaffen, dass die Darstellung verständlich ist?
 * Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
-* Kann ein Bildvergleich überhaupt einen Mehrwert schaffen? (@Patrick bitte deine Ausführung zu dem Begriff _Mehrwert_ nochmal reflektieren und ergänzen. Danke :))
+* Kann ein Bildvergleich überhaupt neue Erkenntnisse schaffen? (@Patrick bitte deine Ausführung zu dem Begriff _Mehrwert_ nochmal reflektieren und ergänzen. Danke :))
 
 > Gerne sonst nochmal die Fragen umformulieren, um diese messbar zu machen.
 
@@ -127,12 +127,16 @@ Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den komm
 
 ## Teil 4 - 16.12. | 11-13 Uhr
 
+Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept/p1-16-12/
+
 ![Mapping](mapping.png "Mapping")
 
-@todo Ergebnis des Mapping dokumentieren
+@todo Mapping nochmal besprechen, Zielgruppe und Ziel durch Decider festlegen und  Ergebnis des Mapping dokumentieren.
 
 ---
 
 ## Teil 5 - 6.1.21 | 11-13 Uhr
 
-Zur fünften Session werden Lightning Demos entworfen.
+Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept/p1-06-01/
+
+Zur fünften Session werden Lightning Demos auf Basis des Mappings entworfen.
