@@ -11,6 +11,8 @@
 - [x] Sprint Questions erstellen
 - [x] Map erstellen
 - [ ] verschiedene Nutzer Journey entwerfen
+- [ ] Lightning-Demos entwerfen
+- [ ] 4-Part Sketching 
 
 
 ## Teil 1 - 4.11. | 11-13 Uhr
@@ -127,8 +129,10 @@ Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den komm
 
 ![Mapping](mapping.png "Mapping")
 
+@todo Ergebnis des Mapping dokumentieren
+
 ---
 
 ## Teil 5 - 6.1.21 | 11-13 Uhr
 
-...
+Zur fünften Session werden Lightning Demos entworfen.
