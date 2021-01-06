@@ -11,8 +11,9 @@
 - [x] Sprint Questions erstellen
 - [x] Map erstellen
 - [ ] verschiedene Nutzer Journey entwerfen
-- [ ] Lightning-Demos entwerfen
-- [ ] 4-Part Sketching 
+- [x] Lightning-Demos sammeln
+- [ ] alle 4-Part Sketching für Sprint Tag 2 vorbereiten 
+- [ ] Textuelle und formale Finalisierung des 1. Sprinttages
 
 
 ## Teil 1 - 4.11. | 11-13 Uhr
