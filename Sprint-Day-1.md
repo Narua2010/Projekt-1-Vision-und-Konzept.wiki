@@ -92,7 +92,9 @@ Nachdem wir die _How might we_ Fragen aus den Interviews extrahiert und auf dem 
 * Wie können wir einen Bildvergleich technisch realisieren?
 * ... connect different types of data?
 
-> @todo Grund für Kategorieren kurz erklären
+Im Sheet der HMWs befinden sich drei Kategorien: UI/UX, Kunst Erkenntnis sowie technische Anforderung. 
+
+> @todo Grund für Kategorieren kurz erklären oder aus HMW Sheet entfernen
 
 ---
 
@@ -108,11 +110,11 @@ Für den dritten Teil stand die Entwicklung und Abstimmung des _Long-Term-Goals_
 
 Für das Long-Term-Goal des Projektes konnten wir uns auf das folgende Ziel einigen:
 
-#### **Wir machen das Projekt, um den Menschen, die am und um das Lucas Cranach Archivs arbeiten und wirken eine neue Möglichkeit des Entdeckens zu ermöglichen.**
+#### **Wir machen das Projekt, um den Menschen, die am und um das Lucas Cranach Archivs arbeiten und wirken, mit einer neue interaktive Bildanalyse, das Entdeckens neuer Erkenntnisse zu ermöglichen.**
 
 Diese Vision soll für alle Beteiligten, die an diesem Projekt arbeiten, als _Motivation_ und _Richtschnur_ dienen.
 
-> @todo den Begriff "neue Möglichkeiten" nochmal etwas stärker eingrenzen/spezifizieren
+> @all: hab das LTG bzgl. "neue Möglichkeiten" konkretisiert. Einverstanden mit dieser Fassung?
 
 ---
 
@@ -126,7 +128,7 @@ Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den komm
 * Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
 * Kann ein Bildvergleich überhaupt neue Erkenntnisse schaffen? (@Patrick bitte deine Ausführung zu dem Begriff _Mehrwert_ nochmal reflektieren und ergänzen. Danke :))
 
-> Gerne sonst nochmal die Fragen umformulieren, um diese messbar zu machen.
+> @all: Gerne sonst nochmal die Fragen umformulieren, um diese messbar zu machen.
 
 ---
 
@@ -182,7 +184,7 @@ Zur fünften Session werden Lightning Demos auf Basis des Mappings recherchiert.
 * [Mirador Art Viewer Testumgebung](https://mirador-dev.netlify.app/__tests__/integration/mirador/)
 * [IIIF and the Mirador Art Viewer - Youtube](https://www.youtube.com/embed/mRIZWjRJTlE)
 
-> Ich hab mal im kunstwissenschaftlichen Sektor nach Verfahren und Begriffen gesucht, die uns ggf. in einer Argumentation stärken können. Zum Beispiel mit der Begründung mehrerer Schichten, durch zukünftig umfangreicher neue Aufnahmen [siehe kunsttechnologische Untersuchungsverfahren](https://www.th-koeln.de/kulturwissenschaften/kunsttechnologische-untersuchungen_12519.php#sprungmarke_1_20). Auch interessant ist der Begriff [Gemäldeuntersuchung](https://de.wikipedia.org/wiki/Gem%C3%A4ldeuntersuchung) mit dem Schaubild, was die Ebenen von Gemälden angeht.
+> Ich hab mal im kunstwissenschaftlichen Sektor nach Verfahren und Begriffen gesucht, die uns ggf. in einer Argumentation stärken können. Zum Beispiel mit der Begründung mehrerer Schichten, durch zukünftig umfangreicher neue Aufnahmen [siehe kunsttechnologische Untersuchungsverfahren](https://www.th-koeln.de/kulturwissenschaften/kunsttechnologische-untersuchungen_12519.php#sprungmarke_1_20). Auch interessant ist der Begriff [Gemäldeuntersuchung](https://de.wikipedia.org/wiki/Gem%C3%A4ldeuntersuchung) mit dem Schaubild, was die Ebenen/Schichten eines Gemäldes angeht.
 
 ---
 
