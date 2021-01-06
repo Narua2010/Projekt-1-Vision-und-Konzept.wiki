@@ -146,3 +146,7 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
 Zur fünften Session werden Lightning Demos auf Basis des Mappings entworfen.
 
 > @todo Linksammlung der Lightning Demos erstellen
+
+---
+
+[**Von hier zu Sprint-Tag 2**](../Sprint-Day-2)
