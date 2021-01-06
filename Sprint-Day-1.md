@@ -150,32 +150,24 @@ Zur fünften Session werden Lightning Demos auf Basis des Mappings entworfen.
 > @todo: ordnen, was wir für welchen task passt.  
 > Tipp: alle sollten sich die Links für das 4-part Sketching anschauen
 
-**Splitter**
-
 * https://quasar.dev/vue-components/splitter#Fun-examples
 * https://codepen.io/nosurprisethere/pen/JJzdoP
 * https://codepen.io/imoskvin/pen/yOXqvO
 * https://codepen.io/GreenSock/pen/oNjgEjm
-
-**jQuery**
-
 * https://jqueryui.com/accordion/
 * https://jqueryui.com/tabs/
-
 * https://css-tricks.com/animate-images-and-videos-with-curtains-js/
 * https://diekunstmacher.de/
 * https://artsandculture.google.com/
 * https://www.hellomonday.com/
 * https://fireart.studio/blog/10-best-website-animation-techniques-for-your-web-design/
 * https://codepen.io/dudleystorey/pen/knqyK
-
 * https://unravel.vangogh.com/en/story/35/a-colour-like-mackerel
 * https://www.youtube.com/embed/mRIZWjRJTlE
 * https://mirador-dev.netlify.app/__tests__/integration/mirador/
 * http://openseadragon.github.io/#examples-and-features
 * https://pubs.rsna.org/doi/full/10.1148/rg.283075715
 * https://dribbble.com/shots/1150342-Image-picker/attachments/1150342-Image-picker?mode=media
-
 
 ---
 
