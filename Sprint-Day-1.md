@@ -169,6 +169,8 @@ Zur fünften Session werden Lightning Demos auf Basis des Mappings entworfen.
 * https://pubs.rsna.org/doi/full/10.1148/rg.283075715
 * https://dribbble.com/shots/1150342-Image-picker/attachments/1150342-Image-picker?mode=media
 
+> Ich hab mal im kunstwissenschaftlichen Sektor nach Verfahren und Begriffen gesucht, die uns ggf. in einer Argumentation stärken können. Zum Beispiel mit der Begründung mehrer Schichten, durch umfangreiche neue Aufnahmen in Zukunft [siehe kunsttechnologische Untersuchungsverfahren](https://www.th-koeln.de/kulturwissenschaften/kunsttechnologische-untersuchungen_12519.php#sprungmarke_1_20). Auch interessant ist der Begriff [Gemäldeuntersuchung](https://de.wikipedia.org/wiki/Gem%C3%A4ldeuntersuchung) mit dem Schaubild, was die Ebenen von Gemälden angeht.
+
 ---
 
 [**Von hier zu Sprint-Tag 2**](../Sprint-Day-2)
