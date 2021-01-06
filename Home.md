@@ -12,10 +12,23 @@ Decider: Prof. Christian Noss / [Patrick Albus](https://github.com/Narua2010)
 Documentory: [Pascal Schorde](https://github.com/p2sk)<br>
 Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
+## ToDo
+
+- [ ] Sprint Tag 1
+- [ ] Sprint Tag 2
+- [ ] Sprint Tag 3
+- [ ] Sprint Tag 4
+- [ ] Abschlusspräsentation
 
 ## Design Sprints
 
 ### [Sprint Tag 1](Sprint-Day-1)
+
+### [Sprint Tag 2](Sprint-Day-2)
+
+### [Sprint Tag 3](Sprint-Day-3)
+
+### [Sprint Tag 4](Sprint-Day-4)
 
 ### [Business Innovation](Business-Innovation)
 
