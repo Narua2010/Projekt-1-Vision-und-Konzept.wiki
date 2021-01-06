@@ -1,12 +1,12 @@
-## Termin 25.11.2020 
+## Zusammenfassung _Business Innovation_
 
 ## TODO
 
-* Grafik einbinden
+* Grafik (aus Miro Board) einbinden
 * Punkte nochmal reflektieren und ausführlich textualisieren
+* Miro Board verlinken
 
-
-### Geschäftsmodell
+### Geschäftsmodell 25.11.2020
 
 **Kunden**
 
@@ -102,3 +102,5 @@
 
 
 ### Prototypen & Validierung 9.12.2020
+
+### Prototypen & Validierung 6.1.2021
