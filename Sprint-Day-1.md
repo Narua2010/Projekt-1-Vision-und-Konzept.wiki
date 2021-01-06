@@ -92,6 +92,8 @@ Nachdem wir die _How might we_ Fragen aus den Interviews extrahiert und auf dem 
 * Wie können wir einen Bildvergleich technisch realisieren?
 * ... connect different types of data?
 
+> @todo Grund für Kategorieren kurz erklären
+
 ---
 
 ## Teil 3 - 9.12. | 11-13 Uhr
@@ -123,6 +125,7 @@ Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den komm
 * Kann ein Bildvergleich überhaupt neue Erkenntnisse schaffen? (@Patrick bitte deine Ausführung zu dem Begriff _Mehrwert_ nochmal reflektieren und ergänzen. Danke :))
 
 > Gerne sonst nochmal die Fragen umformulieren, um diese messbar zu machen.
+> @todo den Begriff "neue Möglichkeiten" nochmal etwas stärker eingrenzen/spezifizieren
 
 ---
 
@@ -132,7 +135,7 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
 
 ![Mapping](mapping.png "Mapping")
 
-@todo Mapping nochmal besprechen, Zielgruppe und Ziel durch Decider festlegen und  Ergebnis des Mapping dokumentieren.
+> @todo Map kurz erklären und die Entscheidung des Deciders aufnehmen
 
 ---
 
@@ -141,3 +144,5 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
 Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept/p1-06-01/
 
 Zur fünften Session werden Lightning Demos auf Basis des Mappings entworfen.
+
+> @todo Linksammlung der Lightning Demos erstellen
