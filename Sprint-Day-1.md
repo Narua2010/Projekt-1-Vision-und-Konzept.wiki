@@ -112,6 +112,8 @@ Für das Long-Term-Goal des Projektes konnten wir uns auf das folgende Ziel eini
 
 Diese Vision soll für alle Beteiligten, die an diesem Projekt arbeiten, als _Motivation_ und _Richtschnur_ dienen.
 
+> @todo den Begriff "neue Möglichkeiten" nochmal etwas stärker eingrenzen/spezifizieren
+
 ---
 
 ### Sprint Questions
@@ -125,7 +127,6 @@ Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den komm
 * Kann ein Bildvergleich überhaupt neue Erkenntnisse schaffen? (@Patrick bitte deine Ausführung zu dem Begriff _Mehrwert_ nochmal reflektieren und ergänzen. Danke :))
 
 > Gerne sonst nochmal die Fragen umformulieren, um diese messbar zu machen.
-> @todo den Begriff "neue Möglichkeiten" nochmal etwas stärker eingrenzen/spezifizieren
 
 ---
 
@@ -143,33 +144,45 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
 
 Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept/p1-06-01/
 
-Zur fünften Session werden Lightning Demos auf Basis des Mappings entworfen.
+Zur fünften Session werden Lightning Demos auf Basis des Mappings recherchiert.
 
-### Linksammlung der gefundenen Lightning Demos
+### Linksammlung der recherchierten Lightning Demos
 
-> @todo: ordnen, was wir für welchen task passt.  
-> Tipp: alle sollten sich die Links für das 4-part Sketching anschauen
+> Tipp: alle sollten sich die Links für das 4-Part Sketching anschauen
 
-* https://quasar.dev/vue-components/splitter#Fun-examples
-* https://codepen.io/nosurprisethere/pen/JJzdoP
-* https://codepen.io/imoskvin/pen/yOXqvO
-* https://codepen.io/GreenSock/pen/oNjgEjm
-* https://jqueryui.com/accordion/
-* https://jqueryui.com/tabs/
-* https://css-tricks.com/animate-images-and-videos-with-curtains-js/
-* https://diekunstmacher.de/
-* https://artsandculture.google.com/
-* https://www.hellomonday.com/
-* https://fireart.studio/blog/10-best-website-animation-techniques-for-your-web-design/
-* https://codepen.io/dudleystorey/pen/knqyK
-* https://unravel.vangogh.com/en/story/35/a-colour-like-mackerel
-* https://www.youtube.com/embed/mRIZWjRJTlE
-* https://mirador-dev.netlify.app/__tests__/integration/mirador/
-* http://openseadragon.github.io/#examples-and-features
-* https://pubs.rsna.org/doi/full/10.1148/rg.283075715
-* https://dribbble.com/shots/1150342-Image-picker/attachments/1150342-Image-picker?mode=media
+**Slider Beispiele**
 
-> Ich hab mal im kunstwissenschaftlichen Sektor nach Verfahren und Begriffen gesucht, die uns ggf. in einer Argumentation stärken können. Zum Beispiel mit der Begründung mehrer Schichten, durch umfangreiche neue Aufnahmen in Zukunft [siehe kunsttechnologische Untersuchungsverfahren](https://www.th-koeln.de/kulturwissenschaften/kunsttechnologische-untersuchungen_12519.php#sprungmarke_1_20). Auch interessant ist der Begriff [Gemäldeuntersuchung](https://de.wikipedia.org/wiki/Gem%C3%A4ldeuntersuchung) mit dem Schaubild, was die Ebenen von Gemälden angeht.
+* [Quasar Slider Beispiel](https://quasar.dev/vue-components/splitter#Fun-examples)
+* [Codepen: 3-Ebenen Slider](https://codepen.io/nosurprisethere/pen/JJzdoP)
+* [Codepen: Gemälde + Röntgenaufnahme](https://codepen.io/imoskvin/pen/yOXqvO)
+* [Codepen: VFX Greenscreen Slider](https://codepen.io/GreenSock/pen/oNjgEjm)
+* [Slider Umsetzung - Unravel van Gogh](https://unravel.vangogh.com/en/story/35/a-colour-like-mackerel)
+
+**Beispiele für UI-Element**
+
+* [jQuery Accordion](https://jqueryui.com/accordion/)
+* [jQuery Tabs](https://jqueryui.com/tabs/)
+* [Image Picker ](https://dribbble.com/shots/1150342-Image-picker/attachments/1150342-Image-picker?mode=media)
+
+**Animationen im Web**
+
+* [Bildanimation in WebGL mit curtains.js](https://css-tricks.com/animate-images-and-videos-with-curtains-js/)
+* [Top 10 Best Animation Techniques for Your Website](https://fireart.studio/blog/10-best-website-animation-techniques-for-your-web-design/)
+* [HTML5 Fullscreen Background Video](https://codepen.io/dudleystorey/pen/knqyK)
+
+**Interaktionsbeispiele**
+
+* [High-Res zoomable images OpenSeadragon](http://openseadragon.github.io/#examples-and-features)
+
+**Museen & Kunst Projekte/Webseiten**
+
+* [Die Kunstmacher](https://diekunstmacher.de/)
+* [Google Arts & Culture](https://artsandculture.google.com/)
+* [hellomonday](https://www.hellomonday.com/)
+* [Mirador Art Viewer Testumgebung](https://mirador-dev.netlify.app/__tests__/integration/mirador/)
+* [IIIF and the Mirador Art Viewer - Youtube](https://www.youtube.com/embed/mRIZWjRJTlE)
+
+> Ich hab mal im kunstwissenschaftlichen Sektor nach Verfahren und Begriffen gesucht, die uns ggf. in einer Argumentation stärken können. Zum Beispiel mit der Begründung mehrerer Schichten, durch zukünftig umfangreicher neue Aufnahmen [siehe kunsttechnologische Untersuchungsverfahren](https://www.th-koeln.de/kulturwissenschaften/kunsttechnologische-untersuchungen_12519.php#sprungmarke_1_20). Auch interessant ist der Begriff [Gemäldeuntersuchung](https://de.wikipedia.org/wiki/Gem%C3%A4ldeuntersuchung) mit dem Schaubild, was die Ebenen von Gemälden angeht.
 
 ---
 
