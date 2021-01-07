@@ -184,7 +184,7 @@ Zur fünften Session werden Lightning Demos auf Basis des Mappings recherchiert.
 * [Mirador Art Viewer Testumgebung](https://mirador-dev.netlify.app/__tests__/integration/mirador/)
 * [IIIF and the Mirador Art Viewer - Youtube](https://www.youtube.com/embed/mRIZWjRJTlE)
 
-> Ich hab mal im kunstwissenschaftlichen Sektor nach Verfahren und Begriffen gesucht, die uns ggf. in einer Argumentation stärken können. Zum Beispiel mit der Begründung mehrerer Schichten, durch zukünftig umfangreicher neue Aufnahmen [siehe kunsttechnologische Untersuchungsverfahren](https://www.th-koeln.de/kulturwissenschaften/kunsttechnologische-untersuchungen_12519.php#sprungmarke_1_20). Auch interessant ist der Begriff [Gemäldeuntersuchung](https://de.wikipedia.org/wiki/Gem%C3%A4ldeuntersuchung) mit dem Schaubild, was die Ebenen/Schichten eines Gemäldes angeht.
+> Ich hab mal im kunstwissenschaftlichen Sektor nach Verfahren und Begriffen gesucht, die uns ggf. in einer Argumentation stärken können. Zum Beispiel mit der Begründung mehrerer Schichten, durch zukünftig umfangreicher neue Aufnahmen [siehe kunsttechnologische Untersuchungsverfahren](https://www.th-koeln.de/kulturwissenschaften/kunsttechnologische-untersuchungen_12519.php#sprungmarke_1_20). Auch interessant ist der Begriff [Gemäldeuntersuchung](https://de.wikipedia.org/wiki/Gem%C3%A4ldeuntersuchung) mit dem Schaubild, was die Ebenen/Schichten eines Gemäldes angeht. [Weitere Beispiele](http://www.emrath.de/irbeispe.htm).
 
 ---
 
