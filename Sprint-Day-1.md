@@ -16,18 +16,22 @@
 - [ ] Textuelle und formale Finalisierung des 1. Sprinttages
 
 
-## Teil 1 - 4.11. | 11-13 Uhr
 
-### Tooling
+<!--
 
-Für den ersten Teil des Design Sprints wurden verschiedene Entscheidungen hinsichtlich der zu verwendeten Tools für das Remote-Arbeiten getroffen. Die Kommunikation (Text und Voice) findet dabei über **Discord** statt. **Miro** wird verwendet für die kollaborative Erstellung der in den Design Sprints zu entwerfenden Artefakte (Maps, Storyboards etc.). Die Organisation des Projekts wird über [GitHub Projects](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects) verwaltet. Die Dokumentation wird via GitHub Repo und dessen Wiki abgebildet.
+Pascal: ich lass es mal drin
 
-[Projektboard zu Sprint Day 1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/1)  
-[Miro Board unserer Gruppe](https://miro.com/app/board/o9J_kgM1N9U=/)
+* Interviews durchführen
+    * Prof. Noss | Wann: 2.12. 8:30 Uhr | Wer: Pascal, Javad und Anna | 
+    * Prof. Heydenreich | Wann: 2.12. 15 Uhr | Wer: Shabnam, Valeria und Anna (auf Bitte von Herrn Heydenreich wird die Zusammenfassung nicht im Wiki veröffentlicht)
+    * Herr Görres | Wann: 3.12. 10 Uhr | Wer: Valeria und Anna (auf Bitte von Herrn Görres wird die Zusammenfassung nicht im Wiki veröffentlicht)
 
-### Welche Personen sollen interviewt werden?
+### Interviews & Zusammenfassung
 
-Die zu befragenden Personen differenzieren sich zwischen _Experten_ und _Kunstinteressierten_. Identifiziert wurden dabei:
+* Interview mit Anja Bertels [Interview-Anja-Bertels-20.11.2020](./Interview-Anja-Bertels-20.11.2020), [Aufzeichnung](https://th-koeln.sciebo.de/s/N4Pr3nKGsVp6EOz) Passwort im Discord
+* Interview mit Olga und Igor Gorodinski [Interview Olga und Igor Gorodinski 22.11.2020](./Interview-Olga-und-Igor-Gorodinski-22.11.2020)
+
+> Frage Patrick:  Die Aufteilung in die entsprechenden Tage finde ich sinnvoll. Jedoch stört es etwas den Lesefluss, wenn die Interviewergebnisse am Tag 1 und am Tag 2 erwähnt werden. Können wir die zusammenfassen?
 
 * Herr Prof. Christian Noss (Experte - ProjectOwner)
 * Herr Prof. Dr. Gunnar Heydenreich (Experte - Lucas Cranach Archiv)
@@ -38,32 +42,37 @@ Die zu befragenden Personen differenzieren sich zwischen _Experten_ und _Kunstin
 * Frau [Anja Bertels](https://github.com/AnleAnja) (Expertin aus LCA Projekt)
 * Art Designer
 
-> Frage Patrick:  Zu dem Zeitpunkt waren das die gewünschten Interviewpartner. Jedoch haben wir, soweit ich weiß, nicht alle davon interviewt? Korrigiert mich, wenn ich mich dabei Irre. Aber als Ergebnisprotokoll wäre es doch auch interessant auf den ersten Blick erkenntlich zu haben, welche interviewt wurden und welche nicht?
-
-Demnach werden 4-6 Interviews angestrebt.
-
-### Interviewfragen
-
-Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) gesammelt.
+-->
 
 
-### Interviews & Zusammenfassung
+## Teil 1 - 4.11. | 11-13 Uhr
 
-* Interview mit Anja Bertels [Interview-Anja-Bertels-20.11.2020](./Interview-Anja-Bertels-20.11.2020), [Aufzeichnung](https://th-koeln.sciebo.de/s/N4Pr3nKGsVp6EOz) Passwort im Discord
-* Interview mit Olga und Igor Gorodinski [Interview Olga und Igor Gorodinski 22.11.2020](./Interview-Olga-und-Igor-Gorodinski-22.11.2020)
+### Tooling
 
-> Frage Patrick:  Die Aufteilung in die entsprechenden Tage finde ich sinnvoll. Jedoch stört es etwas den Lesefluss, wenn die Interviewergebnisse am Tag 1 und am Tag 2 erwähnt werden. Können wir die zusammenfassen?
+Für den ersten Teil des Design Sprints wurden verschiedene Entscheidungen hinsichtlich der zu verwendeten Tools für das Remote-Arbeiten getroffen. Die Kommunikation (Text und Voice) findet dabei über **Discord** statt. **Miro** wird verwendet für die kollaborative Erstellung der in den Design Sprints zu entwerfenden Artefakte (Maps, Storyboards etc.). Die Organisation des Projekts wird über [GitHub Projects](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects) verwaltet. Die Dokumentation wird via GitHub Repo und dessen Wiki abgebildet.
+
+[Projektboard zu Sprint Day 1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/1)  
+[Miro Board unserer Gruppe](https://miro.com/app/board/o9J_kgM1N9U=/)
+
+### Interviews
+
+Mögliche Fragen befinden sich im [Interviewleitfaden](./Interviewleitfaden).
+
+Die zu befragenden Personen differenzieren sich zwischen _Experten_ und _Kunstinteressierten_. Identifiziert wurden dabei:
+
+Name | Rolle | Transkript
+---- | ----- | ----------
+Herr Prof. Christian Noss | ProductOwner/Experte | [Zusammenfassung](./Interview-Herr-Prof.-Noss-02.12.2020)
+Herr Prof. Dr. Gunnar Heydenreich | Experte LCA | Zusammenfassung auf Bitte nicht veröffentlicht
+Herr Daniel Görres | Experte LCA | Zusammenfassung auf Bitte nicht veröffentlicht
+Frau und Herr Gorodinski | Kunstinteressierte | [Zusammenfassung](./Interview-Olga-und-Igor-Gorodinski-22.11.2020)
+Frau Anja Bertels | Kunstinteressierte | [Zusammenfassung](./Interview-Anja-Bertels-20.11.2020)
 
 ---
 
 ## Teil 2 - 25.11. | 11-13 Uhr
 
 Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept/p1-25-11/
-
-* Interviews durchführen
-    * Prof. Noss | Wann: 2.12. 8:30 Uhr | Wer: Pascal, Javad und Anna | [Zusammenfassung](./Interview-Herr-Prof.-Noss-02.12.2020)
-    * Prof. Heydenreich | Wann: 2.12. 15 Uhr | Wer: Shabnam, Valeria und Anna (auf Bitte von Herrn Heydenreich wird die Zusammenfassung nicht im Wiki veröffentlicht)
-    * Herr Görres | Wann: 3.12. 10 Uhr | Wer: Valeria und Anna (auf Bitte von Herrn Görres wird die Zusammenfassung nicht im Wiki veröffentlicht)
 
 Für den zweiten Teil des 1. Sprinttages stand die Konkretisierung eines strukturierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im [Miro Board](https://miro.com/app/board/o9J_kgM1N9U=/)) befinden sich im [Interviewleitfaden](./Interviewleitfaden). Als nächstes steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lassen, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Herrn Görres zu reduzieren. Aus den Interviews erhoffen wir uns weitere [Projektideen](./Ideensammlung).
 
@@ -72,7 +81,6 @@ Nachdem ein weiteres Brainstorming in dem Seminar _Business Innovations_ durchge
 ![Ideensammlung aus Whiteboard](ideensammlung-wtw.png "Ideensammlung aus Whiteboard")
 
 Für das weitere Vorgehen wird sich vertiefend mit einem *Bildvergleich* beschäftigt. Insbesondere aus den Experten Interviews konnte der Bedarf für solch eine Funktionalität wahrgenommen werden.
-
 
 ### HMW-Fragen erstellen und clustern
 
@@ -99,7 +107,6 @@ Nachdem wir die _How might we_ Fragen aus den Interviews extrahiert und auf dem 
 Im Sheet der HMWs befinden sich drei Kategorien: UI/UX, Kunst Erkenntnis sowie technische Anforderung. 
 Diese Kategorisierung soll dem Team helfen einen Überblick über die Frage zu erhalten und schafft gleichzeitig einen Periodisierung der zu bearbeitenden Thematiken in den folgenden Sprint Tagen.
 > @todo Grund für Kategorieren kurz erklären oder aus HMW Sheet entfernen 
-
 
 ---
 
