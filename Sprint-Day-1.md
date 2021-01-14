@@ -38,6 +38,8 @@ Die zu befragenden Personen differenzieren sich zwischen _Experten_ und _Kunstin
 * Frau [Anja Bertels](https://github.com/AnleAnja) (Expertin aus LCA Projekt)
 * Art Designer
 
+> Frage Patrick:  Zu dem Zeitpunkt waren das die gewünschten Interviewpartner. Jedoch haben wir, soweit ich weiß, nicht alle davon interviewt? Korrigiert mich, wenn ich mich dabei Irre. Aber als Ergebnisprotokoll wäre es doch auch interessant zu auf den ersten Blick erkenntlich zu haben, welche interviewt wurden und welche nicht?
+
 Demnach werden 4-6 Interviews angestrebt.
 
 ### Interviewfragen
@@ -49,6 +51,8 @@ Mögliche Fragen werden im [Issue #1](https://github.com/Narua2010/Projekt-1-Vis
 
 * Interview mit Anja Bertels [Interview-Anja-Bertels-20.11.2020](./Interview-Anja-Bertels-20.11.2020), [Aufzeichnung](https://th-koeln.sciebo.de/s/N4Pr3nKGsVp6EOz) Passwort im Discord
 * Interview mit Olga und Igor Gorodinski [Interview Olga und Igor Gorodinski 22.11.2020](./Interview-Olga-und-Igor-Gorodinski-22.11.2020)
+
+> Frage Patrick:  Die Aufteilung in die entsprechenden Tage finde ich sinnvoll. Jedoch stört es etwas den Lesefluss, wenn die Interviewergebnisse am Tag 1 und am Tag 2 erwähnt werden. Können wir die zusammenfassen?
 
 ---
 
@@ -117,6 +121,8 @@ Diese Vision soll für alle Beteiligten, die an diesem Projekt arbeiten, als _Mo
 
 > @all: hab das LTG bzgl. "neue Möglichkeiten" konkretisiert. Einverstanden mit dieser Fassung?
 
+> Feedback Patrick: An sich finde ich diese Fassung in Ordnung. Würde aber ggf. den Teil "[...], das Entdeckens neuer Erkenntnisse zu ermöglichen." mit "[...], das Entdeckens neuer Erkenntnisse zu vereinfachen." Da es prinzipiell jetzt auch schon möglich ist, aber auf eine komplizierte Art und Weise.
+
 ---
 
 ### Sprint Questions
@@ -128,8 +134,13 @@ Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den komm
 * Können wir es schaffen, dass die Darstellung verständlich ist?
 * Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
 * Kann ein Bildvergleich überhaupt neue Erkenntnisse schaffen? (@Patrick bitte deine Ausführung zu dem Begriff _Mehrwert_ nochmal reflektieren und ergänzen. Danke :))
+> Feedback Patrick: Kann ein Bildvergleich überhaupt einen Mehrwert in Form von Wissensvermittlung, Neuentdeckung der Artefakte oder einem vereinfachten Umgang mit dem Archiv für den Nutzer schaffen?
+
 
 > @all: Gerne sonst nochmal die Fragen umformulieren, um diese messbar zu machen.
+
+> Feedback Patrick: 
+> 1. Können wir als die Projektbetreuer es schaffen, dass die Darstellung für alle Nutzer des Archivs verständlich ist, sodass auch Nutzer ohne das entsprechende Technische Know-How ohne entsprechende Probleme alle Funktionen nutzen können.
 
 ---
 
