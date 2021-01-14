@@ -61,9 +61,9 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
     * Prof. Heydenreich | Wann: 2.12. 15 Uhr | Wer: Shabnam, Valeria und Anna (auf Bitte von Herrn Heydenreich wird die Zusammenfassung nicht im Wiki veröffentlicht)
     * Herr Görres | Wann: 3.12. 10 Uhr | Wer: Valeria und Anna (auf Bitte von Herrn Görres wird die Zusammenfassung nicht im Wiki veröffentlicht)
 
-Für den zweiten Teil des 1. Sprinttages stand die Konkretisierung eines strukturierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im [Miro Board](https://miro.com/app/board/o9J_kgM1N9U=/)) findet sich im [Interviewleitfaden](./Interviewleitfaden). Als nächstes steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lässt, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Herrn Görres zu reduzieren. Aus den Interviews erhoffen wir uns weitere [Projektideen](./Ideensammlung).
+Für den zweiten Teil des 1. Sprinttages stand die Konkretisierung eines strukturierten Interviewleitfadens im Fokus. Die gemeinsam überlegten Interviewfragen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1) und priorisiert im [Miro Board](https://miro.com/app/board/o9J_kgM1N9U=/)) befinden sich im [Interviewleitfaden](./Interviewleitfaden). Als nächstes steht nun die Durchführung der offenen Interviews an. Dabei wurde entschieden, dass die bereits sehr guten Ergebnisse aus den Gesprächen mit Anja Bertels und Frau und Herrn Gorodinski uns zu der Entscheidung kommen lassen, die weiteren Gespräche auf den Projekt-Owner Herrn Prof. Noss, Herrn Prof. Heydenreich und Herrn Görres zu reduzieren. Aus den Interviews erhoffen wir uns weitere [Projektideen](./Ideensammlung).
 
-Nachdem die offenen Interviews durchgeführt und während des _Business Innovations_ nochmal ein Brainstorming durchgeführt wurde, konnten wir einige Ideen zum Thema identifizieren.
+Nachdem ein weiteres Brainstorming in dem Seminar _Business Innovations_ durchgeführt und die ausstehenden Interviews geführt wurden, konnten wir einige Ideen zum Thema identifizieren. 
 
 ![Ideensammlung aus Whiteboard](ideensammlung-wtw.png "Ideensammlung aus Whiteboard")
 
@@ -72,7 +72,7 @@ Für das weitere Vorgehen wird sich vertiefend mit einem *Bildvergleich* beschä
 
 ### HMW-Fragen erstellen und clustern
 
-Auf Basis der gemachten Interviews und den eigenen Gedanken der Teammitgliedern wollen wir nun diese kollektivieren und ordnen, um die interessantesn Aspekte für den weiteren Prozess zu erarbeiten. Dies erreichen wir mit der Methode der _How Might We ..._ Fragen. Diese Methode wird wie folgt durchgeführt:
+Auf Basis der durchgeführten Interviews und den eigenen Gedanken der Teammitgliedern wollen wir nun diese kollektivieren und ordnen, um die interessanten Aspekte für den weiteren Prozess zu erarbeiten. Dies erreichen wir mit der Methode der _How Might We ..._ Fragen. Diese Methode wird wie folgt durchgeführt:
 
 1. Jedes Teammitglied nimmt sich ein Sticknote mit dem HMW-Tag 
 2. Einmal tief durchatmen
@@ -84,17 +84,18 @@ Zum Beispiel: _Wie könnten wir einen Bildvergleich technisch realisieren?_
 
 ![How Might We](how-might-we.png "How Might We")
 
-Nachdem wir die _How might we_ Fragen aus den Interviews extrahiert und auf dem Miroboard zusammengestellt und sortiert haben, sind wir in die Abstimmung gegangen. Die folgenden HMWs wurden die meisten Punkte zugewiesen:
+Nachdem wir die _How might we_ Fragen aus den Interviews extrahiert und auf dem Miroboard zusammengestellt und sortiert haben, sind wir in die Abstimmung gegangen. Den folgenden HMWs wurden die meisten Punkte zugewiesen:
 
-* Wie Würden wir die Darstellung für nicht-ITler verständlich machen?
+* Wie würden wir die Darstellung für nicht-ITler verständlich machen?
 * Wie würden wir die Informationen einfacher darstellen?
 * ... enable a more effective comparison of images?
 * Wie können wir einen Bildvergleich technisch realisieren?
 * ... connect different types of data?
 
 Im Sheet der HMWs befinden sich drei Kategorien: UI/UX, Kunst Erkenntnis sowie technische Anforderung. 
+Diese Kategorisierung soll dem Team helfen einen Überblick über die Frage zu erhalten und schafft gleichzeitig einen Periodisierung der zu bearbeitenden Thematiken in den folgenden Sprint Tagen.
+> @todo Grund für Kategorieren kurz erklären oder aus HMW Sheet entfernen 
 
-> @todo Grund für Kategorieren kurz erklären oder aus HMW Sheet entfernen
 
 ---
 
@@ -110,7 +111,7 @@ Für den dritten Teil stand die Entwicklung und Abstimmung des _Long-Term-Goals_
 
 Für das Long-Term-Goal des Projektes konnten wir uns auf das folgende Ziel einigen:
 
-#### **Wir machen das Projekt, um den Menschen, die am und um das Lucas Cranach Archivs arbeiten und wirken, mit einer neue interaktive Bildanalyse, das Entdeckens neuer Erkenntnisse zu ermöglichen.**
+#### **Wir machen das Projekt, um den Menschen, die am und um das Lucas Cranach Archiv arbeiten und wirken, mit einer neue interaktive Bildanalyse, das Entdeckens neuer Erkenntnisse zu ermöglichen.**
 
 Diese Vision soll für alle Beteiligten, die an diesem Projekt arbeiten, als _Motivation_ und _Richtschnur_ dienen.
 
@@ -122,7 +123,7 @@ Diese Vision soll für alle Beteiligten, die an diesem Projekt arbeiten, als _Mo
 
 ![Sprint Questions](sprint-questions.png "Sprint Questions")
 
-Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den kommenden Sprint-Tage begleiten und zur Überprüfung und Erreichung unserer Ziele helfen sollen.
+Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den kommenden Sprint-Tage begleiten und zur Überprüfung und Erreichung unserer Ziele beitragen sollen.
 
 * Können wir es schaffen, dass die Darstellung verständlich ist?
 * Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
