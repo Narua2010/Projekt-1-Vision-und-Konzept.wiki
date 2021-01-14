@@ -1,4 +1,4 @@
-## Ziele/Deliverables für Sprint Tag 1
+## Ziele/Deliverables
 
 - [x] Tooling, Orga und Rollen auswählen sowie zuweisen
 - [x] Interviewfragen konzipieren und ordnen (siehe [Issue #1](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/1))
@@ -14,8 +14,6 @@
 - [x] Lightning-Demos sammeln
 - [ ] alle 4-Part Sketching für Sprint Tag 2 vorbereiten 
 - [ ] Textuelle und formale Finalisierung des 1. Sprinttages
-
-
 
 <!--
 
@@ -104,9 +102,7 @@ Nachdem wir die _How might we_ Fragen aus den Interviews extrahiert und auf dem 
 * Wie können wir einen Bildvergleich technisch realisieren?
 * ... connect different types of data?
 
-Im Sheet der HMWs befinden sich drei Kategorien: UI/UX, Kunst Erkenntnis sowie technische Anforderung. 
-Diese Kategorisierung soll dem Team helfen einen Überblick über die Frage zu erhalten und schafft gleichzeitig einen Periodisierung der zu bearbeitenden Thematiken in den folgenden Sprint Tagen.
-> @todo Grund für Kategorieren kurz erklären oder aus HMW Sheet entfernen 
+Im Sheet der HMWs befinden sich drei Kategorien: UI/UX, Kunst Erkenntnis sowie technische Anforderung. Diese Kategorisierung soll dem Team helfen eine Ordnung über die Fragen zu erhalten und schafft gleichzeitig einen Priorisierung der zu betrachtenden Thematiken in den folgenden Sprint Tagen.
 
 ---
 
@@ -122,13 +118,9 @@ Für den dritten Teil stand die Entwicklung und Abstimmung des _Long-Term-Goals_
 
 Für das Long-Term-Goal des Projektes konnten wir uns auf das folgende Ziel einigen:
 
-#### **Wir machen das Projekt, um den Menschen, die am und um das Lucas Cranach Archiv arbeiten und wirken, mit einer neue interaktive Bildanalyse, das Entdeckens neuer Erkenntnisse zu ermöglichen.**
+#### **Wir machen das Projekt, um den Menschen, die am und um das Lucas Cranach Archiv arbeiten und wirken, mit einer neuen interaktiven Bildanalyse, das Entdecken neuer Erkenntnisse zu ermöglichen.**
 
 Diese Vision soll für alle Beteiligten, die an diesem Projekt arbeiten, als _Motivation_ und _Richtschnur_ dienen.
-
-> @all: hab das LTG bzgl. "neue Möglichkeiten" konkretisiert. Einverstanden mit dieser Fassung?
-
-> Feedback Patrick: An sich finde ich diese Fassung in Ordnung. Würde aber ggf. den Teil "[...], das Entdeckens neuer Erkenntnisse zu ermöglichen." mit "[...], das Entdeckens neuer Erkenntnisse zu vereinfachen." Da es prinzipiell jetzt auch schon möglich ist, aber auf eine komplizierte Art und Weise.
 
 ---
 
@@ -138,16 +130,9 @@ Diese Vision soll für alle Beteiligten, die an diesem Projekt arbeiten, als _Mo
 
 Neben dem Long-Term-Goal wurden drei Sprint-Fragen erstellt, die uns in den kommenden Sprint-Tage begleiten und zur Überprüfung und Erreichung unserer Ziele beitragen sollen.
 
-* Können wir es schaffen, dass die Darstellung verständlich ist?
+* Können wir als die Projektbetreuer es schaffen, dass die Darstellung für alle Nutzer des Archivs verständlich ist, sodass auch Nutzer ohne das entsprechende technische Know-How alle Funktionen nutzen können.
 * Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
-* Kann ein Bildvergleich überhaupt neue Erkenntnisse schaffen? (@Patrick bitte deine Ausführung zu dem Begriff _Mehrwert_ nochmal reflektieren und ergänzen. Danke :))
-> Feedback Patrick: Kann ein Bildvergleich überhaupt einen Mehrwert in Form von Wissensvermittlung, Neuentdeckung der Artefakte oder einem vereinfachten Umgang mit dem Archiv für den Nutzer schaffen?
-
-
-> @all: Gerne sonst nochmal die Fragen umformulieren, um diese messbar zu machen.
-
-> Feedback Patrick: 
-> 1. Können wir als die Projektbetreuer es schaffen, dass die Darstellung für alle Nutzer des Archivs verständlich ist, sodass auch Nutzer ohne das entsprechende Technische Know-How ohne entsprechende Probleme alle Funktionen nutzen können.
+* Kann ein Bildvergleich überhaupt einen Mehrwert in Form von Wissensvermittlung, Neuentdeckung der Artefakte oder einem vereinfachten Umgang mit dem Archiv für den Nutzer schaffen?
 
 ---
 
@@ -208,4 +193,4 @@ Zur fünften Session werden Lightning Demos auf Basis des Mappings recherchiert.
 
 ---
 
-[**Von hier zu Sprint-Tag 2**](../Sprint-Day-2)
+[**Von hier zu Sprint-Tag 2**](Sprint-Day-2)
