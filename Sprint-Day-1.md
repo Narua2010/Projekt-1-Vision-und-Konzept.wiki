@@ -139,7 +139,8 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
 
 ![Mapping](mapping.png "Mapping")
 
-> @todo Map kurz erklären und die Entscheidung des Deciders aufnehmen
+Um uns ein besseres Bild einer Lösung vorstellen zu können, wurde vom Team eine Customer Journey Map erstellt. Durch die Beschäftigung mit der Frage "Wie wird der Kunde mit unserem Produkt interagieren?" können wir als Team mögliche Problempunkte einfacher identifizieren und unsere Perspektive auf das Produkt erweitern. Hierfür wurden zunächst einfache erste Anhaltspunkte für die Map gesetzte: "Discover", "Learn", "Use" und "Goal" wobei dieser unser Long Term Goal repräsentiert. Diese beschreiben grob den Verlauf einer möglichen Interaktion mit unserem Produkt. Auf der linken Seite der Map befinden sich die, für die Interaktion, gewählten Akteure. Dazwischen wurden vom gesamten Team Schritte eingefügt die sich an den Anhaltspunkten der Map orientieren und durch Verbindungen zeigen wie eine Akteure zu dem Endergebnis gelangt.   
+> @todo drüberlesen und absegnen und die Entscheidung des Deciders aufnehmen
 
 ---
 
