@@ -38,7 +38,7 @@ Die zu befragenden Personen differenzieren sich zwischen _Experten_ und _Kunstin
 * Frau [Anja Bertels](https://github.com/AnleAnja) (Expertin aus LCA Projekt)
 * Art Designer
 
-> Frage Patrick:  Zu dem Zeitpunkt waren das die gewünschten Interviewpartner. Jedoch haben wir, soweit ich weiß, nicht alle davon interviewt? Korrigiert mich, wenn ich mich dabei Irre. Aber als Ergebnisprotokoll wäre es doch auch interessant zu auf den ersten Blick erkenntlich zu haben, welche interviewt wurden und welche nicht?
+> Frage Patrick:  Zu dem Zeitpunkt waren das die gewünschten Interviewpartner. Jedoch haben wir, soweit ich weiß, nicht alle davon interviewt? Korrigiert mich, wenn ich mich dabei Irre. Aber als Ergebnisprotokoll wäre es doch auch interessant auf den ersten Blick erkenntlich zu haben, welche interviewt wurden und welche nicht?
 
 Demnach werden 4-6 Interviews angestrebt.
 
