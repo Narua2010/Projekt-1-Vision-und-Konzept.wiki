@@ -1,4 +1,4 @@
-## Ziele/Deliverables für Sprint Tag 2
+## Ziele/Deliverables
 
 - [ ] 4-Part Sketching individuell durchführen
 - [ ] jeder hat eine _Solution Sketch_
