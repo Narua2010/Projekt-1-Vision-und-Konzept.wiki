@@ -9,11 +9,9 @@
 - [x] aus Informationen _How Might We's_ entwerfen
 - [x] Longterm Ziel festgelegt haben (siehe [Issue #2](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/issues/2))
 - [x] Sprint Questions erstellen
-- [x] Map erstellen
-- [ ] verschiedene Nutzer Journey entwerfen
+- [x] User-Joruney Map erstellen
 - [x] Lightning-Demos sammeln
-- [ ] alle 4-Part Sketching für Sprint Tag 2 vorbereiten 
-- [ ] Textuelle und formale Finalisierung des 1. Sprinttages
+- [x] Textuelle und formale Finalisierung des 1. Sprinttages
 
 <!--
 
