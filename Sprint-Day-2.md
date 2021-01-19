@@ -5,3 +5,9 @@
 - [ ] Tool für Storyboard auswählen
 
 ### Day 2 Session vom 20.01.
+
+#### Solution Sketches
+
+#### Entscheidungen
+
+#### Storyboard
