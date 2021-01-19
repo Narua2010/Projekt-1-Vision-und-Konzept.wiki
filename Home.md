@@ -14,7 +14,7 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ## ToDo
 
-- [ ] Sprint Tag 1
+- [x] Sprint Tag 1
 - [ ] Sprint Tag 2
 - [ ] Sprint Tag 3
 - [ ] Sprint Tag 4
