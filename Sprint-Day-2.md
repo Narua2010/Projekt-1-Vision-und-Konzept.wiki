@@ -8,6 +8,12 @@
 
 #### Solution Sketches
 
+@todo die einzelnen Lösungen als Screenshot aufnehmen  
+
 #### Entscheidungen
+
+@todo Begründung der einzelnen Entscheidungen aufnehmen
+
+#### User-Test-Flow
 
 #### Storyboard
