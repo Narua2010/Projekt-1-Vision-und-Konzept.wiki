@@ -1,10 +1,22 @@
 ## Ziele/Deliverables
 
-- [ ] 4-Part Sketching individuell durchführen
-- [ ] jeder hat eine _Solution Sketch_
-- [ ] Tool für Storyboard auswählen
+- [x] 4-Part Sketching individuell durchführen
+- [x] jeder hat eine _Solution Sketch_
+- [ ] Solutions auswählen
+- [x] User-Test-Flow erstellen
+- [ ] Storyboard entwerfen
+- [ ] Klick-Prototyp entwickeln (Figma, PowerPoint?)
+- [ ] Tester für Prototyp finden
 
-### Day 2 Session vom 20.01.
+
+## Day 2 Session vom 20.01.
+
+### Vormittag
+
+Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidungen_ im Fokus. Jedes Teammitglied stellte seins Solutions
+
+#### Solution Sketches
+
 
 #### Solution Sketches
 
@@ -14,6 +26,8 @@
 
 @todo Begründung der einzelnen Entscheidungen aufnehmen
 
-#### User-Test-Flow
+#### User-Test-Flows
 
 #### Storyboard
+
+#### Prototyp
