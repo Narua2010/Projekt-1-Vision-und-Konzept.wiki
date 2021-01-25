@@ -12,7 +12,7 @@
 
 ### Vormittag
 
-Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidungen_ im Fokus. Jedes Teammitglied stellte seine mögliche Lösung in einer _Galerie_ auf dem Miroboard zur Verfügung. Das Team ging in die individuelle Betrachtung jeder einzelnen Lösung und hatte die Aufgabe an alle Stellen, die eine gute Idee darstellt, Punkte anzufügen. Dieses Vorgehen nennt sich Heat-Map und hilft dabei interessante Funktionen direkt sichtbar zu machen. Nachdem jedes Teammitglied ausreichend Zeit erhalten hatte, stellte die Moderatorin (Facilitator Anna) jedes Konzept anhand der Selbstbeschreibung vor. Dabei ging Sie neben der dargestellten Funktionen zusätzlich auf die _Big Ideas_, den _Most wanted Features_ und etwaige Fragen aus dem _Heat Map_ ein. Anschließend konnt der _Creator_ auf nicht genannte Punkt eingehen und sein Konzept kurz argumentieren. Zm Abschluss erhielt der _Entscheider_ (Patrick) die Aufgabe seine finalen Punkte auf die anzustrebende _Solution Sketch_ anzupinnen. im folgenden wird auf die einzelnen _Solution Sketches_ eingegangen.
+Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidungen_ im Fokus. Jedes Teammitglied stellte seine mögliche Lösung in einer _Galerie_ auf dem Miroboard zur Verfügung. Das Team ging in die individuelle Betrachtung jeder einzelnen Lösung und hatte die Aufgabe an alle Stellen, die eine gute Idee darstellt, Punkte anzufügen. Dieses Vorgehen nennt sich Heat-Map und hilft dabei interessante Funktionen direkt sichtbar zu machen. Nachdem jedes Teammitglied ausreichend Zeit erhalten hatte, stellte die Moderatorin (Facilitator Anna) jedes Konzept anhand der Selbstbeschreibung vor. Dabei ging Sie neben der dargestellten Funktionen zusätzlich auf die _Big Ideas_, den _Most wanted Features_ und etwaige Fragen aus dem _Heat Map_ ein. Anschließend konnt der _Creator_ auf nicht genannte Punkt eingehen und sein Konzept kurz argumentieren. Zum Abschluss erhielt der _Entscheider_ (Patrick) die Aufgabe seine finalen Punkte auf die anzustrebende _Solution Sketch_ anzupinnen. Im folgenden wird auf die einzelnen _Solution Sketches_ eingegangen.
 
 #### Solution Sketches
 
@@ -20,19 +20,19 @@ Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidung
 
 ![Solution Sketches](solution-sketches.jpg "Solution Sketches")
 
-##### The Comparion
+#### The Comparion
 
 ![The Comparion](the-comparion.jpg "The Comparion")
 
-##### Full Size Slider
+#### Full Size Slider
 
 ![Full Size Slider](full-size-slider.jpg "Full Size Slider")
 
-##### Aligator
+#### Aligator
 
 ![Aligator](aligator.jpg "Aligator")
 
-##### Der Konfigurator
+#### Der Konfigurator
 
 ![Der Konfigurator](der-konfigurator.jpg "Der Konfigurator")
 
