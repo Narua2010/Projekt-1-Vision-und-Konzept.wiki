@@ -1,3 +1,3 @@
-## Ziele/Deliverables für Sprint Tag 4
+## Ziele/Deliverables
 
-- [ ] ToDo
+- [ ] Tester für Prototyp finden

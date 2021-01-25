@@ -1,3 +1,11 @@
-## Ziele/Deliverables für Sprint Tag 3
+## Ziele/Deliverables
 
-- [ ] ToDo
+- [ ] Klick-Prototyp entwickeln mit Figma
+
+
+### Klick-Prototyp
+
+
+---
+
+[**Von hier zu Sprint-Tag 4**](Sprint-Day-4)
