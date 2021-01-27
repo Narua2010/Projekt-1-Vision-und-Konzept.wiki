@@ -4,7 +4,7 @@
 - [x] jeder hat eine _Solution Sketch_
 - [x] Solutions auswählen
 - [x] User-Test-Flow erstellen
-- [ ] Storyboard entwerfen
+- [x] Storyboard entwerfen
 
 ## Day 2 Session vom 20.01.
 
@@ -49,6 +49,12 @@ Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidung
 ![User-Test-Flows](user-test-flows.png "User-Test-Flows")
 
 #### Storyboard
+
+Aus den User-Test-Flows und unseren Sprintfragen, haben wir das Storyboard für den Prototypen für den dritten Sprint entworfen. Besonderes Augenmerk richteten wir auf die erste Sprintfrage: _Können wir als die Projektbetreuer es schaffen, dass die Darstellung für alle Nutzer des Archivs verständlich ist, sodass auch Nutzer ohne das entsprechende technische Know-How alle Funktionen nutzen können._ Dementsprechend haben wir die Möglichkeit eines _Guides_ durch die Funktionalitäten des Bildvergleichs aufgenommen. Das folgende Storyboard zeigt unseren Entwicklungsprozess als Übersicht. 
+
+Siehe [Miroboard](https://miro.com/app/board/o9J_kgM1N9U=/) für eine Detailansicht.
+
+![Storyboard](storyboard-overview.png "Storyboard")
 
 ---
 
