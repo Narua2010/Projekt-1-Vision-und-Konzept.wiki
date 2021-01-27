@@ -7,9 +7,10 @@ Das _Projekt 1 - Vision und Konzept_ des Masters Medieninformatik - Schwerpunkt 
 
 ## Gruppe
 
-Facilitytor: [Anna Subach](https://github.com/annasubach)<br>
-Decider: Prof. Christian Noss / [Patrick Albus](https://github.com/Narua2010)  
-Documentory: [Pascal Schorde](https://github.com/p2sk)<br>
+ProductOwner: [Prof. Christian Noss](https://github.com/cnoss)  
+Facilitytor: [Anna Subach](https://github.com/annasubach)  
+Decider: [Patrick Albus](https://github.com/Narua2010)  
+Documentory: [Pascal Schorde](https://github.com/p2sk)  
 Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ## ToDo
