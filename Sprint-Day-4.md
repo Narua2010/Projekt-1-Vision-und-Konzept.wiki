@@ -12,3 +12,5 @@ Herr Daniel Görres | Experte LCA | Zusammenfassung auf Bitte nicht veröffentli
 Frau und Herr Gorodinski | Kunstinteressierte | [Zusammenfassung](./Interview-Olga-und-Igor-Gorodinski-22.11.2020)
 Frau Anja Bertels | Kunstinteressierte | [Zusammenfassung](./Interview-Anja-Bertels-20.11.2020)
 -->
+
+Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden](Leitfaden Nutzertests) erstellt
