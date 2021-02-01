@@ -14,7 +14,7 @@
 - [ ] Aufzeichnung der Stimme (Einverständniserklärung?) Unter der Bedingung das es nur für unsere interne Nutzung verwendet wird
 - [ ] Screen Sharing freigeben und bitten diesen zu teilen so das wir sehen was der Nutzer auswählt
 
-**Checkliste nach dem Test: **
+**Checkliste nach dem Test**
 - [ ] Wie intuitiv fanden Sie das System? 
 - [ ] Würden Sie dieses System nutzen?
 - [ ] Können Sie sich vorstellen das andere Personen bei der Nutzung dieses Systems Schwierigkeiten haben könnten? Wenn ja warum?
