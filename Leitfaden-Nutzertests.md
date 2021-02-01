@@ -1,10 +1,11 @@
-Checkliste vor dem Nutzertest
+**Checkliste vor dem Nutzertest**
 - [ ] Zoom Links zur Verfügung gestellt 
 - [ ] Fragebogen und Intro bereitstellen
 - [ ] Festlegen der Rollen (Sprecher und Beobachter)
 - [ ] Auseinandersetzung mit dem User Case
 - [ ] Aufnahme testen (Zusammenhang: Screen Sharing)
-Checkliste für den Test
+
+**Checkliste für den Test**
 - [ ] Begrüssung 
 - [ ] Vorstellung der Anwesenden (Kurz und nur wenn notwenig)
 - [ ] Erläuterung des Vorgehens 
@@ -12,7 +13,8 @@ Checkliste für den Test
 - [ ] Thinking-out-loud 
 - [ ] Aufzeichnung der Stimme (Einverständniserklärung?) Unter der Bedingung das es nur für unsere interne Nutzung verwendet wird
 - [ ] Screen Sharing freigeben und bitten diesen zu teilen so das wir sehen was der Nutzer auswählt
-Checkliste nach dem Test: 
+
+**Checkliste nach dem Test: **
 - [ ] Wie intuitiv fanden Sie das System? 
 - [ ] Würden Sie dieses System nutzen?
 - [ ] Können Sie sich vorstellen das andere Personen bei der Nutzung dieses Systems Schwierigkeiten haben könnten? Wenn ja warum?
