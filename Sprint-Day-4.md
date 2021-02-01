@@ -13,4 +13,4 @@ Frau und Herr Gorodinski | Kunstinteressierte | [Zusammenfassung](./Interview-Ol
 Frau Anja Bertels | Kunstinteressierte | [Zusammenfassung](./Interview-Anja-Bertels-20.11.2020)
 -->
 
-Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden Nutzertests](Leitfaden Nutzertests) erstellt
+Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Use Case für das Nutzerinterview formuliert um den Testern die zu testenden Funktionalitäten näher zu bringen. 
