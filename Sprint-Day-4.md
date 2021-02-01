@@ -13,4 +13,4 @@ Frau und Herr Gorodinski | Kunstinteressierte | [Zusammenfassung](./Interview-Ol
 Frau Anja Bertels | Kunstinteressierte | [Zusammenfassung](./Interview-Anja-Bertels-20.11.2020)
 -->
 
-Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden](Leitfaden Nutzertests) erstellt
+Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden Nutzertests](Leitfaden Nutzertests) erstellt
