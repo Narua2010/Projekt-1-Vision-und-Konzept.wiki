@@ -32,7 +32,7 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 * Warum wird Konfigurator nicht direkt angezeigt
 * **Zoomen als Funktion wird vermisst**
 * Komplexität vieler Schichten
-* Transparenz der Schichten?
+* Transparenz der Schichten? Auswahl Prozent der gezeigten Schicht (z.B. nur 80% der Röntgenschicht)
 * **Was passiert wenn mehrere Regler überlappen**
 * **Regler/Zoom sollte Einstellung merken**
 * PoC Technisch mit mehreren Reglern
@@ -43,6 +43,7 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 * Wie kann ein schneller Wechsel realisiert werden (alternatives Kontextmenü)?
 * Informationen zu den einzelnen Aufnahmen bereitstellen
 * **Wie können Regler verschwinden, wenn diese Wichtige stellen verdecken**
+* Anderes Verhältnis der Seite/des Gemälde ermöglichen. Konfiguration nimmt zu viel Platz ein bzw. der Platz wird dafür reserviert. vlt. den Konfiguration einschieben? 
 
 ### Anja Bertels
 
@@ -72,7 +73,7 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 * Informationen entdeckt
 * der Guide wird _nicht_ verständlich genug erklärt
 * mache Stellen sind intuitiv, machne nicht: der Guide sollte automatisch starten
-* Pfeile an Regler
+* Pfeile an Regler somit besseres Verständnis gesichert
 * **Zoomfunktion unerlässlich**
 * Welche Schwierigkeiten bei mehr als 3 Ebenen?
 * Regler überlappen?
