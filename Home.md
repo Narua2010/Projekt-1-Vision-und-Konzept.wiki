@@ -19,8 +19,9 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 - [ ] Sprint Tag 2
 - [ ] Sprint Tag 3
 - [ ] Sprint Tag 4
-- [ ] Backlog
-- [ ] Konzept/Projektdokumentation
+- [ ] User Stories
+- [ ] Backlog für Projekt 2
+- [ ] Konzept/Projektdokumentation (hier im Wiki)
 - [ ] Abschlusspräsentation
 
 ## Design Sprints
