@@ -13,6 +13,7 @@
 - [ ] Thinking-out-loud 
 - [ ] Aufzeichnung der Stimme (Einverständniserklärung?) Unter der Bedingung das es nur für unsere interne Nutzung verwendet wird
 - [ ] Screen Sharing freigeben und bitten diesen zu teilen so das wir sehen was der Nutzer auswählt
+- [ ] Figma Prototyp Link: https://www.figma.com/proto/D9ULeWiuxQ9mHHF1oXs62q/Cranach_Gruppe1?node-id=0%3A3&scaling=min-zoom
 
 **Checkliste nach dem Test**
 - [ ] Wie intuitiv fanden Sie das System? 
