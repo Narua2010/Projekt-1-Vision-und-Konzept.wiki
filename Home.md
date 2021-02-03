@@ -34,5 +34,14 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ### [Sprint Tag 4](Sprint-Day-4)
 
-### [Business Innovation](Business-Innovation)
+## User Stories
+
+## Backlog
+
+## Konzeption
+
+## Abschlusspräsentation
+
+
+<!-- ### [Business Innovation](Business-Innovation) -->
 
