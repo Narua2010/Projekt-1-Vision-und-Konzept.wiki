@@ -20,7 +20,7 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 - [ ] Sprint Tag 3
 - [ ] Sprint Tag 4
 - [ ] User Stories
-- [ ] Backlog für Projekt 2
+- [ ] Backlog für Projekt II
 - [ ] Konzept/Projektdokumentation (hier im Wiki)
 - [ ] Abschlusspräsentation
 
