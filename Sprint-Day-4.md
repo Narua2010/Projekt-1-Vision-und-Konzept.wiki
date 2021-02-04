@@ -129,6 +129,47 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 
 ### Gunnar Heydenreich
 
+### unser Prototyp
+
+* Erkennt das Tutorial nicht direkt und wird trotz der Infonotiz direkt auf den Slider aufmerksam
+* Findet es irritierend, dass der Schieberegler nur in einem begrentzten Bereich funktioniert
+* Vermisst die Zoom Funktion
+* Findet weitere Ebenen nicht direkt
+* Nachdem er das Tutorial gefunden hat, war er mit dieser Funktionsweise relativ überfordert
+* Versucht während dem Tutorial die Funktionen zu testen
+* Pixelgenaue Bildüberlagerung wurde angemerkt
+* Konfigurator wurde erst nach Eingriff der Moderation erkannt
+* Findet die Gesamtidee sehr attraktiv
+* Sieht eine Herausforderung in den unterschiedlichen Aufnahmen, durch Verzerrungen und unterschiedlicher Pixeldichte
+* Würde parallel den aktuellen Bildvergleich in Form eines Splitscreens nicht komplett aus den Augen verlieren sondern dies als weitere Option einbinden
+    * im Falle das ein Bildvergleich nicht mit Schiebereglern möglich ist => Button für weitere Option auf der Seite einbinden
+    * z.B. Links den Regler mit Original und UV Ansichten. Rechts eigenes Fenster mit der Infrarotansicht (je nach Bedürfnis)
+    * im weiteren Fenster (rechts) ggf. die maximale Auflösung anzeigen anstelle der Runtergerechneten Bilder für den Bildvergleich
+* Vermisst eine Info auf welcher Seite welcher Aufnahmetyp liegt im Bildvergleich 
+
+### Prototyp Gruppe 2
+
+* sieht den Vorteil, dass er zwei Ebenen zeitgleich sehen kann
+* sieht den Nachteill, dass er keinen scharfen Vergleich zwischen zwei Aufnahmetypen hat
+* Erkennt direkt, wie eine weitere Ebene hinzu bzw. entfernt werden kann
+* Hätte gerne eine weitere Funktion die Ebene zu entfernen ggf. beim Ebenenregler ein Rotes X
+* Pixelgenaue Bildüberlagerung wurde angemerkt
+* Vermisst die Zoomfunktion
+* Kann weitere Informationen aus dem Bild erkennen, da er das ganze Bild in der entsprechenden Schicht hat und nicht nur einen Teilvergleich wie beim Schieberegler
+* Würde vorschlagen die weiteren Aufnahmetypen, welche hinter dem (+) verborgen sind ggf. direkt als Thumbnail zu hinterlegen um die umständlichen Mehrklicks zu umgehen
+* Hat alle Funktionen ohne Probleme erkannt und fand es sehr verständlich
+* Ist sich unsicher ob er die Informationen unter i benötigt
+* Schlägt ebenfalls vor den aktuellen Bildvergleich in Form eines Splitscreen zu implementieren (siehe unser Prototyp)
+
+### Für beide Gruppen 
+
+* Er findet beide Ideen total Attraktiv
+* Er möchte den klassichen Einstieg behalten, welcher aktuell auf der Seite Vorhanden ist (Startseite => Gallerie => Übersicht mit Basis Informationen => Bildvergleich)
+* Findet boschproject.org mit dem Simultanscrollen im Splitscreen und die Multilayer Ansicht (Synchronized Image Viewer) sehr attraktiv und schlägt vor wir sollen diese uns ebenfalls ansehen
+* Im Best Case würde er beide Vergleiche auf der Seite kombiniert haben
+
+### unser Prototyp
+
 ### Zusammenfassung
 
 #### Elemente
