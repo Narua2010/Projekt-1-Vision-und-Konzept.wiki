@@ -28,7 +28,7 @@ Im zweiten Sprinttag wurden die individuellen _Solution Sketches_ vorgestellt, s
 
 #### Reflexion
 
-Der Prozess war verlief reibungslos. Auf Grundlage der Einführung von Herrn Koos und den bereitgestellten Materialen (Videos AJ&Smart und Sprintbuch) konnte der gesamte Sprinttag selbstständig durchgeführt werden. Teilweise kamen immer mal kleine Verständnisfragen, die im Team geklärt werden konnten. Zum Beispiel, ob das Storyboard Schleifen abbilden darf, oder die dargestellten Prozessschritte granular genug sind.
+Der Prozess verlief reibungslos. Auf Grundlage der Einführung von Herrn Koos und den bereitgestellten Materialen (Videos AJ&Smart und Sprintbuch) konnte der gesamte Sprinttag selbstständig durchgeführt werden. Teilweise kamen Verständnisfragen auf, die im Team geklärt werden konnte. Zum Beispiel, ob das Storyboard Schleifen abbilden darf, oder die dargestellten Prozessschritte granular genug sind.
 
 ### Sprinttag 3
 
@@ -43,7 +43,7 @@ Aus den Nutzertests erhielten wir umfangreiches Feedback zu den vorgestellten Id
 
 ## Phase 3 - Auswertung Nutzertests und Backlog
 
-Dieser Schritt steht als nächstes an und wird anschließend hier noch ergänzt.
+Dieser Schritt steht als nächstes an und wird anschließend ergänzt.
 
 # Gesamteindruck
 
