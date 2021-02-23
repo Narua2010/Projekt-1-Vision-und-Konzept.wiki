@@ -15,4 +15,7 @@
 * Nutzertests
   * [Leitfaden](Leitfaden-Nutzertests)
 
-* Sonstige
+* Sonstiges
+  * [Datenstrukturen LCA](Datenstrukturen)
+  * [Ideensammlung](Ideensammlung)
+  * [Prozessprotokoll/Reflexion](Prozessprotokoll-Reflexion)
