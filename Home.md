@@ -16,10 +16,10 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 ## ToDos
 
 - [x] Sprint Tag 1
-- [x] Sprint Tag 2
-- [x] Sprint Tag 3
-- [x] Sprint Tag 4
-- [ ] User Stories
+- [ ] Sprint Tag 2
+- [ ] Sprint Tag 3
+- [ ] Sprint Tag 4
+- [ ] User Stories?
 - [ ] Prozessprotokoll + Retrospektive
 - [ ] Backlog für Projekt II
 - [ ] Konzept/Projektdokumentation (hier im Wiki)
