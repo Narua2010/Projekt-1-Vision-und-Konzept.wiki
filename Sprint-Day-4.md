@@ -6,7 +6,9 @@
 
 ## Nutzertests
 
-| Bereiche/Elemente | Prof. Dr. Noss | Anja Bertels | Daniel Görres | Prod. Dr. Heydenreich |
+<!--
+
+| Bereiche/Elemente | Herr Prof. Noss | Frau Bertels | Herr Görres | Herr Prof. Dr. Heydenreich |
 | ---- | ----- | ---------- | ------- | --- |
 Rolle | PO / Experte | 
 Icons |
@@ -14,13 +16,398 @@ Schieberegler |
 Hilfetour | 
 Konfigurator | 
 Frau Anja Bertels |
-
-
-test
+-->
 
 <table border="1">
 <tr>
-<td>test</td>
+<th colspan="2">Bereiche<br>Elemente</th>
+<th>Herr Prof. Noss</th>
+<th>Frau Bertels</th>
+<th>Herr Prof. Dr. Heydenreich</th>
+<th>Herr Görres</th>
+</tr>
+<tr>
+    <td rowspan="2">Icons</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Klickt nicht auf die Info</li>
+            <li>Warum gibt es den Button zurück zur Galerie?</li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td rowspan="2">Informationen</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Informationen zu den einzelnen Aufnahmen bereitstellen</li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td rowspan="2">Schieberegler</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li>Schieber im Prototytp ist erkennbar</li>
+            <li>die Ebenen werden Verstanden, um diese zu verschieben</li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li><strong>Wie können Regler verschwinden, wenn diese Wichtige stellen verdecken?</strong></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td rowspan="2">Hilfetour</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Für den Guide nicht ganz klare Frage</li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td rowspan="2">Konfigurator</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Warum wird Konfigurator nicht direkt angezeigt?</li>
+            <li>Komplexität vieler Schichten</li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+</tr>
+<tr>
+    <td colspan="2">weitere Erkenntnisse / Fragen</td>
+    <td>
+        <ul>
+            <li>Hat die Funktionen schnell selbst erkundet</li>
+            <li>Fand den Zugang nicht schwierig</li>
+            <li><strong>Zoomen als Funktion wird vermisst</strong></li>
+            <li>Transparenz der Schichten? Auswahl Prozent der gezeigten Schicht (z.B. nur 80% der Röntgenschicht)</li>
+            <li><strong>Was passiert wenn mehrere Regler überlappen?</strong></li>
+            <li>Welche Artefakt?</li>
+            <li><strong>Blendmodes der einzelnen Techniken (SVG, CSS, Canvas) testen</strong></li>
+            <li>Wie Pixelgenau muss es sein?</li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
 </tr>
 </table>
 
@@ -28,30 +415,9 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 
 ### Prof. Chrisitan Noss
 
-* Klickt erst auf Schieber
-* Für den Guide nicht ganz klare Frage
-* Kommt zur Galerie zurück
-* Klickt nicht auf die Info
-* Schieber im Prototytp ist erkennbar
-* die Ebenen werden Verstanden um diese zu verschieben
-* Prototyp
-* Hat die Funktionen schnell selbst erkundet
-* Fand den Zugang nicht schwierig
-* Warum gibt es den Button zurück zur Galerie?
-* Warum wird Konfigurator nicht direkt angezeigt
-* **Zoomen als Funktion wird vermisst**
-* Komplexität vieler Schichten
-* Transparenz der Schichten? Auswahl Prozent der gezeigten Schicht (z.B. nur 80% der Röntgenschicht)
-* **Was passiert wenn mehrere Regler überlappen**
 * **Regler/Zoom sollte Einstellung merken**
-* PoC Technisch mit mehreren Reglern
-* Welche Artefakt?
-* **Blendmodes der einzelnen Techniken (SVG, CSS, Canvas) testen**
-* **Wie Pixelgenau muss es sein?**
 * Im Zoom schnell mal an oder ausschalten
 * Wie kann ein schneller Wechsel realisiert werden (alternatives Kontextmenü)?
-* Informationen zu den einzelnen Aufnahmen bereitstellen
-* **Wie können Regler verschwinden, wenn diese Wichtige stellen verdecken**
 * Anderes Verhältnis der Seite/des Gemälde ermöglichen. Konfiguration nimmt zu viel Platz ein bzw. der Platz wird dafür reserviert. vlt. den Konfiguration einschieben? 
 
 ### Anja Bertels
