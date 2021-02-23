@@ -2,7 +2,7 @@
 
 - [x] Tester für Prototyp finden
 - [x] Nutzertests durchführen
-- [x] Erkenntnisse aus Tests zusammenfassen und ordnen
+- [ ] Erkenntnisse aus Tests zusammenfassen und ordnen
 
 ## Nutzertests
 
@@ -18,7 +18,7 @@ Konfigurator |
 Frau Anja Bertels |
 -->
 
-<table border="1">
+<table>
 <tr>
 <th colspan="2">Bereiche<br>Elemente</th>
 <th>Herr Prof. Noss</th>
