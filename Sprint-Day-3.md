@@ -10,7 +10,7 @@ Der dritte Sprinttag stand ganz im Zeichen der Entwicklung eines Prototyps. Gepl
 
 Eine zweite Version wurde im Nachgang in Figma realisiert, mit der Hoffung die Sliderfunktion darzustellen. Dies gelang auch hier nicht.
 
-Um den Prototypen so realisitsch wie möglich zu gestalten, haben wir den Rahmen eines Webbrowser und Screenshots einzelner Cranach Seiten genommen, um so den Weg unserer Usermap und Storyboards abzubilden.
+Für eine realistische Überprüfung der Idee sollte ein Proof-of-Concept erstellt werden.
 
 ---
 
