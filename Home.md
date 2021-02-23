@@ -13,13 +13,14 @@ Decider: [Patrick Albus](https://github.com/Narua2010)
 Documentory: [Pascal Schorde](https://github.com/p2sk)  
 Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
-## ToDo
+## ToDos
 
 - [x] Sprint Tag 1
-- [ ] Sprint Tag 2
-- [ ] Sprint Tag 3
-- [ ] Sprint Tag 4
+- [x] Sprint Tag 2
+- [x] Sprint Tag 3
+- [x] Sprint Tag 4
 - [ ] User Stories
+- [ ] Prozessprotokoll + Retrospektive
 - [ ] Backlog für Projekt II
 - [ ] Konzept/Projektdokumentation (hier im Wiki)
 - [ ] Abschlusspräsentation
@@ -34,13 +35,13 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ### [Sprint Tag 4](Sprint-Day-4)
 
-## User Stories
+## Prozessprotokoll
 
-## Backlog
-
-[Backlog](../../projects/3)
+## [Backlog](../projects/3)
 
 ## Konzeption
+
+## Proof-of-Concept
 
 ## Abschlusspräsentation
 

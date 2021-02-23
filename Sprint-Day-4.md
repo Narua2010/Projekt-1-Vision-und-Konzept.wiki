@@ -173,3 +173,7 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 ### Zusammenfassung
 
 #### Elemente
+
+---
+
+[**Zurück zu Sprint-Tag 3**](Sprint-Day-3) | [**Zurück zur Übersicht**](Home)

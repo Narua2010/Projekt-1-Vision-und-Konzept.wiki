@@ -12,7 +12,7 @@
 
 ### Vormittag
 
-Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidungen_ im Fokus. Jedes Teammitglied stellte seine mögliche Lösung in einer _Galerie_ auf dem Miroboard zur Verfügung. Das Team ging in die individuelle Betrachtung jeder einzelnen Lösung und hatte die Aufgabe an alle Stellen, die eine gute Idee darstellt, Punkte anzufügen. Dieses Vorgehen nennt sich Heat-Map und hilft dabei interessante Funktionen direkt sichtbar zu machen. Nachdem jedes Teammitglied ausreichend Zeit erhalten hatte, stellte die Moderatorin (Facilitator Anna) jedes Konzept anhand der Selbstbeschreibung vor. Dabei ging Sie neben der dargestellten Funktionen zusätzlich auf die _Big Ideas_, den _Most wanted Features_ und etwaige Fragen aus dem _Heat Map_ ein. Anschließend konnt der _Creator_ auf nicht genannte Punkt eingehen und sein Konzept kurz argumentieren. Zum Abschluss erhielt der _Entscheider_ (Patrick) die Aufgabe seine finalen Punkte auf die anzustrebende _Solution Sketch_ anzupinnen. Im folgenden wird auf die einzelnen _Solution Sketches_ eingegangen.
+Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidungen_ im Fokus. Jedes Teammitglied stellte seine mögliche Lösung in einer _Galerie_ auf dem Miroboard zur Verfügung. Das Team ging in die individuelle Betrachtung jeder einzelnen Lösung und hatte die Aufgabe an alle Stellen, die eine gute Idee darstellten, Punkte anzufügen. Dieses Vorgehen nennt sich _Heat-Map_ und hilft dabei interessante Funktionen direkt sichtbar zu machen. Nachdem jedes Teammitglied ausreichend Zeit erhalten hatte, stellte die Moderatorin (Facilitator Anna) jedes Konzept anhand der Selbstbeschreibung vor. Dabei ging sie neben der dargestellten Funktionen zusätzlich auf die _Big Ideas_, den _Most wanted Features_ und etwaige Fragen aus dem _Heat Map_ ein. Anschließend konnt der _Creator_ auf nicht genannte Punkt eingehen und sein Konzept kurz argumentieren. Zum Abschluss erhielt der _Entscheider_ (Patrick) die Aufgabe seine finalen Punkte auf die anzustrebende _Solution Sketch_ anzupinnen. Im folgenden wird auf die einzelnen _Solution Sketches_ eingegangen.
 
 #### Solution Sketches
 
@@ -23,6 +23,9 @@ Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidung
 #### The Comparion
 
 ![The Comparion](the-comparion.jpg "The Comparion")
+
+* **Big Idea**: Bildvergleich mit einer Bedienhilfe
+
 
 #### Full Size Slider
 
@@ -38,7 +41,11 @@ Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidung
 
 #### Entscheidung
 
-@todo Begründung der einzelnen Entscheidungen aufnehmen
+Das Team und der Entscheider haben sich für die Lösung _Der Konfigurator_ und die Idee _Howto Bildvergleich_ entschieden. Die folgenden Features wurden dabei als wichtig erachtet:
+
+* Konfiguration des Bildvergleichs
+* Zoom in und aus dem Gemälde
+* Guide zur 
 
 ---
 
@@ -50,7 +57,7 @@ Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidung
 
 #### Storyboard
 
-Aus den User-Test-Flows und unseren Sprintfragen, haben wir das Storyboard für den Prototypen für den dritten Sprint entworfen. Besonderes Augenmerk richteten wir auf die erste Sprintfrage: _Können wir als die Projektbetreuer es schaffen, dass die Darstellung für alle Nutzer des Archivs verständlich ist, sodass auch Nutzer ohne das entsprechende technische Know-How alle Funktionen nutzen können._ Dementsprechend haben wir die Möglichkeit eines _Guides_ durch die Funktionalitäten des Bildvergleichs aufgenommen. Das folgende Storyboard zeigt unseren Entwicklungsprozess als Übersicht. 
+Aus den User-Test-Flows und unseren Sprintfragen, haben wir das Storyboard für den Prototypen für den dritten Sprint Tag entworfen. Besonderes Augenmerk richteten wir auf die erste Sprintfrage: _Können wir als die Projektbetreuer es schaffen, dass die Darstellung für alle Nutzer des Archivs verständlich ist, sodass auch Nutzer ohne das entsprechende technische Know-How alle Funktionen nutzen können?_ Dementsprechend haben wir die Möglichkeit eines _Guides_ durch die Funktionalitäten des Bildvergleichs aufgenommen. Das folgende Storyboard zeigt unseren Entwicklungsprozess als Übersicht. 
 
 Siehe [Miroboard](https://miro.com/app/board/o9J_kgM1N9U=/) für eine Detailansicht.
 
@@ -58,4 +65,4 @@ Siehe [Miroboard](https://miro.com/app/board/o9J_kgM1N9U=/) für eine Detailansi
 
 ---
 
-[**Von hier zu Sprint-Tag 3**](Sprint-Day-3)
+[**Zurück zu Sprint-Tag 1**](Sprint-Day-1) | [**Zurück zur Übersicht**](Home) | [**Von hier zu Sprint-Tag 3**](Sprint-Day-3)

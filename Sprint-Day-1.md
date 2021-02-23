@@ -140,7 +140,23 @@ Ref: https://koos.github.io/mi-master-vuk/lehrveranstaltungen/vision-und-konzept
 
 ![Mapping](mapping.png "Mapping")
 
-Um uns ein besseres Bild einer Lösung vorstellen zu können, wurde vom Team eine Customer Journey Map erstellt. Durch die Beschäftigung mit der Frage "Wie wird der Kunde mit unserem Produkt interagieren?" können wir als Team mögliche Problempunkte einfacher identifizieren und unsere Perspektive auf das Produkt erweitern. Hierfür wurden zunächst einfache erste Anhaltspunkte für die Map gesetzte: "Discover", "Learn", "Use" und "Goal" wobei dieser unser Long Term Goal repräsentiert. Diese beschreiben grob den Verlauf einer möglichen Interaktion mit unserem Produkt. Auf der linken Seite der Map befinden sich die, für die Interaktion, gewählten Akteure. Dazwischen wurden vom gesamten Team Schritte eingefügt die sich an den Anhaltspunkten der Map orientieren und durch Verbindungen zeigen wie eine Akteure zu dem Endergebnis gelangt.
+Um uns ein besseres Bild einer Lösung vorstellen zu können, wurde vom Team eine Customer Journey Map erstellt. Durch die Beschäftigung mit der Frage "Wie wird der Kunde mit unserem Produkt interagieren?" können wir als Team mögliche Problempunkte einfacher identifizieren und unsere Perspektive auf das Produkt erweitern. Hierfür wurden zunächst einfache erste Anhaltspunkte für die Map gesetzte: **Discover**, **Learn**, **Use** und **Goal**. Zudem wurden die möglichen **Nutzer** in die Map aufgenommen.
+
+**Discover**
+
+Wie kommen die Nutzer auf unser Produkt? Mitarbeiter und technische Verantwortliche des LCA werden direkt über einen Link von der Archivseite zu der Landingpage gelangen. Kunstinteressierte werden wahrscheinlich über Suchmaschinen oder der Museums Webseite Zugang zu dem Produkt finden. Und andere Museen werden über das Netzwerk und die Kommunikation darüber zu der Landingpage gelangen.
+
+**Learn**
+
+Die Landingpage des LCA führt die Nutzer dann hin zum Bildvergleich.
+
+**Use**
+
+Im Bereich **Use** findet die Interaktion mit dem Produk statt. Verschiedene Wege können zum **Ziel** führen. Zudem finden die wesentlichen Sprintfragen hier ihren Platz.
+
+**Goal**
+
+Zum Schluss erreicht der Nutzer dann das Ziel, eine neue Erkenntnis gewonnen zu haben.
 
 > @todo Exemplarisches Vorgehen einmal durchspielen
 
@@ -192,4 +208,4 @@ Zur fünften Session werden Lightning Demos auf Basis des Mappings recherchiert.
 
 ---
 
-[**Von hier zu Sprint-Tag 2**](Sprint-Day-2)
+[**Zurück zur Übersicht**](Home) | [**Von hier zu Sprint-Tag 2**](Sprint-Day-2)
