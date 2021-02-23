@@ -23,6 +23,7 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 - [ ] Prozessprotokoll + Retrospektive
 - [ ] Backlog für Projekt II
 - [ ] Konzept/Projektdokumentation (hier im Wiki)
+- [ ] Proof-of-Concept erstellen
 - [ ] Abschlusspräsentation
 
 ## Design Sprints
