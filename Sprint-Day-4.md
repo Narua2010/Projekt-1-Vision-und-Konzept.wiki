@@ -1,10 +1,10 @@
 ## Ziele/Deliverables
 
-- [ ] Tester für Prototyp finden
-- [ ] Nutzertests durchführen
-- [ ] Erkenntnisse aus Tests zusammenfassen und ordnen
+- [x] Tester für Prototyp finden
+- [x] Nutzertests durchführen
+- [x] Erkenntnisse aus Tests zusammenfassen und ordnen
 
-## User-Tests
+## Nutzertests
 
 | Bereiche/Elemente | Prof. Dr. Noss | Anja Bertels | Daniel Görres | Prod. Dr. Heydenreich |
 | ---- | ----- | ---------- | ------- | --- |
@@ -15,7 +15,7 @@ Hilfetour |
 Konfigurator | 
 Frau Anja Bertels |
 
-Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Use Case für das Nutzerinterview formuliert um den Testern die zu testenden Funktionalitäten näher zu bringen. 
+Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert, um den Nutzer ein Ziel vorzugeben.
 
 ### Prof. Chrisitan Noss
 
@@ -171,6 +171,8 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 ### unser Prototyp
 
 ### Zusammenfassung
+
+* Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
 
 #### Elemente
 
