@@ -1,6 +1,4 @@
-# Prozessprotokoll und Reflexion
-
-Das folgende Doukment soll den bisherigen Konzeptionierungsprozess des _WTW Projekts I - Vision/Konzept_ protokollieren und in der Retrospektive reflektieren. Hierzu wird der Prozess in seine einzelnen Phasen aufgeteilt und individuell betrachtet. Gegenstand sollen das Vorgehen, die Methoden, die Ergebnisse und mögliche Verbesserungsvorschläge sein. Anzumerken ist, dass die Rahmenbedingung des Studierens in Pandemiesituation im Hinterkopf behalten werden muss.
+Das folgende Dokument soll den bisherigen Konzeptionierungsprozess von _WTW Projekt I - Vision/Konzept_ protokollieren und in der Retrospektive reflektieren. Hierzu wird der Prozess in seine einzelnen Phasen aufgeteilt und individuell betrachtet. Gegenstand sollen das Vorgehen, die Methoden, die Ergebnisse und mögliche Verbesserungsvorschläge sein. Anzumerken ist, dass die Rahmenbedingung (kürzeres Semester, ausschließlich Remote) das Studium für alle Beteiligten in der aktuellen Pandemiesituation vor neuen Herausforderungen stellt.
 
 ## Phase 1 - Projektvorstellung
 
@@ -8,35 +6,45 @@ Die Projektvorgestellung [_Can't Touch This_]() während des MMI Kick-Offs
 
 ### Reflexion
 
-Das Projekt wurde vom ProductOwner bewusst sehr offen gehalten und herausfordernd gestellt, um eine breite Perspektive auf die Darstellung einzelner Artefakte zu ermöglichen. Leider verursachte dies bei allen Studierenden (fächerübergreifend) Ratlosigkeit, wie oder was zu tun sei. Dies wurde dann während des Design Sprints weiter befördert, da für die Studierenden unklar war, wie weiter vorzugehen ist. Es wäre für dieses Projekt wünschenswert gewesen, vor dem Design Sprint ein Seminar zur Ideenfindung anzubieten, damit sich während des Design Sprints auf diese Ideen fokussiert werden kann.
+Das Projekt wurde vom ProductOwner bewusst sehr offen gehalten und herausfordernd gestellt, um eine breite Perspektive auf die Darstellung einzelner Artefakte zu ermöglichen. Leider verursachte dies bei allen Studierenden (fächerübergreifend) Ratlosigkeit, wie oder was zu tun sei. Dies wurde dann während des Design Sprints weiter befördert, da für die Studierenden unklar war, was weiter zu behandeln ist. Es wäre für dieses Projekt wünschenswert gewesen, vor dem Design Sprint ein Seminar zur Ideenfindung anzubieten, damit sich während des Design Sprints auf diese Ideen fokussiert werden kann. Zusätzlich wäre es im Fall des _Lucas Cranach Projekts_ hilfreich, wenn die Projektinitiatoren das Ganze  aus ihrer Perspektive vorstellen würden.
 
-## Phase 2 - Methode _Design Sprint_
+## Phase 2 - Vorgehen _Design Sprint_
 
 Der Kern des Projekts bildete das Vorgehen _Design Sprint_ nach Jake Knapp und AJ&Smart.
 
-### Sprint Tag 1
+### Sprinttag 1
 
-Bedingt durch 
+
 
 #### Reflexion
 
-Rückblickend betrachtet hätte zu Beginn der ersten Nutzerinterviews die konzipierten Fragen klarer auf das Projekt zugeschnitten werden können. Dies lag u. a. daran, dass eine klare Vorstellung über das Projektziel für die Beteiligten fehlte. Zudem wurde das Projekt und der Projektrahmen während der Interviews nicht ausführlich vorgestellt und die Chance vertan gemeinsam mit den Interviewten (vordergründig Herrn Prof. Dr. Heyedenreich und Herrn Görres) mit Ihrer kunstwissenschaftlichen Expertise gezielt zu befragen. Als Ergebnis erhielten wir daher Wünsche über die Verbesserung des Artefaktmanagements im Allgemeinen, was widerum im Konflikt mit dem Projektziel stand. Für zukünftige Projekte nehmen wir daher mit, dass eine Projektvorstellung und wie für den ersten Tag des Design Sprints vorgesehen, die Nutzung der bereits erstellen Artefakte einzubeziehen sind.
+Rückblickend betrachtet hätten für die Interviews die Fragen klarer auf das Projekt zugeschnitten werden können. Dies lag u. a. daran, dass eine klare Vorstellung über das Projektziel bei den Beteiligten fehlte. Zudem wurde das Projekt und der Projektrahmen während der Interviews nicht ausführlich vorgestellt und die Chance vertan, gemeinsam mit den Interviewten das Problem kreativ anzugehen. So hätten insb. die kunstwissenschaftlichen Expertisen von Herrn Prof. Dr. Heyedenreich und Herrn Görres gezielt genutzt werden können. Als Ergebnis erhielten wir deshalb Wünsche, die die Verbesserung des Artefaktmanagements im Allgemeinen betrafen und dies widerum im Konflikt mit dem Projekt stand. Für zukünftige Projekte nehmen wir daher mit, dass eine Projektvorstellung und wie für den ersten Tag des Design Sprints vorgesehen, die Nutzung der bereits erstellen Artefakte einzubeziehen sind.
+
+Zudem wurde der erste Sprinttag auf 5 Termine verteilt, was den gesamten Prozess auf zwei Monate streckte. Hierdurch verschwamm der eigentliche Zweck des Design Sprints in kurzer Zeit Erkenntnisse über den Problemraum hervorzutragen. 
+
+### Sprinttag 2
+
+Im zweiten Sprinttag wurden die individuellen _Solution Sketches_ vorgestellt, sich für eine Lösung entschieden und bereits erste User-Test-Flows erstellt, die in einen ersten Storyboardentwurf mündeten. 
+
+#### Reflexion
+
+Der Prozess war verlief reibungslos. Auf Grundlage der Einführung von Herrn Koos und den bereitgestellten Materialen (Videos AJ&Smart und Sprintbuch) konnte der gesamte Sprinttag selbstständig durchgeführt werden. Teilweise kamen immer mal kleine Verständnisfragen, die im Team geklärt werden konnten. Zum Beispiel, ob das Storyboard Schleifen abbilden darf, oder die dargestellten Prozessschritte granular genug sind.
+
+### Sprinttag 3
+
+#### Reflexion
+
+### Sprinttag 4
+
+#### Reflexion
+
+Aus den Nutzertests erhielten wir umfangreiches Feedback zu den vorgestellten Ideen. Die Tests wurden gemeinsam mit den WTW Gruppen durchgeführt, da es sich um ähnliche Ideen handelt und wir gegenseitig von dem Feedback und Ideen profitieren konnten.
 
 
+## Phase 3 - Auswertung Nutzertests und Backlog
 
-### Sprint Tag 2
-
-
-### Sprint Tag 3
-
-
-### Sprint Tag 4
-
-## Phase 3 - Auswertung Nutzwerinterviews
-
-## Phase 4 - Dokumentation?
-
+Dieser Schritt steht als nächstes an und wird anschließend hier noch ergänzt.
 
 # Gesamteindruck
 
-Die Kritik ist teilweise angebracht, teilweise der Situation geschuldet, dass weniger Zeit.
+Die Kritik ist zum größten Teil der Gesamtsituation zuzuschreiben. Eine Anmerkung betrifft den Aufbau des Projekts. Die Einführung in das Projekt müsste ausführlicher stattfinden, um das Themenkomplex _Lucas Cranach_ und dem _Lucas Cranach Archiv_ für die Studierenden besser zugänglich zu machen. Ebenso wären anreize zur Identifikation mit dem Projekt wünschenswert, um die Motivation der Studierenden zu fördern. Auf diese Basis ließe sich das Projektziel besser fassen und einordnen. Ein Ideenworkshop könnte dies weiter unterstützen. Mit den Ergebnissen kann dann der _Design Sprint_ in kompakter Weise (direkt in der Projektwoche) oder maximal in vier aufeinanderfolgenden Wochen realisiert werden. In diesem Zusammenhang sollte über den Bestandteil _Business Innovations_ nachgedacht werden, inwieweit dieser sinnvoll einzugliedern ist. Für dieses Projekt wirkte die Veranstaltung fehl am Platz und wurde in unserem Fall für Suche nach einer Idee genutzt. Vielleicht ließe sich dies mit der Ideenfindung zu Beginn des Projekts verknüpfen, um ein _Was_ herauszufinden, bevor dann im _Design Sprint_ das _Wie_ konzipiert würde.
