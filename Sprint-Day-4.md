@@ -551,6 +551,14 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 
 #### Elemente
 
+### Olga und Igor Gorodinski
+
+### unser Prototyp
+
+
+### Prototyp Gruppe 2
+
+
 ---
 
 [**Zurück zu Sprint-Tag 3**](Sprint-Day-3) | [**Zurück zur Übersicht**](Home)
