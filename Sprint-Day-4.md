@@ -543,13 +543,6 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 * Findet boschproject.org mit dem Simultanscrollen im Splitscreen und die Multilayer Ansicht (Synchronized Image Viewer) sehr attraktiv und schlägt vor wir sollen diese uns ebenfalls ansehen
 * Im Best Case würde er beide Vergleiche auf der Seite kombiniert haben
 
-### unser Prototyp
-
-### Zusammenfassung
-
-* Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
-
-#### Elemente
 
 ### Olga und Igor Gorodinski
 
@@ -558,7 +551,13 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 
 ### Prototyp Gruppe 2
 
+### unser Prototyp
 
+### Zusammenfassung
+
+* Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
+
+#### Elemente
 ---
 
 [**Zurück zu Sprint-Tag 3**](Sprint-Day-3) | [**Zurück zur Übersicht**](Home)
