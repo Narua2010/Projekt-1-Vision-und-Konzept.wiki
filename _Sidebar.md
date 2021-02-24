@@ -19,3 +19,9 @@
   * [Datenstrukturen LCA](Datenstrukturen)
   * [Ideensammlung](Ideensammlung)
   * [Prozessprotokoll/Reflexion](Prozessprotokoll-Reflexion)
+
+* Externe Links
+  * [Miro-Board](https://miro.com/app/board/o9J_kgM1N9U=/)
+  * [Prototyp PowerPoint](https://1drv.ms/p/s!Ar-FcHbilu0qg5xDZAzihLyqVRoy6Q?e=6KT2zD)
+  * [Prototyp Figma](https://www.figma.com/proto/D9ULeWiuxQ9mHHF1oXs62q/Cranach_Gruppe1)
+  * [Proof-of-Concept ToDo](#)
