@@ -18,8 +18,6 @@ Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidung
 
 > Da die Darstellung hier sehr klein ist, empfiehlt der [Blick direkt in das Miroboard](https://miro.com/app/board/o9J_kgM1N9U=/).
 
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/o9J_kgM1N9U=/?moveToViewport=121050,-42574,15447,9759" frameBorder="0" scrolling="no" allowFullScreen></iframe>
-
 ![Solution Sketches](solution-sketches.jpg "Solution Sketches")
 
 #### The Comparion
