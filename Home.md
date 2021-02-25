@@ -42,7 +42,7 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ## Konzeption
 
-## Proof-of-Concept
+## [Proof-of-Concept](Proof-of-Concept)
 
 ## Abschlusspräsentation
 
