@@ -411,6 +411,119 @@ Frau Anja Bertels |
 </tr>
 </table>
 
+Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
+<table>
+<tr>
+<th colspan="2">Bereiche<br>Elemente</th>
+<th>Frau Bertels</th>
+</tr>
+<tr>
+    <td rowspan="2">Icons</td>
+    <td>Good</td>
+       <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+      </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Klickt nicht auf die Info</li>
+            <li>Warum gibt es den Button zurück zur Galerie?</li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td rowspan="2">Informationen</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Informationen zu den einzelnen Aufnahmen bereitstellen</li>
+        </ul>
+    </td>
+      </tr>
+<tr>
+    <td rowspan="2">Schieberegler</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li>Schieber im Prototytp ist erkennbar</li>
+            <li>die Ebenen werden Verstanden, um diese zu verschieben</li>
+        </ul>
+    </td>
+        </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li><strong>Wie können Regler verschwinden, wenn diese Wichtige stellen verdecken?</strong></li>
+        </ul>
+    </td>
+          </tr>
+<tr>
+    <td rowspan="2">Hilfetour</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Für den Guide nicht ganz klare Frage</li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td rowspan="2">Konfigurator</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Warum wird Konfigurator nicht direkt angezeigt?</li>
+            <li>Komplexität vieler Schichten</li>
+        </ul>
+    </td>
+   </tr>
+<tr>
+    <td colspan="2">weitere Erkenntnisse / Fragen</td>
+    <td>
+        <ul>
+            <li>Hat die Funktionen schnell selbst erkundet</li>
+            <li>Fand den Zugang nicht schwierig</li>
+            <li><strong>Zoomen als Funktion wird vermisst</strong></li>
+            <li>Transparenz der Schichten? Auswahl Prozent der gezeigten Schicht (z.B. nur 80% der Röntgenschicht)</li>
+            <li><strong>Was passiert wenn mehrere Regler überlappen?</strong></li>
+            <li>Welche Artefakt?</li>
+            <li><strong>Blendmodes der einzelnen Techniken (SVG, CSS, Canvas) testen</strong></li>
+            <li>Wie Pixelgenau muss es sein?</li>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+</table>
+
 Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert, um den Nutzer ein Ziel vorzugeben.
 
 ### Prof. Chrisitan Noss
