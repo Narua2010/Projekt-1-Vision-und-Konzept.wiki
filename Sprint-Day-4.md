@@ -423,7 +423,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
        <td>
         <ul>
             <li></li>
-            <li></li>
         </ul>
     </td>
       </tr>
@@ -431,8 +430,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>Bad</td>
     <td>
         <ul>
-            <li>Klickt nicht auf die Info</li>
-            <li>Warum gibt es den Button zurück zur Galerie?</li>
+            <li>Icons nicht eindeutig</li>
         </ul>
     </td>
     </tr>
@@ -449,7 +447,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>Bad</td>
     <td>
         <ul>
-            <li>Informationen zu den einzelnen Aufnahmen bereitstellen</li>
+            <li></li>
         </ul>
     </td>
       </tr>
@@ -458,8 +456,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>Good</td>
     <td>
         <ul>
-            <li>Schieber im Prototytp ist erkennbar</li>
-            <li>die Ebenen werden Verstanden, um diese zu verschieben</li>
+            <li></li>
+            <li></li>
         </ul>
     </td>
         </tr>
@@ -467,7 +465,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>Bad</td>
     <td>
         <ul>
-            <li><strong>Wie können Regler verschwinden, wenn diese Wichtige stellen verdecken?</strong></li>
+            <li>Schieberegler leider nur begrenzt möglich</li>
+            <li>Was passiert wenn die Regler überlappen?</li>
         </ul>
     </td>
           </tr>
@@ -484,7 +483,9 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>Bad</td>
     <td>
         <ul>
-            <li>Für den Guide nicht ganz klare Frage</li>
+            <li>Guide wird nicht verständlich genug erklärt</li>
+           <li>Guide sollte automatisch starten</li>
+           <li> <strong>Guide muss ausführlicher sein <strong></li>
         </ul>
     </td>
     </tr>
@@ -501,8 +502,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>Bad</td>
     <td>
         <ul>
-            <li>Warum wird Konfigurator nicht direkt angezeigt?</li>
-            <li>Komplexität vieler Schichten</li>
+            <li>Entfernen der Ebenen muss klarer gemacht werden</li>
+            <li>Repräsentation der Ebenen muss klar sein</li>
         </ul>
     </td>
    </tr>
@@ -511,14 +512,11 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>
         <ul>
             <li>Hat die Funktionen schnell selbst erkundet</li>
-            <li>Fand den Zugang nicht schwierig</li>
-            <li><strong>Zoomen als Funktion wird vermisst</strong></li>
-            <li>Transparenz der Schichten? Auswahl Prozent der gezeigten Schicht (z.B. nur 80% der Röntgenschicht)</li>
-            <li><strong>Was passiert wenn mehrere Regler überlappen?</strong></li>
-            <li>Welche Artefakt?</li>
-            <li><strong>Blendmodes der einzelnen Techniken (SVG, CSS, Canvas) testen</strong></li>
-            <li>Wie Pixelgenau muss es sein?</li>
             <li></li>
+            <li><strong>Zoomfunktion unerlässlich</strong></li>
+            <li>Pfeile an Regler damit diese verständlicher werden</li>
+            <li><strong>Guide muss ausführlicher sein</strong></li>
+            <li>Sieht Schwierigkeiten bei mehr als 3 Ebenen</li>
         </ul>
     </td>
     </tr>
