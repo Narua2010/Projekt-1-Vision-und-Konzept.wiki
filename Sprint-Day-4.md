@@ -524,6 +524,115 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
 
 Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
 
+<table>
+<tr>
+<th colspan="2">Bereiche<br>Elemente</th>
+<th>Herr Görres</th>
+</tr>
+<tr>
+    <td rowspan="2">Icons</td>
+    <td>Good</td>
+       <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+      </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td rowspan="2">Informationen</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+      </tr>
+<tr>
+    <td rowspan="2">Schieberegler</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+        </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+          </tr>
+<tr>
+    <td rowspan="2">Hilfetour</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li></li>
+           <li></li>
+           <li> <strong><strong></li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td rowspan="2">Konfigurator</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+   </tr>
+<tr>
+    <td colspan="2">weitere Erkenntnisse / Fragen</td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li><strong></strong></li>
+            <li></li>
+            <li><strong></strong></li>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+</table>
 
 
 Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert, um den Nutzer ein Ziel vorzugeben.
