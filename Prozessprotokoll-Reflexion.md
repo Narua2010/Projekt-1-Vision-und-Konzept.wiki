@@ -4,6 +4,9 @@ Das folgende Dokument soll den bisherigen Konzeptionierungsprozess von _WTW Proj
 
 Die Projektvorgestellung [_Can't Touch This_]() während des MMI Kick-Offs
 
+> Ist Projektvorgestellung ein Wort :D?
+> Es wurde kein Link hinterlegt.
+
 ### Reflexion
 
 Das Projekt wurde vom ProductOwner bewusst sehr offen gehalten und herausfordernd gestellt, um eine breite Perspektive auf die Darstellung einzelner Artefakte zu ermöglichen. Leider verursachte dies bei allen Studierenden Ratlosigkeit, wie oder was zu tun sei. Dies wurde dann während des Design Sprints weiter befördert, da für die Studierenden unklar war, was weiter zu behandeln ist. Es wäre für dieses Projekt wünschenswert gewesen, vor dem Design Sprint ein Seminar zur Ideenfindung anzubieten, damit sich während des Design Sprints auf diese Ideen fokussiert werden kann. Zusätzlich wäre es im Fall des _Lucas Cranach Projekts_ hilfreich, wenn die Projektinitiatoren das Ganze aus ihrer Perspektive vorstellen könnten.
