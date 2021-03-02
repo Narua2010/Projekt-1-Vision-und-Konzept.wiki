@@ -4,7 +4,8 @@ Das folgende Dokument soll den bisherigen Konzeptionierungsprozess von _WTW Proj
 
 Die Projektvorgestellung [_Can't Touch This_]() während des MMI Kick-Offs
 
-> Ist Projektvorgestellung ein Wort :D?
+> Ist Projektvorgestellung ein Wort? Ggf. Satzbaum anpassen.
+
 > Es wurde kein Link hinterlegt.
 
 ### Reflexion
