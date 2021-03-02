@@ -472,6 +472,120 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
     </tr>
 </table>
 
+Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
+
+<table>
+<tr>
+<th colspan="2">Bereiche<br>Elemente</th>
+<th>Herr Prof. Noss</th>
+</tr>
+<tr>
+    <td rowspan="2">Icons</td>
+    <td>Good</td>
+       <td>
+        <ul>
+          
+        </ul>
+    </td>
+      </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Augenmerk nicht direkt auf den Buttons sondern zunächst nur auf dem Gemälde (evt. nicht präsent genug)</li>
+            <li>Das Zahnrad steht eher für Einstellungen, diese würden hier aber nicht umbedingt ausgewählt werden. Eher verstanden als Einstellungen für die Seite im Allgemeinen.</li>
+       </ul>
+    </td>
+    </tr>
+<tr>
+    <td rowspan="2">Informationen</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li>Gut und Interessant, mehr wäre auch gut.</li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Nicht direkt gefunden. </li>
+            <li>Wäre gut wenn es Informationen zu den einzelnen Schichten geben würde z.B. chronologisch Informationen oder Zusätzlich Interessante Fakten </li>
+        </ul>
+    </td>
+      </tr>
+<tr>
+    <td rowspan="2">Schieberegler</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li>Sehr interessante Funktion Allgemein.</li>
+            <li>Funktion des Reglers direkt verständlich.</li>
+        </ul>
+    </td>
+        </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+          
+        </ul>
+    </td>
+          </tr>
+<tr>
+    <td rowspan="2">Hilfetour</td>
+    <td>Good</td>
+    <td>
+        <ul>
+   
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Tour nicht umbedingt notwendig</li>
+	<li>Vlt besser mit einer Hover Funktion, wenn man drüber geht mit der Maus wird die Info/ Bedienung gezeigt. Auf jeden Fall wenn der Konfigurator von Anfang an zu sehen wäre</li>
+            <li>Abbrechen können wäre sonst sehr sinnvoll </li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td rowspan="2">Konfigurator</td>
+    <td>Good</td>
+    <td>
+        <ul>
+            <li>Hinzufügen und abwählen der Schichten verständlich</li>
+        </ul>
+    </td>
+    </tr>
+<tr>
+    <td>Bad</td>
+    <td>
+        <ul>
+            <li>Nicht verständlich warum der Konfigurator weggeklickt werden muss um mit dem Bild zu interagieren</li>
+            <li>Schade das nicht alle Schichten ausgewählt werden können( im Prototyp)</li>
+            <li>Mehr Informationen zu den Schichte wären sehr schön</li>
+             <li>Nicht direkt ersichtlich das der Konfigurator für die Bearbeitung der Schichten ist</li>
+        </ul>
+    </td>
+   </tr>
+<tr>
+    <td colspan="2">weitere Erkenntnisse / Fragen</td>
+    <td>
+        <ul>
+            <li>Wäre sinnvoller immer zu sehen welche Schichten gezeigt werden</li>
+            <li>Zoom Funktion wäre wünschenswert</li>
+            <li>Wäre sinnvoller wenn der Konfigurator direkt da wäre und nur wenn notwendig wegklickbar wäre bzw. auswählbar</li>
+         
+        </ul>
+    </td>
+    </tr>
+</table>
+
+
 
 Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert. Dies sollte dem Nutzer während des Interviews ein Ziel der Benutzung verdeutlichen und die Auseinandersetzung mit dem System vereinfachen. 
 
@@ -606,12 +720,7 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 * Im Best Case würde er beide Vergleiche auf der Seite kombiniert haben
 
 
-### Olga und Igor Gorodinski
 
-### unser Prototyp
-
-
-### Prototyp Gruppe 2
 
 ### unser Prototyp
 
