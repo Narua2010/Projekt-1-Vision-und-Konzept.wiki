@@ -477,14 +477,14 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
 <table>
 <tr>
 <th colspan="2">Bereiche<br>Elemente</th>
-<th>Herr Prof. Noss</th>
+<th>Olga und Igor Gorodinski</th>
 </tr>
 <tr>
     <td rowspan="2">Icons</td>
     <td>Good</td>
        <td>
         <ul>
-          
+          <li></li>
         </ul>
     </td>
       </tr>
@@ -529,7 +529,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
     <td>Bad</td>
     <td>
         <ul>
-          
+          <li></li>
         </ul>
     </td>
           </tr>
@@ -538,7 +538,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
     <td>Good</td>
     <td>
         <ul>
-   
+   <li></li>
         </ul>
     </td>
     </tr>
@@ -584,6 +584,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
     </td>
     </tr>
 </table>
+
 
 
 
