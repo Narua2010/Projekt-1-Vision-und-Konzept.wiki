@@ -1,1 +1,3 @@
-TODO : 
+Ein effektiver Proof of Concept beweist, dass das Ziel eines vorgeschlagenen Projekts realisierbar ist und erfolgreich sein wird. Der Wert eines POCs besteht darin, dass er einem Projektmanager helfen kann, Lücken in Prozessen zu identifizieren, die den Erfolg beeinträchtigen könnten.
+
+Das ist aber noch nicht alles, was ein Proof of Concept leistet. Ein POC holt Feedback von allen am Projekt Beteiligten ein, auch von denen, die sonst vielleicht nicht mitgewirkt hätten, und reduziert so unvorhergesehene Risiken.
