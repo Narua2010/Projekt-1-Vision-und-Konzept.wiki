@@ -522,6 +522,10 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     </tr>
 </table>
 
+Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
+
+
+
 Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert, um den Nutzer ein Ziel vorzugeben.
 
 ### Prof. Chrisitan Noss
