@@ -359,8 +359,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     </tr>
 </table>
 
-Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreich	
-
+Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
 <table>
 <tr>
 <th colspan="2">Bereiche<br>Elemente</th>
@@ -388,7 +387,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     <td>Good</td>
     <td>
         <ul>
-            <li></li>
+            <li>Nachdem er das Tutorial gefunden hat, war er mit dieser Funktionsweise relativ überfordert</li>
         </ul>
     </td>
     </tr>
@@ -396,7 +395,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     <td>Bad</td>
     <td>
         <ul>
-            <li></li>
+            <li>Vermisst eine Info auf welcher Seite welcher Aufnahmetyp liegt im Bildvergleich</li>
         </ul>
     </td>
       </tr>
@@ -414,8 +413,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     <td>Bad</td>
     <td>
         <ul>
-            <li></li>
-            <li></li>
+            <li>Findet weitere Ebenen nicht direkt</li>
+            <li>Findet es irritierend, dass der Schieberegler nur in einem begrentzten Bereich funktioniert</li>
         </ul>
     </td>
           </tr>
@@ -432,7 +431,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     <td>Bad</td>
     <td>
         <ul>
-            <li></li>
+            <li>Erkennt das Tutorial nicht direkt und wird trotz der Infonotiz direkt auf den Slider aufmerksam</li>
            <li></li>
            <li> <strong><strong></li>
         </ul>
@@ -443,7 +442,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     <td>Good</td>
     <td>
         <ul>
-            <li></li>
+            <li>Findet die Gesamtidee sehr attraktiv</li>
+            <li>Pixelgenaue Bildüberlagerung wurde angemerkt</li>
         </ul>
     </td>
     </tr>
@@ -451,7 +451,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     <td>Bad</td>
     <td>
         <ul>
-            <li></li>
+            <li>durch Verzerrungen und unterschiedlicher Pixeldichte gibit eine Herausforderung in den unterschiedlichen Aufnahmen</li>
+            <li>Konfigurator wurde erst nach Eingriff der Moderation erkannt</li>
             <li></li>
         </ul>
     </td>
@@ -460,8 +461,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     <td colspan="2">weitere Erkenntnisse / Fragen</td>
     <td>
         <ul>
-            <li></li>
-            <li></li>
+            <li>Versucht während dem Tutorial die Funktionen zu testen</li>
+            <li>Vermisst die Zoom Funktion</li>
             <li><strong></strong></li>
             <li></li>
             <li><strong></strong></li>
