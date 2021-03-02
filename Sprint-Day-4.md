@@ -18,41 +18,22 @@ Konfigurator |
 Frau Anja Bertels |
 -->
 
+Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Noss
 <table>
 <tr>
 <th colspan="2">Bereiche<br>Elemente</th>
 <th>Herr Prof. Noss</th>
-<th>Frau Bertels</th>
-<th>Herr Prof. Dr. Heydenreich</th>
-<th>Herr Görres</th>
 </tr>
 <tr>
     <td rowspan="2">Icons</td>
     <td>Good</td>
-    <td>
-        <ul>
-            <li></li>
-        </ul>
-    </td>
-    <td>
+       <td>
         <ul>
             <li></li>
             <li></li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+      </tr>
 <tr>
     <td>Bad</td>
     <td>
@@ -61,34 +42,7 @@ Frau Anja Bertels |
             <li>Warum gibt es den Button zurück zur Galerie?</li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+    </tr>
 <tr>
     <td rowspan="2">Informationen</td>
     <td>Good</td>
@@ -97,25 +51,7 @@ Frau Anja Bertels |
             <li></li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+    </tr>
 <tr>
     <td>Bad</td>
     <td>
@@ -123,34 +59,7 @@ Frau Anja Bertels |
             <li>Informationen zu den einzelnen Aufnahmen bereitstellen</li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+      </tr>
 <tr>
     <td rowspan="2">Schieberegler</td>
     <td>Good</td>
@@ -160,34 +69,7 @@ Frau Anja Bertels |
             <li>die Ebenen werden Verstanden, um diese zu verschieben</li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+        </tr>
 <tr>
     <td>Bad</td>
     <td>
@@ -195,34 +77,7 @@ Frau Anja Bertels |
             <li><strong>Wie können Regler verschwinden, wenn diese Wichtige stellen verdecken?</strong></li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+          </tr>
 <tr>
     <td rowspan="2">Hilfetour</td>
     <td>Good</td>
@@ -231,34 +86,7 @@ Frau Anja Bertels |
             <li></li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+    </tr>
 <tr>
     <td>Bad</td>
     <td>
@@ -266,34 +94,7 @@ Frau Anja Bertels |
             <li>Für den Guide nicht ganz klare Frage</li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+    </tr>
 <tr>
     <td rowspan="2">Konfigurator</td>
     <td>Good</td>
@@ -302,34 +103,7 @@ Frau Anja Bertels |
             <li></li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+    </tr>
 <tr>
     <td>Bad</td>
     <td>
@@ -338,34 +112,7 @@ Frau Anja Bertels |
             <li>Komplexität vieler Schichten</li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+   </tr>
 <tr>
     <td colspan="2">weitere Erkenntnisse / Fragen</td>
     <td>
@@ -381,35 +128,9 @@ Frau Anja Bertels |
             <li></li>
         </ul>
     </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-    <td>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-    </td>
-</tr>
+    </tr>
 </table>
+
 
 Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
 <table>
@@ -522,7 +243,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     </tr>
 </table>
 
-Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
+Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
 
 <table>
 <tr>
@@ -551,7 +272,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     <td>Good</td>
     <td>
         <ul>
-            <li></li>
+            <li>Informationen zu finden ist verständlich</li>
         </ul>
     </td>
     </tr>
@@ -559,7 +280,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     <td>Bad</td>
     <td>
         <ul>
-            <li></li>
+            <li>Andere Form  des Designs wünschenswert (Bildbeschreibung)</li>
         </ul>
     </td>
       </tr>
@@ -568,8 +289,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     <td>Good</td>
     <td>
         <ul>
-            <li></li>
-            <li></li>
+            <li>Konzept des Verschieben verständlich</li>
+            <li>Curtonview ist super</li>
         </ul>
     </td>
         </tr>
@@ -577,7 +298,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     <td>Bad</td>
     <td>
         <ul>
-            <li></li>
+            <li>Regler funktioniert noch nicht ganz, kommt dem Prototyp zu schulden</li>
             <li></li>
         </ul>
     </td>
@@ -587,7 +308,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     <td>Good</td>
     <td>
         <ul>
-            <li></li>
+            <li>Guide war dann klar</li>
+            <li>Heranführung an das Tool ist gut und hilfreich</li>
         </ul>
     </td>
     </tr>
@@ -595,9 +317,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     <td>Bad</td>
     <td>
         <ul>
-            <li></li>
-           <li></li>
-           <li> <strong><strong></li>
+            <li>Klick Einführung (die automatisch aufgeht sobald der Vergleich geöffnet wird) hat Interaktion gestört</li>
+           <li> <strong>Tour muss man abbrechen können<strong></li>
         </ul>
     </td>
     </tr>
@@ -607,6 +328,9 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     <td>
         <ul>
             <li></li>
+            <li>Konfigurator Buttons sind verständlich</li>
+            <li>Entfernen der Ebenen ist verständlich</li>
+            <li>Verständlich das die Köpfe eingedrückt sind</li>
         </ul>
     </td>
     </tr>
@@ -614,8 +338,9 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     <td>Bad</td>
     <td>
         <ul>
-            <li></li>
-            <li></li>
+            <li>Bedürfnis mehrer Ebenen hinzuzufügen groß, aktuell im Prototypen nicht möglich</li>
+            <li>Ebene mit einem X entfernen</li>
+            <li>Überblendung ggf. mehr</li>
         </ul>
     </td>
    </tr>
@@ -623,10 +348,10 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     <td colspan="2">weitere Erkenntnisse / Fragen</td>
     <td>
         <ul>
-            <li></li>
-            <li></li>
-            <li><strong></strong></li>
-            <li></li>
+            <li>Größter Erkenntnissgewinn liegt bei zweit Schichten. Mehr als 3 würden evt. zu viel sein und nicht sinnvoll.</li>
+            <li></li> 
+            <li><strong>Bedürfnis nach Zoom</strong></li>
+            <li>Hironimus Bosch Curtonview als gutes Beispiel genannt</li>
             <li><strong></strong></li>
             <li></li>
         </ul>
@@ -634,7 +359,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Daniel Görres
     </tr>
 </table>
 
-Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich	
+Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreich	
 
 <table>
 <tr>
@@ -747,7 +472,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
 </table>
 
 
-Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert, um den Nutzer ein Ziel vorzugeben.
+Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert. Dies sollte dem Nutzer während des Interviews ein Ziel der Benutzung verdeutlichen und die Auseinandersetzung mit dem System vereinfachen. 
 
 ### Prof. Chrisitan Noss
 
