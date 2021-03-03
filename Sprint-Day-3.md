@@ -8,7 +8,7 @@
 
 Der dritte Sprinttag stand ganz im Zeichen der Entwicklung eines Prototyps. Geplant wurde einen Klick-Prototypen zu erstellen. Bedingt durch Nutzerrestriktionen, haben wir die erste Version des Prototypen in PowerPoint erstellt. Die Navigation der einzelnen Seiten konnte gut realisiert werden. Die Demonstration des Sliders mit zwei Bildebenen konnte in PowerPoint nur nährungsweise umgesetzt werden.
 
-Eine zweite Version wurde im Nachgang in Figma realisiert, mit der Hoffung die Sliderfunktion darzustellen. Dies gelang auch hier nicht.
+Eine zweite Version wurde im Nachgang in Figma realisiert, mit der Hoffung die Sliderfunktion darzustellen. Dies gelang auch hier nicht vollständig.
 
 Für eine realistische Überprüfung der Idee sollte ein Proof-of-Concept erstellt werden.
 
