@@ -6,7 +6,11 @@ Das ist aber noch nicht alles, was ein Proof of Concept leistet. Ein POC holt Fe
 
 
 ## Benutzer 
+
 **Beschreibung:** Der Benutzer wählt eine Artefakt aus.
+
 **Exit:** Nutzer erlebt Gemälde online auf eine neue Art.
+
 **Fail:**
+
 **Fallback:**
