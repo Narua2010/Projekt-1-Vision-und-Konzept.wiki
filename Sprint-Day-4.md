@@ -180,7 +180,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>
         <ul>
             <li></li>
-           
         </ul>
     </td>
         </tr>
@@ -466,7 +465,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
             <li>im Falle das ein Bildvergleich nicht mit Schiebereglern möglich ist => Button für weitere Option auf der Seite einbinden </li>
             <li>z.B. Links den Regler mit Original und UV Ansichten. Rechts eigenes Fenster mit der Infrarotansicht (je nach Bedürfnis)</li>
             <li>im weiteren Fenster (rechts) ggf. die maximale Auflösung anzeigen anstelle der Runtergerechneten Bilder für den Bildvergleich</li>
-
         </ul>
     </td>
     </tr>
@@ -579,7 +577,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
             <li>Wäre sinnvoller immer zu sehen welche Schichten gezeigt werden</li>
             <li>Zoom Funktion wäre wünschenswert</li>
             <li>Wäre sinnvoller wenn der Konfigurator direkt da wäre und nur wenn notwendig wegklickbar wäre bzw. auswählbar</li>
-         
         </ul>
     </td>
     </tr>
@@ -686,11 +683,11 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 ### Zusammenfassung
 
 * Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet (Verzerrung und Pixeldichte)
-*Zoom Funktion ist sehr wichtig
-*Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)
-*Guide/Tutorial/Hilfetour evt. überflüssig und wenn nicht dann abbruchbar gestalten
-*Maximale Anzahl an Ebenen festlegen?
-*Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)
+* Zoom Funktion ist sehr wichtig
+* Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)
+* Guide/Tutorial/Hilfetour evt. überflüssig und wenn nicht dann abbruchbar gestalten
+* Maximale Anzahl an Ebenen festlegen?
+* Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)
 
 #### Elemente
 ---
