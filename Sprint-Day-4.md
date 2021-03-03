@@ -124,6 +124,10 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Noss
             <li>Welche Artefakt?</li>
             <li><strong>Blendmodes der einzelnen Techniken (SVG, CSS, Canvas) testen</strong></li>
             <li>Wie Pixelgenau muss es sein?</li>
+            <li><strong>Regler/Zoom sollte Einstellung merken<strong></li>
+            <li>Im Zoom schnell mal an oder ausschalten (den Konfiguration?)</li>
+            <li>Wie kann ein schneller Wechsel realisiert werden (alternatives Kontextmenü)?</li>
+            <li>Anderes Verhältnis der Seite/des Gemälde ermöglichen. Konfiguration nimmt zu viel Platz ein bzw. der Platz wird dafür reserviert. vlt. den Konfiguration einschieben? </li>
         </ul>
     </td>
     </tr>
@@ -351,7 +355,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     </tr>
 </table>
 
-Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
+Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreich
+
 <table>
 <tr>
 <th colspan="2">Bereiche<br>Elemente</th>
@@ -379,7 +384,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
     <td>Good</td>
     <td>
         <ul>
-            <li>Nachdem er das Tutorial gefunden hat, war er mit dieser Funktionsweise relativ überfordert</li>
+            <li></li>
         </ul>
     </td>
     </tr>
@@ -388,6 +393,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
     <td>
         <ul>
             <li>Vermisst eine Info auf welcher Seite welcher Aufnahmetyp liegt im Bildvergleich</li>
+            <li>Nachdem er das Tutorial gefunden hat, war er mit dieser Funktionsweise relativ überfordert</li>
+            <li>Versucht während des Tutorials die Funktionen zu testen. Nicht möglich da kein Abbruch möglich ist wäre eine mögliche Ergänzung</li>
         </ul>
     </td>
       </tr>
@@ -405,7 +412,9 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
     <td>
         <ul>
             <li>Findet weitere Ebenen nicht direkt</li>
-            <li>Findet es irritierend, dass der Schieberegler nur in einem begrentzten Bereich funktioniert</li>
+            <li>Findet es irritierend, dass der Schieberegler nur in einem begrenzten Bereich funktioniert</li>
+            <li>Pixelgenaue Überlagerung aktuell nicht gegeben, wurde angemerkt</li>
+            <li>Vermisst Informationen welche Schicht auf welcher Seite in der Ansicht liegt</li>
         </ul>
     </td>
           </tr>
@@ -451,6 +460,13 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
         <ul>
             <li>Versucht während dem Tutorial die Funktionen zu testen</li>
             <li>Vermisst die Zoom Funktion</li>
+            <li>Gesamtidee ist sehr attraktiv</li>
+            <li>Herausforderung durch die unterschiedlichen Aufnahmen, besonders bezogen auf Verzerrungen und unterschiedliche Pixeldichte </li>
+            <li>Würde parallel den aktuellen Bildvergleich in Form eines Splitscreens nicht komplett aus den Augen verlieren sondern dies als weitere Option einbinden</li>
+            <li>im Falle das ein Bildvergleich nicht mit Schiebereglern möglich ist => Button für weitere Option auf der Seite einbinden </li>
+            <li>z.B. Links den Regler mit Original und UV Ansichten. Rechts eigenes Fenster mit der Infrarotansicht (je nach Bedürfnis)</li>
+            <li>im weiteren Fenster (rechts) ggf. die maximale Auflösung anzeigen anstelle der Runtergerechneten Bilder für den Bildvergleich</li>
+
         </ul>
     </td>
     </tr>
@@ -574,13 +590,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
 
 Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert. Dies sollte dem Nutzer während des Interviews ein Ziel der Benutzung verdeutlichen und die Auseinandersetzung mit dem System vereinfachen. 
 
-### Prof. Chrisitan Noss
-
-* **Regler/Zoom sollte Einstellung merken**
-* Im Zoom schnell mal an oder ausschalten
-* Wie kann ein schneller Wechsel realisiert werden (alternatives Kontextmenü)?
-* Anderes Verhältnis der Seite/des Gemälde ermöglichen. Konfiguration nimmt zu viel Platz ein bzw. der Platz wird dafür reserviert. vlt. den Konfiguration einschieben? 
-
 ### Anja Bertels
 
 ### Prototyp Gruppe 2
@@ -644,44 +653,13 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 
 ### unser Prototyp
 
-* Klick einführung hat Interaktion gestört
-* Guide war dann klar
-* Möchte den Verschieben. Konzept des Verschiebens ist aber verständlich (Curtonview ist super!!)
-* Informationen zu finden sind verstanden. Andere Form des Designs (Bildbeschreibung)
-* Konfigurator Buttons sind verstanden
+
 * Funktion fehlt ein bisschen
-* Das entfernen der Ebenen ist verständlich
-* Das Bedürfnis mehrere Schichten direkt hinzuzufügen ist sehr groß
-* **Tour muss man abbrechen können**
-* Hironimus Bosch Curtonviews Beispiel
-* Heranführung an das Tool wird als gut empfunden, ist sehr hilfreich
-* Bedürfnis nach **Zoom**
-* Der größte Erkenntnisgewinn bei zwei Ebenen (mehr als 3 sieht er nicht als Sinnvoll)
-* Direkt verstanden, dass die Knöpfe eingedrückt sind
-* Ebene mit x entfernen (in Ebenenübersicht)
 * Überblendung ggf. mehr 
 * Problem des Reglers
 * Blendmodis (eher für Druckgrafiken, nicht so sehr für Gemälde, da eher spielerei)
 
 ### Gunnar Heydenreich
-
-### unser Prototyp
-
-* Erkennt das Tutorial nicht direkt und wird trotz der Infonotiz direkt auf den Slider aufmerksam
-* Findet es irritierend, dass der Schieberegler nur in einem begrentzten Bereich funktioniert
-* Vermisst die Zoom Funktion
-* Findet weitere Ebenen nicht direkt
-* Nachdem er das Tutorial gefunden hat, war er mit dieser Funktionsweise relativ überfordert
-* Versucht während dem Tutorial die Funktionen zu testen
-* Pixelgenaue Bildüberlagerung wurde angemerkt
-* Konfigurator wurde erst nach Eingriff der Moderation erkannt
-* Findet die Gesamtidee sehr attraktiv
-* Sieht eine Herausforderung in den unterschiedlichen Aufnahmen, durch Verzerrungen und unterschiedlicher Pixeldichte
-* Würde parallel den aktuellen Bildvergleich in Form eines Splitscreens nicht komplett aus den Augen verlieren sondern dies als weitere Option einbinden
-    * im Falle das ein Bildvergleich nicht mit Schiebereglern möglich ist => Button für weitere Option auf der Seite einbinden
-    * z.B. Links den Regler mit Original und UV Ansichten. Rechts eigenes Fenster mit der Infrarotansicht (je nach Bedürfnis)
-    * im weiteren Fenster (rechts) ggf. die maximale Auflösung anzeigen anstelle der Runtergerechneten Bilder für den Bildvergleich
-* Vermisst eine Info auf welcher Seite welcher Aufnahmetyp liegt im Bildvergleich 
 
 ### Prototyp Gruppe 2
 
@@ -705,13 +683,14 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 * Im Best Case würde er beide Vergleiche auf der Seite kombiniert haben
 
 
-
-
-### unser Prototyp
-
 ### Zusammenfassung
 
-* Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet
+* Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet (Verzerrung und Pixeldichte)
+*Zoom Funktion ist sehr wichtig
+*Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)
+*Guide/Tutorial/Hilfetour evt. überflüssig und wenn nicht dann abbruchbar gestalten
+*Maximale Anzahl an Ebenen festlegen?
+*Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)
 
 #### Elemente
 ---
