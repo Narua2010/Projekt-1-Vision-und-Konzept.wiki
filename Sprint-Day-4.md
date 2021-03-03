@@ -565,8 +565,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
             <li>Wäre sinnvoller wenn der Konfigurator direkt da wäre und nur wenn notwendig wegklickbar wäre bzw. auswählbar</li>
          
         </ul>
-     </td>
-   </tr>
+    </td>
+    </tr>
 </table>
 
 
