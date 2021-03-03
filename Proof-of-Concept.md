@@ -3,3 +3,10 @@ Ein effektiver Proof of Concept beweist, dass das Ziel eines vorgeschlagenen Pro
 Das ist aber noch nicht alles, was ein Proof of Concept leistet. Ein POC holt Feedback von allen am Projekt Beteiligten ein, auch von denen, die sonst vielleicht nicht mitgewirkt hätten, und reduziert so unvorhergesehene Risiken.
 
 > Kommentar Anna: Würde diesen Text weniger Methoden erklärend schreiben sondern mehr warum wir es für sinnvoll halten und mit welchem Gedanken wir das durchführen. Meistens finden die Profs eine solche Formulierung besser da sie die Methode ja eh schon kennen.  
+
+
+## Benutzer 
+**Beschreibung:** Der Benutzer wählt eine Artefakt aus.
+**Exit:** Nutzer erlebt Gemälde online auf eine neue Art.
+**Fail:**
+**Fallback:**
