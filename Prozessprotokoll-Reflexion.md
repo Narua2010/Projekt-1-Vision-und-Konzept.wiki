@@ -38,8 +38,10 @@ Spannend war an diesem Tag die individuellen Lösungsideen der Teammitglieder zu
 
 ### Sprinttag 3
 
+> Im dritten Sprinttag wurde der Prototyp für die Nutzerinterviews erstellt. Dieser basiert auf der in der Gruppe entschiedenen zu entwickelnden Lösung aus dem zweiten Sprint Tag. Außerdem wurde eine Struktur für die Interviews notiert und die ersten Interviewpartner angefragt.
 #### Reflexion
 
+> Auch an diesem Tag konnte der Prozess aufgrund der zuvor bereitgestellten Materialien ohne große Schwierigkeiten durchgeführt werden. Jedoch zeige sich an diesem Tag die Problematik der Remote Arbeit stark. Trotz vor dem Sprint Tag recherchierten Tool für die Erstellung eines Prototypen gab es an dem Tag selbst technische Startschwierigkeiten. Da das geplante Tool Figma nur für die Bearbeitung von zwei Personen gleichzeitig geeignet war musst auf PowerPoint ausgewichen werden. Dieses Tool war das einzige das dem gesamten Team erlaubte an dem Prototypen zu arbeiten und Sicherheit so das die Meinung von jedem Teammitglied einfloss. Im Nachgang zeigte sich ein Vorteil des auff verschiedne Wochen aufgeteilten Design Sprint. Auf Basis der gemeinsam erstellen Prototypen wurde ein weiterer Prototyp im zuvor geplanten Tool Figma erstellt, welches auch für die Nutzerinterviews genutzt wurde.
 ### Sprinttag 4
 
 #### Reflexion
