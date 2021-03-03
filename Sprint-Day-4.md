@@ -30,7 +30,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Noss
        <td>
         <ul>
             <li></li>
-            <li></li>
         </ul>
     </td>
       </tr>
@@ -125,7 +124,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Noss
             <li>Welche Artefakt?</li>
             <li><strong>Blendmodes der einzelnen Techniken (SVG, CSS, Canvas) testen</strong></li>
             <li>Wie Pixelgenau muss es sein?</li>
-            <li></li>
         </ul>
     </td>
     </tr>
@@ -178,7 +176,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>
         <ul>
             <li></li>
-            <li></li>
+           
         </ul>
     </td>
         </tr>
@@ -233,7 +231,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     <td>
         <ul>
             <li>Hat die Funktionen schnell selbst erkundet</li>
-            <li></li>
             <li><strong>Zoomfunktion unerlässlich</strong></li>
             <li>Pfeile an Regler damit diese verständlicher werden</li>
             <li><strong>Guide muss ausführlicher sein</strong></li>
@@ -280,7 +277,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     <td>Bad</td>
     <td>
         <ul>
-            <li>Andere Form  des Designs wünschenswert (Bildbeschreibung)</li>
+            <li>Andere Form des Designs wünschenswert (Bildbeschreibung)</li>
         </ul>
     </td>
       </tr>
@@ -299,7 +296,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     <td>
         <ul>
             <li>Regler funktioniert noch nicht ganz, kommt dem Prototyp zu schulden</li>
-            <li></li>
         </ul>
     </td>
           </tr>
@@ -327,7 +323,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     <td>Good</td>
     <td>
         <ul>
-            <li></li>
             <li>Konfigurator Buttons sind verständlich</li>
             <li>Entfernen der Ebenen ist verständlich</li>
             <li>Verständlich das die Köpfe eingedrückt sind</li>
@@ -349,11 +344,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     <td>
         <ul>
             <li>Größter Erkenntnissgewinn liegt bei zweit Schichten. Mehr als 3 würden evt. zu viel sein und nicht sinnvoll.</li>
-            <li></li> 
             <li><strong>Bedürfnis nach Zoom</strong></li>
             <li>Hironimus Bosch Curtonview als gutes Beispiel genannt</li>
-            <li><strong></strong></li>
-            <li></li>
         </ul>
     </td>
     </tr>
@@ -405,7 +397,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
     <td>
         <ul>
             <li></li>
-            <li></li>
         </ul>
     </td>
         </tr>
@@ -432,8 +423,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
     <td>
         <ul>
             <li>Erkennt das Tutorial nicht direkt und wird trotz der Infonotiz direkt auf den Slider aufmerksam</li>
-           <li></li>
-           <li> <strong><strong></li>
         </ul>
     </td>
     </tr>
@@ -453,7 +442,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
         <ul>
             <li>durch Verzerrungen und unterschiedlicher Pixeldichte gibit eine Herausforderung in den unterschiedlichen Aufnahmen</li>
             <li>Konfigurator wurde erst nach Eingriff der Moderation erkannt</li>
-            <li></li>
         </ul>
     </td>
    </tr>
@@ -463,10 +451,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herr Prof. Dr. Heydenreich
         <ul>
             <li>Versucht während dem Tutorial die Funktionen zu testen</li>
             <li>Vermisst die Zoom Funktion</li>
-            <li><strong></strong></li>
-            <li></li>
-            <li><strong></strong></li>
-            <li></li>
         </ul>
     </td>
     </tr>
@@ -538,7 +522,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
     <td>Good</td>
     <td>
         <ul>
-   <li></li>
+           <li></li>
         </ul>
     </td>
     </tr>
@@ -547,7 +531,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
     <td>
         <ul>
             <li>Tour nicht umbedingt notwendig</li>
-	<li>Vlt besser mit einer Hover Funktion, wenn man drüber geht mit der Maus wird die Info/ Bedienung gezeigt. Auf jeden Fall wenn der Konfigurator von Anfang an zu sehen wäre</li>
+	    <li>Vlt besser mit einer Hover Funktion, wenn man drüber geht mit der Maus wird die Info/ Bedienung gezeigt. Auf jeden Fall wenn der Konfigurator von Anfang an zu sehen wäre</li>
             <li>Abbrechen können wäre sonst sehr sinnvoll </li>
         </ul>
     </td>
@@ -568,7 +552,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
             <li>Nicht verständlich warum der Konfigurator weggeklickt werden muss um mit dem Bild zu interagieren</li>
             <li>Schade das nicht alle Schichten ausgewählt werden können( im Prototyp)</li>
             <li>Mehr Informationen zu den Schichte wären sehr schön</li>
-             <li>Nicht direkt ersichtlich das der Konfigurator für die Bearbeitung der Schichten ist</li>
+            <li>Nicht direkt ersichtlich das der Konfigurator für die Bearbeitung der Schichten ist</li>
         </ul>
     </td>
    </tr>
@@ -581,8 +565,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
             <li>Wäre sinnvoller wenn der Konfigurator direkt da wäre und nur wenn notwendig wegklickbar wäre bzw. auswählbar</li>
          
         </ul>
-    </td>
-    </tr>
+     </td>
+   </tr>
 </table>
 
 
