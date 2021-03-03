@@ -45,7 +45,7 @@ Das Team und der Entscheider haben sich für die Lösung _Der Konfigurator_ und 
 
 * Konfiguration des Bildvergleichs
 * Zoom in und aus dem Gemälde
-* Guide zur 
+* Guide zu den Funktionen die auf der Seite möglich sind
 
 ---
 
