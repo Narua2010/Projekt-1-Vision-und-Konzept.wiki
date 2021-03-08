@@ -602,7 +602,8 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 * Maximale Anzahl an Ebenen festlegen?
 * Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)
 
-##Sonstiges
+## Sonstiges
+
 Alle Nutzerinterviews wurden gemeinsam mit der WTW Gruppe 2 durchgeführt. Da für beide Gruppen die selben Nutzer relevant sind und die entwickelten Lösungen von dem Feedback zu beiden Prototypen profitieren, wurde diese gemeinsame Durchführung als sinnvoll erachtet. Im Folgendem ist das Feedback der Gruppe 2 stichpunktartig notiert.
 
 ### Anja Bertels
