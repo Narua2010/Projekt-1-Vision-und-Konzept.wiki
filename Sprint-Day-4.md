@@ -606,7 +606,6 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
     <td>
         <ul>
             <li></li>
-           
         </ul>
     </td>
     </tr>
@@ -615,7 +614,6 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
     <td>
         <ul>
             <li></li>
-           
         </ul>
     </td>
     </tr>
@@ -624,7 +622,6 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
     <td>
         <ul>
             <li></li>
-           
         </ul>
     </td>
     </tr>
@@ -633,7 +630,6 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
     <td>
         <ul>
             <li></li>
-            
         </ul>
     </td>
     </tr>
@@ -642,7 +638,6 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
     <td>
         <ul>
             <li></li>
-            
         </ul>
     </td>
     </tr>
