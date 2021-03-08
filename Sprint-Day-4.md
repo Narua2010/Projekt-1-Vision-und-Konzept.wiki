@@ -351,7 +351,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     <td colspan="2">weitere Erkenntnisse / Fragen</td>
     <td>
         <ul>
-            <li>Größter Erkenntnissgewinn liegt bei zweit Schichten. Mehr als 3 würden evt. zu viel sein und nicht sinnvoll.</li>
+            <li>Größter Erkenntnissgewinn liegt bei zwei Schichten. Mehr als 3 würden evt. zu viel sein und nicht sinnvoll.</li>
             <li><strong>Bedürfnis nach Zoom</strong></li>
             <li>Hironimus Bosch Curtonview als gutes Beispiel genannt</li>
             <li>Blendmodis (eher für Druckgrafiken, nicht so sehr für Gemälde, da eher Spielerei)</li>
@@ -605,7 +605,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 <td colspan="2">Icons</td>
     <td>
         <ul>
-            <li></li>
+            <li>Machmal verwirrend. Sollten ganz genau an die jeweilige Funktion angepasst werden.</li>
         </ul>
     </td>
     </tr>
@@ -613,7 +613,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 <td colspan="2">Informationen</td>
     <td>
         <ul>
-            <li></li>
+            <li>Gegebenenfalls mehr Informationen geben. Vor allem Informationen zu den Schichten. </li>
         </ul>
     </td>
     </tr>
@@ -621,7 +621,21 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 <td colspan="2">Schieberegler</td>
     <td>
         <ul>
-            <li></li>
+            <li>Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)</li>
+            <li>Grundsätzlich kann es sein das der Regler an sich zu viel Platz wegnimmt. Es sollte überlegt werden diesen "Unsichtbar" zu gestalteten.</li>
+            <li>Funktion an sich sehr schnell verständlich.</li>
+            <li>Positionen merken. Beim Schieberegler und beim Zoom.</li>
+        </ul>
+    </td>
+    </tr>
+</tr>
+</tr>
+<td colspan="2">Bildvergleich</td>
+    <td>
+        <ul>
+            <li>Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet (Verzerrung und Pixeldichte)</li>
+            <li>Zoom Funktion ist sehr wichtig und sollte auf jeden Fall in die Entlassung eingebaut werden.</li>
+            <li>Informationen welche Schicht zu sehen ist ohne Konfigurator.</li>
         </ul>
     </td>
     </tr>
@@ -629,7 +643,9 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 <td colspan="2">Hilfetour</td>
     <td>
         <ul>
-            <li></li>
+            <li>Guide/Tutorial/Hilfetour evt. überflüssig und wenn nicht dann abbrechbar gestalten</li>
+            <li>Wenn der Konfigurator immer sichtbar ist, ist die die Hilfetour nicht umbedingt notwenig</li>
+            <li>Gemischte Meinungen</li>
         </ul>
     </td>
     </tr>
@@ -637,26 +653,15 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 <td colspan="2">Konfigurator</td>
     <td>
         <ul>
-            <li></li>
-        </ul>
-    </td>
-    </tr>
-</tr>
-    <td colspan="2">weitere Erkenntnisse / Fragen</td>
-    <td>
-        <ul>
-            <li></li>
+            <li>Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)</li>
+            <li>Basiert darauf das es viele kleine Probleme oder Fragen zum Konfigurator gab.</li>
+            <li>Nimmt einerseits viel Platz ein und nicht alle Funktionalitäten sind verständlich. z.B. ab-und auswählen der Schichten</li>
+           <li>Maximale Anzahl an Schichten festlegen? Wäre evt. gut da mehrfach gesagt wurde, dass ab 3 Ebenen keine großen Erkenntnisse gewonnen werden können.</li>
+            <li>Schicken können Transparent gestaltet werden. Ist es vlt. ein Bezug zu der zweiten Gruppe?</li>
         </ul>
     </td>
     </tr>
 </table>
-
-* Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet (Verzerrung und Pixeldichte)
-* Zoom Funktion ist sehr wichtig
-* Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)
-* Guide/Tutorial/Hilfetour evt. überflüssig und wenn nicht dann abbruchbar gestalten
-* Maximale Anzahl an Ebenen festlegen?
-* Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)
 
 ## Sonstiges
 
