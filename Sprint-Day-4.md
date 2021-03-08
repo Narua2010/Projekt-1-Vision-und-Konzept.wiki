@@ -595,6 +595,70 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
 ## Zusammenfassung und Erkenntnisse
 Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle gesammelt notiert.
 
+<table>
+<tr>
+<th colspan="2">Bereiche<br>Elemente</th>
+<th>Erkenntnisse</th>
+</tr>
+<tr>
+    <td rowspan="2">Icons</td>
+       <td>
+        <ul>
+          <li></li>
+        </ul>
+    </td>
+      </tr>
+    <td rowspan="2">Informationen</td>
+<tr>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+      </tr>
+<tr>
+    <td rowspan="2">Schieberegler</td>
+    <td>
+        <ul>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+        </tr>
+
+    <td rowspan="2">Hilfetour</td>
+
+    <td>
+        <ul>
+            <li></li>
+	    <li></li>
+            <li></li>
+        </ul>
+    </td>
+    </tr>
+    <td rowspan="2">Konfigurator</td>
+ <td>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </td>
+   </tr>
+    <td colspan="2">weitere Erkenntnisse / Fragen</td>
+    <td>
+        <ul>
+            <li>Wäre sinnvoller immer zu sehen welche Schichten gezeigt werden</li>
+            <li>Zoom Funktion wäre wünschenswert</li>
+            <li>Wäre sinnvoller wenn der Konfigurator direkt da wäre und nur wenn notwendig wegklickbar wäre bzw. auswählbar</li>
+        </ul>
+    </td>
+    </tr>
+</table>
+
+
 * Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet (Verzerrung und Pixeldichte)
 * Zoom Funktion ist sehr wichtig
 * Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)
