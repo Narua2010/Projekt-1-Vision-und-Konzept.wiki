@@ -601,6 +601,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 <th colspan="2">Bereiche<br>Elemente</th>
 <th>Erkenntnisse</th>
 </tr>
+</tr>
 <td colspan="2">Icons</td>
     <td>
         <ul>
