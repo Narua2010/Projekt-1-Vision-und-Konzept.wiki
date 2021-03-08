@@ -600,7 +600,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 <tr>
 <th colspan="2">Bereiche<br>Elemente</th>
 <th>Erkenntnisse</th>
-
+</tr>
 <td colspan="2">Icons</td>
     <td>
         <ul>
@@ -609,7 +609,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
         </ul>
     </td>
     </tr>
-
+</tr>
 <td colspan="2">Informationen</td>
     <td>
         <ul>
@@ -618,7 +618,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
         </ul>
     </td>
     </tr>
-
+</tr>
 <td colspan="2">Schieberegler</td>
     <td>
         <ul>
@@ -627,6 +627,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
         </ul>
     </td>
     </tr>
+</tr>
 <td colspan="2">Hilfetour</td>
     <td>
         <ul>
@@ -635,7 +636,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
         </ul>
     </td>
     </tr>
-
+</tr>
 <td colspan="2">Konfigurator</td>
     <td>
         <ul>
@@ -644,7 +645,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
         </ul>
     </td>
     </tr>
-
+</tr>
     <td colspan="2">weitere Erkenntnisse / Fragen</td>
     <td>
         <ul>
