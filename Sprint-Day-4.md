@@ -5,6 +5,7 @@
 - [ ] Erkenntnisse aus Tests zusammenfassen und ordnen
 
 ## Nutzertests
+Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert. Dies sollte dem Nutzer während des Interviews ein Ziel der Benutzung verdeutlichen und die Auseinandersetzung mit dem System vereinfachen. 
 
 <!--
 
@@ -226,6 +227,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
         <ul>
             <li>Entfernen der Ebenen muss klarer gemacht werden</li>
             <li>Repräsentation der Ebenen muss klar sein</li>
+            <li>Icons für Ebenen verschieben</li>
         </ul>
     </td>
    </tr>
@@ -238,6 +240,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
             <li>Pfeile an Regler damit diese verständlicher werden</li>
             <li><strong>Guide muss ausführlicher sein</strong></li>
             <li>Sieht Schwierigkeiten bei mehr als 3 Ebenen</li>
+            <li>mache Stellen sind intuitiv, manche nicht: z.B. sollte der Guide automatisch starten</li>
         </ul>
     </td>
     </tr>
@@ -299,6 +302,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     <td>
         <ul>
             <li>Regler funktioniert noch nicht ganz, kommt dem Prototyp zu schulden</li>
+            <li>Überblendung ggf. mehr</li> 
+
         </ul>
     </td>
           </tr>
@@ -349,6 +354,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
             <li>Größter Erkenntnissgewinn liegt bei zweit Schichten. Mehr als 3 würden evt. zu viel sein und nicht sinnvoll.</li>
             <li><strong>Bedürfnis nach Zoom</strong></li>
             <li>Hironimus Bosch Curtonview als gutes Beispiel genannt</li>
+            <li>Blendmodis (eher für Druckgrafiken, nicht so sehr für Gemälde, da eher Spielerei)</li>
         </ul>
     </td>
     </tr>
@@ -465,6 +471,9 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
             <li>im Falle das ein Bildvergleich nicht mit Schiebereglern möglich ist => Button für weitere Option auf der Seite einbinden </li>
             <li>z.B. Links den Regler mit Original und UV Ansichten. Rechts eigenes Fenster mit der Infrarotansicht (je nach Bedürfnis)</li>
             <li>im weiteren Fenster (rechts) ggf. die maximale Auflösung anzeigen anstelle der Runtergerechneten Bilder für den Bildvergleich</li>
+            <li> Würde gerne den klassischen Einstieg behalten, welcher aktuell auf der Seite vorhanden ist (Startseite => Gallerie => Übersicht mit Basis Informationen => Bildvergleich)</li>
+            <li> Es wäre nützlich sich das boschproject.org mit dem Simultanscrollen im Splitscreen und die Multilayer Ansicht (Synchronized Image Viewer) anzusehen. Es ist eine sehr attraktiv Lösung. Gerne auch Kontakt zu den Entwicklern aufbauen.</li>
+            <li>Im Best Case beide Lösungen/Vergleiche auf der Seite kombinieren.</li>
         </ul>
     </td>
     </tr>
@@ -583,9 +592,18 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
 </table>
 
 
+## Zusammenfassung und Erkenntnisse
+Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle gesammelt notiert.
 
+* Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet (Verzerrung und Pixeldichte)
+* Zoom Funktion ist sehr wichtig
+* Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)
+* Guide/Tutorial/Hilfetour evt. überflüssig und wenn nicht dann abbruchbar gestalten
+* Maximale Anzahl an Ebenen festlegen?
+* Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)
 
-Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert. Dies sollte dem Nutzer während des Interviews ein Ziel der Benutzung verdeutlichen und die Auseinandersetzung mit dem System vereinfachen. 
+##Sonstiges
+Alle Nutzerinterviews wurden gemeinsam mit der WTW Gruppe 2 durchgeführt. Da für beide Gruppen die selben Nutzer relevant sind und die entwickelten Lösungen von dem Feedback zu beiden Prototypen profitieren, wurde diese gemeinsame Durchführung als sinnvoll erachtet. Im Folgendem ist das Feedback der Gruppe 2 stichpunktartig notiert.
 
 ### Anja Bertels
 
@@ -603,28 +621,6 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 * Zu uneindeutig mit den Icons
 * Genauere Anleitung nötig
 * **Ebenen verschieben direkt über Bild als gute Möglichkeit betrachtet**
-
-### unser Prototyp
-
-* Schieberegler leider nur begrenzt möglich
-* Es wird der Knopf des Schiebereglers 
-* Galerie wurde erst 
-* Schieberegler funktioniert nicht
-* Schieberegler begrenzt
-* Funktionen einstellen danach erkannt
-* Informationen entdeckt
-* der Guide wird _nicht_ verständlich genug erklärt
-* mache Stellen sind intuitiv, machne nicht: der Guide sollte automatisch starten
-* Pfeile an Regler somit besseres Verständnis gesichert
-* **Zoomfunktion unerlässlich**
-* Welche Schwierigkeiten bei mehr als 3 Ebenen?
-* Regler überlappen?
-* Icons nicht eindeutig
-* Entfernen der Ebenen muss klarer hervorgehoben werden
-* **Der Guide muss ausführlicher sein**
-* Wie muss die Einstellung der Ebenen
-* Repräsentation der Ebenen muss klar sein
-* Icons für Ebenen verschieben
 
 ### Daniel Görres
 
@@ -648,14 +644,6 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 * Icons stellen teilweise unterschiedliche Mentalekonzepte dar
 * Frau Sindel (Informatikerin, die Überlappung anhand von Rissen ermittelt)
 
-### unser Prototyp
-
-
-* Funktion fehlt ein bisschen
-* Überblendung ggf. mehr 
-* Problem des Reglers
-* Blendmodis (eher für Druckgrafiken, nicht so sehr für Gemälde, da eher spielerei)
-
 ### Gunnar Heydenreich
 
 ### Prototyp Gruppe 2
@@ -671,25 +659,6 @@ Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außer
 * Hat alle Funktionen ohne Probleme erkannt und fand es sehr verständlich
 * Ist sich unsicher ob er die Informationen unter i benötigt
 * Schlägt ebenfalls vor den aktuellen Bildvergleich in Form eines Splitscreen zu implementieren (siehe unser Prototyp)
-
-### Für beide Gruppen 
-
-* Er findet beide Ideen total Attraktiv
-* Er möchte den klassichen Einstieg behalten, welcher aktuell auf der Seite Vorhanden ist (Startseite => Gallerie => Übersicht mit Basis Informationen => Bildvergleich)
-* Findet boschproject.org mit dem Simultanscrollen im Splitscreen und die Multilayer Ansicht (Synchronized Image Viewer) sehr attraktiv und schlägt vor wir sollen diese uns ebenfalls ansehen
-* Im Best Case würde er beide Vergleiche auf der Seite kombiniert haben
-
-
-### Zusammenfassung
-
-* Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet (Verzerrung und Pixeldichte)
-* Zoom Funktion ist sehr wichtig
-* Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)
-* Guide/Tutorial/Hilfetour evt. überflüssig und wenn nicht dann abbruchbar gestalten
-* Maximale Anzahl an Ebenen festlegen?
-* Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)
-
-#### Elemente
 ---
 
 [**Zurück zu Sprint-Tag 3**](Sprint-Day-3) | [**Zurück zur Übersicht**](Home)
