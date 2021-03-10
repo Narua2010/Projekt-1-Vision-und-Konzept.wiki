@@ -28,12 +28,12 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Noss
 <tr>
     <td rowspan="2">Icons</td>
     <td>Good</td>
-       <td>
+    <td>
         <ul>
             <li></li>
         </ul>
     </td>
-      </tr>
+</tr>
 <tr>
     <td>Bad</td>
     <td>
@@ -302,11 +302,10 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     <td>
         <ul>
             <li>Regler funktioniert noch nicht ganz, kommt dem Prototyp zu schulden</li>
-            <li>Überblendung ggf. mehr</li> 
-
+            <li>Überblendung ggf. mehr</li>
         </ul>
     </td>
-          </tr>
+    </tr>
 <tr>
     <td rowspan="2">Hilfetour</td>
     <td>Good</td>
@@ -573,7 +572,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
     <td>
         <ul>
             <li>Nicht verständlich warum der Konfigurator weggeklickt werden muss um mit dem Bild zu interagieren</li>
-            <li>Schade das nicht alle Schichten ausgewählt werden können( im Prototyp)</li>
+            <li>Schade das nicht alle Schichten ausgewählt werden können (im Prototyp)</li>
             <li>Mehr Informationen zu den Schichte wären sehr schön</li>
             <li>Nicht direkt ersichtlich das der Konfigurator für die Bearbeitung der Schichten ist</li>
         </ul>
@@ -656,7 +655,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
             <li>Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)</li>
             <li>Basiert darauf das es viele kleine Probleme oder Fragen zum Konfigurator gab.</li>
             <li>Nimmt einerseits viel Platz ein und nicht alle Funktionalitäten sind verständlich. z.B. ab-und auswählen der Schichten</li>
-           <li>Maximale Anzahl an Schichten festlegen? Wäre evt. gut da mehrfach gesagt wurde, dass ab 3 Ebenen keine großen Erkenntnisse gewonnen werden können.</li>
+            <li>Maximale Anzahl an Schichten festlegen? Wäre evt. gut da mehrfach gesagt wurde, dass ab 3 Ebenen keine großen Erkenntnisse gewonnen werden können.</li>
             <li>Schicken können Transparent gestaltet werden. Ist es vlt. ein Bezug zu der zweiten Gruppe?</li>
         </ul>
     </td>
