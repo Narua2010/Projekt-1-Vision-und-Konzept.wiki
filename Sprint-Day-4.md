@@ -600,15 +600,15 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 <th colspan="2">Bereiche<br>Elemente</th>
 <th>Erkenntnisse</th>
 </tr>
-</tr>
+<tr>
 <td colspan="2">Icons</td>
     <td>
         <ul>
             <li>Machmal verwirrend. Sollten ganz genau an die jeweilige Funktion angepasst werden.</li>
         </ul>
     </td>
-    </tr>
 </tr>
+<tr>
 <td colspan="2">Informationen</td>
     <td>
         <ul>
@@ -617,6 +617,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
     </td>
     </tr>
 </tr>
+<tr>
 <td colspan="2">Schieberegler</td>
     <td>
         <ul>
@@ -626,9 +627,8 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
             <li>Positionen merken. Beim Schieberegler und beim Zoom.</li>
         </ul>
     </td>
-    </tr>
 </tr>
-</tr>
+<tr>
 <td colspan="2">Bildvergleich</td>
     <td>
         <ul>
@@ -637,8 +637,8 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
             <li>Informationen welche Schicht zu sehen ist ohne Konfigurator.</li>
         </ul>
     </td>
-    </tr>
 </tr>
+<tr>
 <td colspan="2">Hilfetour</td>
     <td>
         <ul>
@@ -647,8 +647,8 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
             <li>Gemischte Meinungen</li>
         </ul>
     </td>
-    </tr>
 </tr>
+<tr>
 <td colspan="2">Konfigurator</td>
     <td>
         <ul>
@@ -659,7 +659,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
             <li>Schicken können Transparent gestaltet werden. Ist es vlt. ein Bezug zu der zweiten Gruppe?</li>
         </ul>
     </td>
-    </tr>
+</tr>
 </table>
 
 ## Sonstiges
