@@ -663,7 +663,19 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 </table>
 
 ### Zusammenfassung
-Icons: Während den Interviews wurde es deutlich, dass einige der gewählten Icons nicht den Vorstellungen der Probanden entsprachen. So wurde im Prototypen das Icon (Galerie/Layers) der Bildergalerien geändert da das zunächst benutzte die Probanden eher mit der Konfiguration der Schichten verbinden. Das daraufhin gewählte Icon (Haus) war in den Tests verständlicher. Grundsätzlich gab es zu den Icons vergleichsweise weniger und gemischtes Feedback. Es sollte darauf geachtet werden alle Icons ihrer Funktion entsprechen verständlich zu machen, welches durch weitere Nutzertext oder kurze Umfragen abgefragt werden kann. Außerdem sollte überlegt werden die Icons teilweise zu entfernen und durch andere Möglichkeiten der Auswahl umzusetzen, beispielsweise die Rückkehr zur Bildergalerie.
+Icons: 
+Während den Interviews wurde es deutlich, dass einige der gewählten Icons nicht den Vorstellungen der Probanden entsprachen. So wurde im Prototypen das Icon (Galerie/Layers) der Bildergalerien geändert da das zunächst benutzte die Probanden eher mit der Konfiguration der Schichten verbinden. Das daraufhin gewählte Icon (Haus) war in den Tests verständlicher. Grundsätzlich gab es zu den Icons vergleichsweise weniger und gemischtes Feedback. Es sollte darauf geachtet werden alle Icons ihrer Funktion entsprechen verständlich zu machen, welches durch weitere Nutzertext oder kurze Umfragen abgefragt werden kann. Außerdem sollte überlegt werden die Icons teilweise zu entfernen und durch andere Möglichkeiten der Auswahl umzusetzen, beispielsweise die Rückkehr zur Bildergalerie.
+
+nformationen:
+Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen wurde von allen Probanden überwiegend positiv gesehen. Es wurde jedoch vermehrt geäußerte das es interessant und nützlich wäre mehr Informationen zu den einzelnen Schichten zu erhalten. Dies sollte in der Lösung eingebaut werden, wobei noch zu klären ist was hierfür die einfachste und verständlichste Form ist.
+
+Schieberegler: Die Prototypischen Lösung des Schiebereglers erschwerte in manchen Fällen die Benutzung während der Nutzertexts, jedoch wurde allen Probanden die allgemeine Funktionalität klar. Jedoch entstanden viele Fragestellungen mit welchen sich das Team im weiteren Verlauf auseinandersetzen sollte. Hierzu gehörten beispielsweise die Überlappung von zwei Reglern. Auch wurde angemerkt das die Reglern an sich zu viel Platz und Inhalt des Gemälde wegnehmen könnten und somit den Erkenntnissgewinn erschweren könnten. Hierfür sollte überlegt werden die Regler anders zu gestalten. Als eine mögliche Lösung wurde auf den Hironimus Bosch Curtonview verwiesen welcher eine gute Umsetzung zeigt. 
+
+Bildvergleich:
+In diesem Bereich wurden besonders die technischen Herausforderungen (Verzerrungen, Pixelgenauigkeit…) für dieses Vorgehen angesprochen, welche vom Team recherchiert und betrachtet werden müssen. Außerdem sollte in jedem Fall neben dem Bildvergleich eine Zoom Möglichkeit umgesetzt werden. Auch ohne den Konfigurator sollte dem Betrachter deutlich angezeigt werden welche Schichten in Vergleich ausgewählt sind und sich an welcher Position befinden.
+
+Hilfetour:
+Zu der Hilfetour wurden viele verschieden Meinungen genannt. Einerseits ist diese verständlich um die Funktionen der einzelnen Elemente des Bildbergelich zu verstehen, andererseits ist bei den Nutzertext oft aufgefallen das selbst nach dem durchlaufen der Hilfetour die Nutzer eher selbstständig die Möglichkeiten entdecken wollten nach dem Prinzip des anklicken und sehen was passiert. Daraus lässt sich schließen das die Hilfetour evt. nicht nutzbringend ist und entfernt werden sollte. Falls dies nicht geschieht muss diese in jedem Fall abbruchbar sein. 
  
 
 ## Sonstiges
