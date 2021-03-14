@@ -397,8 +397,6 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     <td>
         <ul>
             <li>Vermisst eine Info auf welcher Seite welcher Aufnahmetyp liegt im Bildvergleich</li>
-            <li>Nachdem er das Tutorial gefunden hat, war er mit dieser Funktionsweise relativ überfordert</li>
-            <li>Versucht während des Tutorials die Funktionen zu testen. Nicht möglich da kein Abbruch möglich ist wäre eine mögliche Ergänzung</li>
         </ul>
     </td>
       </tr>
@@ -436,6 +434,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     <td>
         <ul>
             <li>Erkennt das Tutorial nicht direkt und wird trotz der Infonotiz direkt auf den Slider aufmerksam</li>
+<li>Nachdem er das Tutorial gefunden hat, war er mit dieser Funktionsweise relativ überfordert</li>
+            <li>Versucht während des Tutorials die Funktionen zu testen. Nicht möglich da kein Abbruch möglich ist wäre eine mögliche Ergänzung</li>
         </ul>
     </td>
     </tr>
