@@ -662,6 +662,10 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 </tr>
 </table>
 
+### Zusammenfassung
+Icons: Während den Interviews wurde es deutlich, dass einige der gewählten Icons nicht den Vorstellungen der Probanden entsprachen. So wurde im Prototypen das Icon (Galerie/Layers) der Bildergalerien geändert da das zunächst benutzte die Probanden eher mit der Konfiguration der Schichten verbinden. Das daraufhin gewählte Icon (Haus) war in den Tests verständlicher. Grundsätzlich gab es zu den Icons vergleichsweise weniger und gemischtes Feedback. Es sollte darauf geachtet werden alle Icons ihrer Funktion entsprechen verständlich zu machen, welches durch weitere Nutzertext oder kurze Umfragen abgefragt werden kann. Außerdem sollte überlegt werden die Icons teilweise zu entfernen und durch andere Möglichkeiten der Auswahl umzusetzen, beispielsweise die Rückkehr zur Bildergalerie.
+ 
+
 ## Sonstiges
 
 Alle Nutzerinterviews wurden gemeinsam mit der WTW Gruppe 2 durchgeführt. Da für beide Gruppen die selben Nutzer relevant sind und die entwickelten Lösungen von dem Feedback zu beiden Prototypen profitieren, wurde diese gemeinsame Durchführung als sinnvoll erachtet. Im folgendem ist das Feedback der Gruppe 2 stichpunktartig notiert.
