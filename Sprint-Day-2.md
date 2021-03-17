@@ -10,14 +10,28 @@
 
 * [Korrespondierendes Miroboard](https://miro.com/app/board/o9J_kgM1N9U=/)
 
+### Vorbereitung
+
+Zur Vorbereitung für 2. Sprinttag, sollte jedes Gruppenmitglied selbstständig ein _Solution Sketch_ nach einem konkreten Vorgehen anfertigen. Zu diesem gehören die Methode der _Notes taking_, der _Quick Ideas_ und die _Crazy 8´s_.
+
+Der Zweck der _Notes_ ist, aus den bereits erstellten Inhalten (Sprint Fragen, Long Term Goal, Usermap, How Might We's etc.) vom ersten Sprinttag nochmal für sich persönlich zusammenzufassen und die für sich wichtigsten Ideen/Gedanken zu notieren. So soll die Errinnerung des _Vortages_ aufgefrischt und für den nächsten Schritt genutzt werden. Dies wies sich als besonders hilfreich, da der Design Sprint (vorallem Tag 1) in diesem Jahr deutlich entzerrt war. 
+
+Mit den eigenen Notizen sollte im nächsten Schritt _Ideas_ auf einem Blatt Papier in kurzer Zeit Ideen zum Projekt grob skiziert werden. Herauszustellen ist hierbei die völlige Freiheit der eigenen kreativen Gedanken. So konnte jeder spielerisch aus den Notizen grobe Ideen erstellen ohne sich an zu strenge Vorgaben halten zu müssen. 
+
+Auf Basis der eigenen Ideen konnte jeder im nächsten Schritt der _Crazy 8's_ sich nochmal eine besondere auswählen, um verschiedene Varianten zu erzeugen. Hierbei wurden ein Blatt Papier in 8 Kästchen durch falten unterteilt. In das erste Kästchen wurde eine Idee grob skizziert. In den nächsten Kästchen sollte dann eine Variante der Idee in kurzer Zeit (max. eine Minute) erstellt werden. Dabei wird ein Aspekt der möglichen Lösung (beispielsweise der Bildvergleich) in verschiedene Darstellungsmöglichkeiten zügig kreiert. Konnten keine 8 Varianten für die erste Idee erstellt werden, war es möglich eine weitere Idee aufzunehmen und Varianten mit den übrigen Kästchen zu entwicklen.
+
+Im letzten Schritt sollte jeder eine _Solution Sketch_ erstellen, die einen für sich konkreten Bereich detailliert und möglichst selbsterklärend (max. kleine textuelle Beschreibungen) darstellte.
+
+#### Crazy 8's
+
+> ToDo: Die jeweiligen (alle oder nur die C8's?) Artefakte einfügen!
+
 ### Vormittag
 
 Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidungen_ im Fokus. Jedes Teammitglied stellte seine mögliche Lösung in einer _Galerie_ auf dem Miroboard zur Verfügung. Das Team ging in die individuelle Betrachtung jeder einzelnen Lösung und hatte die Aufgabe an alle Stellen, die eine gute Idee darstellten, Punkte anzufügen. Dieses Vorgehen nennt sich _Heat-Map_ und hilft dabei interessante Funktionen direkt sichtbar zu machen. Nachdem jedes Teammitglied ausreichend Zeit erhalten hatte, stellte die Moderatorin (Facilitator Anna) jedes Konzept anhand der Selbstbeschreibung vor. Dabei ging sie neben der dargestellten Funktionen zusätzlich auf die _Big Ideas_, den _Most wanted Features_ und etwaige Fragen aus dem _Heat Map_ ein. Anschließend konnt der _Creator_ auf nicht genannte Punkt eingehen und sein Konzept kurz argumentieren. Zum Abschluss erhielt der _Entscheider_ (Patrick) die Aufgabe seine finalen Punkte auf die anzustrebende _Solution Sketch_ anzupinnen. Im folgenden wird auf die einzelnen _Solution Sketches_ eingegangen.
 
 
-#### Vorbereitung
-Bevor jedes Gruppenmitglied seine Solution Sketch erstellte, wurden selbständig einleitende Vorbereitungen hierzu gemacht. Zu diesen gehörten die Methode der Crazy 8´s, Ideas und Notes. Zunächst konnte mit den Notes jedes Gruppenmitglied, mithilfe der bereits erstellten Inhalte, Notizen zu den für diesen wichtigsten Inhalten machen. Das dient als eine Art Erinnerung an alle Inhalte und ruft die bereits beschlossenen wichtigsten Punkte in Erinnerung. Besonders durch die dieses Jahr zeitlich aufgeteilten Tage des Design Sprints war dies eine sehr förderliche Aufgabe. Daraufhin hat jeder neue Ideen notiert, welche dieser als umsetzungsfähig und fördernd anhand der bisherigen Inhalte ansieht. Abschließend wurden diese Notizen und Ideen in den Crazy 8´s verbildlicht. Hierbei wurden auf 8 Kästchen eines Blatts die zuvor notierten Ideen skizziert. Dabei wird ein Aspekt der möglichen Lösung (beispielsweise der Bildvergleich) in verschiedene Darstellungsmöglichkeiten zügig notiert.   
-> Die jeweiligen Artefakte einfügen!
+
 
 #### Solution Sketches
 
