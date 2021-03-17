@@ -61,7 +61,7 @@ Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidung
 
 #### Entscheidung
 
-Das Team und der Entscheider haben sich für die Lösung _Der Konfigurator_ und die Idee _Howto Bildvergleich_ entschieden. Die folgenden Features wurden dabei als wichtig erachtet:
+Das Team und der Entscheider haben sich für die Lösung _Der Konfigurator_ und die Idee _How to Bildvergleich_ entschieden. Die folgenden Features wurden dabei als wichtig erachtet:
 
 * Konfiguration des Bildvergleichs
 * Zoom in und aus dem Gemälde
