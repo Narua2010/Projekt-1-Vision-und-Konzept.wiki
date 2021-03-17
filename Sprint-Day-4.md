@@ -679,7 +679,7 @@ Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen, 
 
 Die prototypische Lösung des Schiebereglers erschwerte in manchen Fällen die Benutzung während der Nutzertests. Wenngleich allen Probanden die erwartete Funktionalität auf anhieb klar war. Der Fokus ging bei jedem Nutzertest direkt auf den Schieberegler, welcher durch ausprobieren direkt genutzt wurde. Für folgende Nutzertest sollte deshalb diese Funktionalität direkt zu Beginn der Test erforscht werden, woraufhin alle weiteren Funktionalität getestet werden. 
 Allgemein entstanden einige Fragestellungen mit welchen sich das Team im weiteren Verlauf auseinandersetzen sollte. Hierzu gehörten beispielsweise die Überlappung von zwei Reglern. Auch wurde angemerkt, dass die Reglern an sich zu viel Platz und Inhalt des Gemälde wegnehmen könnten und somit den Erkenntnisgewinn erschweren könnten. Hierfür sollte überlegt werden die Regler anders zu gestalten. Als eine mögliche Lösung wurde auf den Hironimus Bosch Curtonview verwiesen welcher eine gute Umsetzung zeigt. 
-
+> Hironimus Bosch Curtonview => verlinken?
 ### Bildvergleich
 
 In diesem Bereich wurden besonders die technischen Herausforderungen (Verzerrungen, Pixelgenauigkeit…) für dieses Vorgehen angesprochen, welche vom Team recherchiert und betrachtet werden müssen. Außerdem sollte in jedem Fall neben dem Bildvergleich eine Zoom Möglichkeit umgesetzt werden. Auch ohne den Konfigurator sollte dem Betrachter deutlich angezeigt werden welche Schichten in Vergleich ausgewählt sind und sich an welcher Position befinden.
