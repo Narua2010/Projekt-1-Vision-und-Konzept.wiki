@@ -672,11 +672,11 @@ Während den Interviews wurde es deutlich, dass einige der gewählten Icons nich
 
 ### Informationen
 
-Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen wurde von allen Probanden überwiegend positiv gesehen. Es wurde jedoch vermehrt geäußerte, dass es interessant und nützlich wäre mehr Informationen zu den einzelnen Schichten zu erhalten. Dies sollte in der Lösung eingebaut werden, wobei noch zu klären ist was hierfür die einfachste und verständlichste Form ist. In diesem Zusammenhang sollte auch das Design diskutiert werden.
+Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen, wurde von allen Probanden überwiegend positiv gesehen. Es wurde jedoch vermehrt geäußerte, dass es interessant und nützlich wäre, mehr Informationen zu den einzelnen Schichten zu erhalten. Dies sollte in einer Lösung aufgenommen werden. Zu klären ist hierbei, inweit das Lucas Cranach Archive diese zusätzlichen Informationen bereitstellen kann oder muss. In diesem Zusammenhang sollte auch das Design diskutiert werden.
 
 ### Schieberegler
 
-Die prototypischen Lösung des Schiebereglers erschwerte in manchen Fällen die Benutzung während der Nutzertexts, jedoch wurde allen Probanden die allgemeine Funktionalität klar. Der Fokus ging bei jedem Nutzertext direkt auf den Schieberegler, welcher durch ausprobieren direkt genutzt wurde. Für folgende Nutzertext sollte deshalb diese Funktionalität direkt zu Beginn der Test erforscht werden, woraufhin alle weiteren Funktionalität getestet werden. 
+Die prototypische Lösung des Schiebereglers erschwerte in manchen Fällen die Benutzung während der Nutzertests. Wenngleich allen Probanden die erwartete Funktionalität auf anhieb klar war. Der Fokus ging bei jedem Nutzertest direkt auf den Schieberegler, welcher durch ausprobieren direkt genutzt wurde. Für folgende Nutzertest sollte deshalb diese Funktionalität direkt zu Beginn der Test erforscht werden, woraufhin alle weiteren Funktionalität getestet werden. 
 Allgemein entstanden einige Fragestellungen mit welchen sich das Team im weiteren Verlauf auseinandersetzen sollte. Hierzu gehörten beispielsweise die Überlappung von zwei Reglern. Auch wurde angemerkt, dass die Reglern an sich zu viel Platz und Inhalt des Gemälde wegnehmen könnten und somit den Erkenntnisgewinn erschweren könnten. Hierfür sollte überlegt werden die Regler anders zu gestalten. Als eine mögliche Lösung wurde auf den Hironimus Bosch Curtonview verwiesen welcher eine gute Umsetzung zeigt. 
 
 ### Bildvergleich
