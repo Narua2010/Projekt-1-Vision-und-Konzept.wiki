@@ -20,7 +20,8 @@ Konfigurator |
 Frau Anja Bertels |
 -->
 
-Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Noss
+### Auswertung Nutzerinterview Herr Prof. Christian Noss
+
 <table>
 <tr>
 <th colspan="2">Bereiche<br>Elemente</th>
@@ -136,7 +137,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Noss
 </table>
 
 
-Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
+### Auswertung Nutzerinterview Frau Anja Bertels
+
 <table>
 <tr>
 <th colspan="2">Bereiche<br>Elemente</th>
@@ -247,7 +249,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Frau Bertels
     </tr>
 </table>
 
-Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
+### Auswertung Nutzerinterview Herr Daniel Görres
 
 <table>
 <tr>
@@ -360,7 +362,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Daniel Görres
     </tr>
 </table>
 
-Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreich
+### Auswertung Nutzerinterview Herrn Prof. Dr. Gunnar Heydenreich
 
 <table>
 <tr>
@@ -479,7 +481,7 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Herrn Prof. Dr. Heydenreic
     </tr>
 </table>
 
-Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
+### Auswertung Nutzerinterview Frau Olga und Herr Igor Gorodinski
 
 <table>
 <tr>
@@ -593,7 +595,8 @@ Tabelle für die Ergebnisse des Nutzerinterviews für Olga und Igor Gorodinski
 
 
 ## Zusammenfassung und Erkenntnisse
-Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle gesammelt notiert.
+
+Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle zusammengefasst.
 
 
 <table>
@@ -663,27 +666,31 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 </tr>
 </table>
 
-### Zusammenfassung
-#### Icons: 
+### Icons
+
 Während den Interviews wurde es deutlich, dass einige der gewählten Icons nicht den Vorstellungen der Probanden entsprachen. So wurde im Prototypen das Icon (Galerie/Layers) der Bildergalerien geändert, da das zunächst benutzte die Probanden eher mit der Konfiguration der Schichten verbinden. Das daraufhin gewählte Icon (Haus) war in den Tests verständlicher. Grundsätzlich gab es zu den Icons vergleichsweise weniger und gemischtes Feedback. Es sollte darauf geachtet werden alle Icons ihrer Funktion entsprechen verständlich zu machen, welches durch weitere Nutzertext oder kurze Umfragen abgefragt werden kann. Außerdem sollte überlegt werden die Icons teilweise zu entfernen und durch andere Möglichkeiten der Auswahl umzusetzen, beispielsweise die Rückkehr zur Bildergalerie durch ein Zurück im Browser.
 
-#### Informationen:
+### Informationen
+
 Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen wurde von allen Probanden überwiegend positiv gesehen. Es wurde jedoch vermehrt geäußerte, dass es interessant und nützlich wäre mehr Informationen zu den einzelnen Schichten zu erhalten. Dies sollte in der Lösung eingebaut werden, wobei noch zu klären ist was hierfür die einfachste und verständlichste Form ist. In diesem Zusammenhang sollte auch das Design diskutiert werden.
 
-#### Schieberegler: 
+### Schieberegler
+
 Die prototypischen Lösung des Schiebereglers erschwerte in manchen Fällen die Benutzung während der Nutzertexts, jedoch wurde allen Probanden die allgemeine Funktionalität klar. Der Fokus ging bei jedem Nutzertext direkt auf den Schieberegler, welcher durch ausprobieren direkt genutzt wurde. Für folgende Nutzertext sollte deshalb diese Funktionalität direkt zu Beginn der Test erforscht werden, woraufhin alle weiteren Funktionalität getestet werden. 
 Allgemein entstanden einige Fragestellungen mit welchen sich das Team im weiteren Verlauf auseinandersetzen sollte. Hierzu gehörten beispielsweise die Überlappung von zwei Reglern. Auch wurde angemerkt, dass die Reglern an sich zu viel Platz und Inhalt des Gemälde wegnehmen könnten und somit den Erkenntnisgewinn erschweren könnten. Hierfür sollte überlegt werden die Regler anders zu gestalten. Als eine mögliche Lösung wurde auf den Hironimus Bosch Curtonview verwiesen welcher eine gute Umsetzung zeigt. 
 
-#### Bildvergleich:
+### Bildvergleich
+
 In diesem Bereich wurden besonders die technischen Herausforderungen (Verzerrungen, Pixelgenauigkeit…) für dieses Vorgehen angesprochen, welche vom Team recherchiert und betrachtet werden müssen. Außerdem sollte in jedem Fall neben dem Bildvergleich eine Zoom Möglichkeit umgesetzt werden. Auch ohne den Konfigurator sollte dem Betrachter deutlich angezeigt werden welche Schichten in Vergleich ausgewählt sind und sich an welcher Position befinden.
 
-#### Hilfetour:
+### Hilfetour
+
 Zu der Hilfetour wurden viele verschieden Meinungen genannt. Einerseits ist diese verständlich um die Funktionen der einzelnen Elemente des Bildvergleichs zu verstehen, andererseits ist bei den Nutzertext oft aufgefallen, dass selbst nach dem durchlaufen der Hilfetour die Nutzer eher selbstständig die Möglichkeiten entdecken wollten nach dem Prinzip des anklicken und sehen was passiert. Daraus lässt sich schließen, dass die Hilfetour evt. nicht nutzbringend ist und entfernt werden sollte. Falls dies nicht geschieht muss diese in jedem Fall abbruchbar sein. 
 
-#### Konfigurator:
+### Konfigurator
+
 Der Umgang mit dem Konfigurator löste viele kleine Fragen und Probleme aus. Es wurde besonders bemängelt das dieser im Prototypen sehr viel Platz der gesamten Seite weggenommen hat, auch wenn dieser nicht ausgeklappt also für die Benutzung geöffnet war. Eine Alternative für diese Problematik wäre den Konfigurator dauerhaft anzeigen zu lassen oder nur einzublenden um das Gemälde immer in der gesamten Größe betrachten zu können. Auch wurden nicht alle Funktionalitäten verständlich, beispielsweise das ab- und anwählen einer Schicht. Dieser Vorgang sollte mit weiteren Designmöglichkeiten auf ein besseres Verständnis geprüft werden. Auch hier wurde die Frage gestellt wie nutzbringend es ist mehr als drei Schichten für den Vergleich freizustellen, da ab einer gewissen Anzahl an Sichten kein größerer Erkenntnisgewinn kommt. Es wurde außerdem ein Verweis zu dem Prototyp von Gruppe zwei gemacht bezogen auf die Transparenz von Schichten. In diesem Zusammenhang wurde auch die Idee genannt beide Lösungen umzusetzen so das der Nutzer zwischen beiden Alternativen wählen kann.    
  
-
 ## Sonstiges
 
 Alle Nutzerinterviews wurden gemeinsam mit der WTW Gruppe 2 durchgeführt. Da für beide Gruppen die selben Nutzer relevant sind und die entwickelten Lösungen von dem Feedback zu beiden Prototypen profitieren, wurde diese gemeinsame Durchführung als sinnvoll erachtet. Im folgendem ist das Feedback der Gruppe 2 stichpunktartig notiert.
