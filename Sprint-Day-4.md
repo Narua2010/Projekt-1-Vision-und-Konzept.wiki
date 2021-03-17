@@ -5,7 +5,8 @@
 - [ ] Erkenntnisse aus Tests zusammenfassen und ordnen
 
 ## Nutzertests
-Für die Durchführung der Nutzerinterviews wurde ein Leitfaden erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert. Dies sollte dem Nutzer während des Interviews ein Ziel der Benutzung verdeutlichen und die Auseinandersetzung mit dem System vereinfachen. 
+
+Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden](Leitfaden-Nutzertests) erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert. Dies sollte dem Nutzer während des Interviews ein Ziel der Benutzung verdeutlichen und die Auseinandersetzung mit dem System vereinfachen. 
 
 <!--
 
