@@ -14,8 +14,8 @@
 
 Zur Vorbereitung für 2. Sprinttag, sollte jedes Gruppenmitglied selbstständig ein _Solution Sketch_ nach einem konkreten Vorgehen anfertigen. Zu diesem gehören die Methode der _Notes taking_, der _Quick Ideas_ und die _Crazy 8´s_.
 
-Der Zweck der _Notes_ ist, aus den bereits erstellten Inhalten (Sprint Fragen, Long Term Goal, Usermap, How Might We's etc.) vom ersten Sprinttag nochmal für sich persönlich zusammenzufassen und die für sich wichtigsten Ideen/Gedanken zu notieren. So soll die Errinnerung des _Vortages_ aufgefrischt und für den nächsten Schritt genutzt werden. Dies wies sich als besonders hilfreich, da der Design Sprint (vorallem Tag 1) in diesem Jahr deutlich entzerrt war. 
-> Dies wies? oder Dies erwies?
+Der Zweck der _Notes_ ist, aus den bereits erstellten Inhalten (Sprint Fragen, Long Term Goal, Usermap, How Might We's etc.) vom ersten Sprinttag nochmal für sich persönlich zusammenzufassen und die für sich wichtigsten Ideen/Gedanken zu notieren. So soll die Errinnerung des _Vortages_ aufgefrischt und für den nächsten Schritt genutzt werden. Dies erwies sich als besonders hilfreich, da der Design Sprint (vorallem Tag 1) in diesem Jahr deutlich entzerrt war. 
+
 
 Mit den eigenen Notizen sollte im nächsten Schritt _Ideas_ auf einem Blatt Papier in kurzer Zeit Ideen zum Projekt grob skiziert werden. Herauszustellen ist hierbei die völlige Freiheit der eigenen kreativen Gedanken. So konnte jeder spielerisch aus den Notizen grobe Ideen erstellen ohne sich an zu strenge Vorgaben halten zu müssen. 
 
