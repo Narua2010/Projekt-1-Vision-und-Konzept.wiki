@@ -672,8 +672,7 @@ Während den Interviews wurde es deutlich, dass einige der gewählten Icons nich
 
 ### Informationen
 
-Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen, wurde von allen Probanden überwiegend positiv gesehen. Es wurde jedoch vermehrt geäußerte, dass es interessant und nützlich wäre, mehr Informationen zu den einzelnen Schichten zu erhalten. Dies sollte in einer Lösung aufgenommen werden. Zu klären ist hierbei, inweit das Lucas Cranach Archive diese zusätzlichen Informationen bereitstellen kann oder muss. In diesem Zusammenhang sollte auch das Design diskutiert werden.
-> inweit? in wie weit?
+Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen, wurde von allen Probanden überwiegend positiv gesehen. Es wurde jedoch vermehrt geäußerte, dass es interessant und nützlich wäre, mehr Informationen zu den einzelnen Schichten zu erhalten. Dies sollte in einer Lösung aufgenommen werden. Zu klären ist hierbei, in wie weit das Lucas Cranach Archive diese zusätzlichen Informationen bereitstellen kann oder muss. In diesem Zusammenhang sollte auch das Design diskutiert werden.
 
 ### Schieberegler
 
