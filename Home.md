@@ -44,7 +44,7 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ## [Proof-of-Concept](Proof-of-Concept)
 
-## Abschlusspräsentation
+## [Abschlusspräsentation](https://1drv.ms/p/s!AtfJufJcEpvBi0oSZmRgjnhkzzKx?e=1Ucbur)
 
 
 <!-- ### [Business Innovation](Business-Innovation) -->
