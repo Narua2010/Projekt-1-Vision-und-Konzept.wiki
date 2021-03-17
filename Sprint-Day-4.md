@@ -8,19 +8,121 @@
 
 Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden](Leitfaden-Nutzertests) erstellt. Außerdem wurde ein Anwendungsfall für das Nutzerinterview formuliert. Dies sollte dem Nutzer während des Interviews ein Ziel der Benutzung verdeutlichen und die Auseinandersetzung mit dem System vereinfachen. 
 
-<!--
+## Zusammenfassung und Erkenntnisse
 
-| Bereiche/Elemente | Herr Prof. Noss | Frau Bertels | Herr Görres | Herr Prof. Dr. Heydenreich |
-| ---- | ----- | ---------- | ------- | --- |
-Rolle | PO / Experte | 
-Icons |
-Schieberegler |
-Hilfetour | 
-Konfigurator | 
-Frau Anja Bertels |
--->
+Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle zusammengefasst.
 
-### Auswertung Nutzerinterview Herr Prof. Christian Noss
+<table>
+<tr>
+<th colspan="2">Bereiche<br>Elemente</th>
+<th>Erkenntnisse</th>
+</tr>
+<tr>
+<td colspan="2">Icons</td>
+    <td>
+        <ul>
+            <li>Machmal verwirrend. Sollten ganz genau an die jeweilige Funktion angepasst werden.</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+<td colspan="2">Informationen</td>
+    <td>
+        <ul>
+            <li>Gegebenenfalls mehr Informationen geben. Vor allem Informationen zu den Schichten. </li>
+        </ul>
+    </td>
+    </tr>
+</tr>
+<tr>
+<td colspan="2">Schieberegler</td>
+    <td>
+        <ul>
+            <li>Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)</li>
+            <li>Grundsätzlich kann es sein das der Regler an sich zu viel Platz wegnimmt. Es sollte überlegt werden diesen "Unsichtbar" zu gestalteten.</li>
+            <li>Funktion an sich sehr schnell verständlich.</li>
+            <li>Positionen merken. Beim Schieberegler und beim Zoom.</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+<td colspan="2">Bildvergleich</td>
+    <td>
+        <ul>
+            <li>Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet (Verzerrung und Pixeldichte)</li>
+            <li>Zoom Funktion ist sehr wichtig und sollte auf jeden Fall in die Entlassung eingebaut werden.</li>
+            <li>Informationen welche Schicht zu sehen ist ohne Konfigurator.</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+<td colspan="2">Hilfetour</td>
+    <td>
+        <ul>
+            <li>Guide/Tutorial/Hilfetour evt. überflüssig und wenn nicht dann abbrechbar gestalten</li>
+            <li>Wenn der Konfigurator immer sichtbar ist, ist die die Hilfetour nicht umbedingt notwenig</li>
+            <li>Gemischte Meinungen</li>
+        </ul>
+    </td>
+</tr>
+<tr>
+<td colspan="2">Konfigurator</td>
+    <td>
+        <ul>
+            <li>Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)</li>
+            <li>Basiert darauf das es viele kleine Probleme oder Fragen zum Konfigurator gab.</li>
+            <li>Nimmt einerseits viel Platz ein und nicht alle Funktionalitäten sind verständlich. z.B. ab-und auswählen der Schichten</li>
+            <li>Maximale Anzahl an Schichten festlegen? Wäre evt. gut da mehrfach gesagt wurde, dass ab 3 Ebenen keine großen Erkenntnisse gewonnen werden können.</li>
+            <li>Schicken können Transparent gestaltet werden. Ist es vlt. ein Bezug zu der zweiten Gruppe?</li>
+        </ul>
+    </td>
+</tr>
+</table>
+
+### Icons
+
+Grundsätzlich gab es zu den eingesetzten Icons wenig direktes Feedback. Unsere Annahmen erhielten wir aus den Beobachtungen der Probanden whärend diese mit dem Prototypen interagierten und ihre Gedanken laut aussprachen.
+
+Während der Interviews wurde deutlich, dass einige der gewählten Icons nicht die erwarteten mentalen Modelle der Probanden entsprachen. Im ersten Prototypen wurde das Icon (Galerie/Layers) der Bildergalerien geändert, da das zunächst benutzte, die Probanden eher mit der Konfiguration der Schichten verbant. Das daraufhin gewählte Icon (Haus) war in den Tests verständlicher.
+
+Es sollte bei der Umsetzung darauf geachtet werden, alle Icons ihrer Funktion entsprechen verständlich auszuwählen und mit Tooltips zu unterstützen. Alternativ wäre zu überlegen, gar keine Icons einzusetzen, sondern die Funktionen textuelle zu beschreiben. Weitere Möglichkeiten der Auswahl wären denkbar (z. B. die Navigation zurück durch die Browser eigenen Schaltflächen).
+
+### Informationen zum Gemälde
+
+Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen, wurde von allen Probanden überwiegend positiv gesehen. Es wurde zudem angeregt zusätzliche Informationen zu den einzelnen Schichten mit aufzunehmen (z. B. Art der Aufnahme, kunstwissenschaftliche Erkenntnisse aus dieser). Hierüber sollte in einer Realisierung nachgedacht werden. Zu klären wäre, inwieweit das Lucas Cranach Archiv bereits zusätzliche Informationen bereitstellen kann bzw. vorliegen. In diesem Zusammenhang sollte auch das Design diskutiert werden.
+
+### Schieberegler
+
+Die prototypische Lösung des Schiebereglers erschwerte in manchen Fällen die Nutzung, wenngleich allen Probanden die erwartete Funktionalität auf anhieb klar war. Der erste Impuls  ging bei jedem Nutzertest direkt auf den Schieberegler, der direkt ausprobiert werden wollte.
+
+> Für folgende Nutzertest sollte deshalb diese Funktionalität direkt zu Beginn der Test erforscht werden, woraufhin alle weiteren Funktionalität getestet werden. Allgemein entstanden einige Fragen mit welchen sich das Team im weiteren Verlauf auseinandersetzen sollte. Hierzu gehörten beispielsweise die Überlappung von zwei Reglern. Auch wurde angemerkt, dass die Reglern an sich zu viel Platz und Inhalt des Gemälde wegnehmen könnten und somit den Erkenntnisgewinn erschweren könnten. Hierfür sollte überlegt werden die Regler anders zu gestalten. Als eine mögliche Lösung wurde auf den Hironimus Bosch Curtonview verwiesen welcher eine gute Umsetzung zeigt. 
+
+### Bildvergleich
+
+In diesem Bereich wurden besonders die technischen Herausforderungen (Verzerrung, Pixelgenauigkeit, Bildmaße, Überlagerung) angesprochen. Hier sollte zumindest in Teilen ein Proof-of-Concepts erstellt und mögliche Probleme identifiziert werden. Beispielsweise ist zu klären, ob eine pixelgenaue überlagerung effizient algorithmisch gelöst oder manuell (ggf. durch das LCA) vorbereitet werden müsste. Hier sehen wir die wichtigste Herausforderung für das Projekt 2.
+
+Außerdem sollte in jedem Fall eine Zoom Funktionalität umgesetzt werden. Auch hier stellt sich die Frage, inwieweit ein paralleles Zoom mit mehrere Schichten funktionieren könnte.
+
+
+### Hilfetour
+
+Zu der Hilfetour wurde ausführliches Feedback gegeben. Einerseits ist diese verständlich, um die Funktionen der einzelnen Elemente des Bildvergleichs zu verstehen, andererseits ist bei den Nutzertext oft aufgefallen, dass selbst nach dem durchlaufen der Hilfetour die Nutzer eher selbstständig die Möglichkeiten entdecken wollten nach dem Prinzip des anklicken und sehen was passiert. Daraus lässt sich schließen, dass die Hilfetour evt. nicht nutzbringend ist und entfernt werden sollte. Falls dies nicht geschieht, muss diese in jedem Fall abbrechbar sein. 
+
+### Konfigurator
+
+Der Umgang mit dem Konfigurator löste viele kleine Fragen und Probleme aus. Es wurde besonders bemängelt das dieser im Prototypen sehr viel Platz eingenommen hat, selbst dann, wenn dieser nicht sichtbar war. Eine Alternative für diese Problematik wäre den Konfigurator dauerhaft anzeigen zu lassen oder nur einzublenden, um das Gemälde immer in der gesamten Größe betrachten zu können. Auch wurden nicht alle Funktionalitäten verständlich, beispielsweise das ab- und anwählen einer Schicht. Dieser Vorgang sollte mit weiteren Designmöglichkeiten auf ein besseres Verständnis geprüft werden. Auch hier wurde die Frage gestellt wie nutzbringend es ist mehr als drei Schichten für den Vergleich freizustellen, da ab einer gewissen Anzahl an Sichten kein größerer Erkenntnisgewinn kommt. Es wurde außerdem ein Verweis zu dem Prototyp von Gruppe zwei gemacht bezogen auf die Transparenz von Schichten. In diesem Zusammenhang wurde auch die Idee genannt, beide Lösungen umzusetzen, sodass der Nutzer zwischen beiden Alternativen wählen kann.
+
+
+Ein weitere Punkt bezieht sich auf den Konfigurator. Dieser verdeckt in geöffnetem Zustand ggf. wichtige Teile des zu untersuchenden Gemäldes. Demnach sollte über alternative Möglichenkeiten der _Konfiguration_ nachgedacht werden (z. B. über ein Kontextmenü) oder über einfache User Interaktionen die es das aus- und einblenden des Konfigurators ermöglicht (z. B. Hotkey).
+
+> sollte dem Betrachter deutlich angezeigt werden welche Schichten in Vergleich ausgewählt sind und sich an welcher Position befinden.
+
+ 
+### Sonstiges
+
+## Auswertung der einzlenen Nutzertests
+
+### Nutzerinterview Herr Prof. Christian Noss
 
 <table>
 <tr>
@@ -137,7 +239,7 @@ Frau Anja Bertels |
 </table>
 
 
-### Auswertung Nutzerinterview Frau Anja Bertels
+### Nutzerinterview Frau Anja Bertels
 
 <table>
 <tr>
@@ -249,7 +351,7 @@ Frau Anja Bertels |
     </tr>
 </table>
 
-### Auswertung Nutzerinterview Herr Daniel Görres
+### Nutzerinterview Herr Daniel Görres
 
 <table>
 <tr>
@@ -362,7 +464,7 @@ Frau Anja Bertels |
     </tr>
 </table>
 
-### Auswertung Nutzerinterview Herrn Prof. Dr. Gunnar Heydenreich
+### Nutzerinterview Herrn Prof. Dr. Gunnar Heydenreich
 
 <table>
 <tr>
@@ -481,7 +583,7 @@ Frau Anja Bertels |
     </tr>
 </table>
 
-### Auswertung Nutzerinterview Frau Olga und Herr Igor Gorodinski
+### Nutzerinterview Frau Olga und Herr Igor Gorodinski
 
 <table>
 <tr>
@@ -594,104 +696,10 @@ Frau Anja Bertels |
 </table>
 
 
-## Zusammenfassung und Erkenntnisse
 
-Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle zusammengefasst.
+<!--
 
-
-<table>
-<tr>
-<th colspan="2">Bereiche<br>Elemente</th>
-<th>Erkenntnisse</th>
-</tr>
-<tr>
-<td colspan="2">Icons</td>
-    <td>
-        <ul>
-            <li>Machmal verwirrend. Sollten ganz genau an die jeweilige Funktion angepasst werden.</li>
-        </ul>
-    </td>
-</tr>
-<tr>
-<td colspan="2">Informationen</td>
-    <td>
-        <ul>
-            <li>Gegebenenfalls mehr Informationen geben. Vor allem Informationen zu den Schichten. </li>
-        </ul>
-    </td>
-    </tr>
-</tr>
-<tr>
-<td colspan="2">Schieberegler</td>
-    <td>
-        <ul>
-            <li>Auseinandersetzung mit allen Möglichkeiten des Schiebers (was ist wenn einer über die anderen geschoben wird? Wie stellt man sicher das der Regler nichts verdeckt?)</li>
-            <li>Grundsätzlich kann es sein das der Regler an sich zu viel Platz wegnimmt. Es sollte überlegt werden diesen "Unsichtbar" zu gestalteten.</li>
-            <li>Funktion an sich sehr schnell verständlich.</li>
-            <li>Positionen merken. Beim Schieberegler und beim Zoom.</li>
-        </ul>
-    </td>
-</tr>
-<tr>
-<td colspan="2">Bildvergleich</td>
-    <td>
-        <ul>
-            <li>Welche Hindernisse existieren (technisch wie inhaltlich)? z.B. verschiedene Artefakte nicht für Vergleich geeignet (Verzerrung und Pixeldichte)</li>
-            <li>Zoom Funktion ist sehr wichtig und sollte auf jeden Fall in die Entlassung eingebaut werden.</li>
-            <li>Informationen welche Schicht zu sehen ist ohne Konfigurator.</li>
-        </ul>
-    </td>
-</tr>
-<tr>
-<td colspan="2">Hilfetour</td>
-    <td>
-        <ul>
-            <li>Guide/Tutorial/Hilfetour evt. überflüssig und wenn nicht dann abbrechbar gestalten</li>
-            <li>Wenn der Konfigurator immer sichtbar ist, ist die die Hilfetour nicht umbedingt notwenig</li>
-            <li>Gemischte Meinungen</li>
-        </ul>
-    </td>
-</tr>
-<tr>
-<td colspan="2">Konfigurator</td>
-    <td>
-        <ul>
-            <li>Alternative Lösung für den Konfigurator (immer sichtbar oder direkt sichtbar oder...)</li>
-            <li>Basiert darauf das es viele kleine Probleme oder Fragen zum Konfigurator gab.</li>
-            <li>Nimmt einerseits viel Platz ein und nicht alle Funktionalitäten sind verständlich. z.B. ab-und auswählen der Schichten</li>
-            <li>Maximale Anzahl an Schichten festlegen? Wäre evt. gut da mehrfach gesagt wurde, dass ab 3 Ebenen keine großen Erkenntnisse gewonnen werden können.</li>
-            <li>Schicken können Transparent gestaltet werden. Ist es vlt. ein Bezug zu der zweiten Gruppe?</li>
-        </ul>
-    </td>
-</tr>
-</table>
-
-### Icons
-
-Während den Interviews wurde es deutlich, dass einige der gewählten Icons nicht den Vorstellungen der Probanden entsprachen. So wurde im Prototypen das Icon (Galerie/Layers) der Bildergalerien geändert, da das zunächst benutzte, die Probanden eher mit der Konfiguration der Schichten verbinden. Das daraufhin gewählte Icon (Haus) war in den Tests verständlicher. Grundsätzlich gab es zu den Icons vergleichsweise weniger und gemischtes Feedback. Es sollte darauf geachtet werden alle Icons ihrer Funktion entsprechen verständlich zu machen, welches durch weitere Nutzertext oder kurze Umfragen abgefragt werden kann. Außerdem sollte überlegt werden die Icons teilweise zu entfernen und durch andere Möglichkeiten der Auswahl umzusetzen, beispielsweise die Rückkehr zur Bildergalerie durch ein Zurück im Browser.
-
-### Informationen
-
-Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen, wurde von allen Probanden überwiegend positiv gesehen. Es wurde jedoch vermehrt geäußerte, dass es interessant und nützlich wäre, mehr Informationen zu den einzelnen Schichten zu erhalten. Dies sollte in einer Lösung aufgenommen werden. Zu klären ist hierbei, in wie weit das Lucas Cranach Archive diese zusätzlichen Informationen bereitstellen kann oder muss. In diesem Zusammenhang sollte auch das Design diskutiert werden.
-
-### Schieberegler
-
-Die prototypische Lösung des Schiebereglers erschwerte in manchen Fällen die Benutzung während der Nutzertests. Wenngleich allen Probanden die erwartete Funktionalität auf anhieb klar war. Der Fokus ging bei jedem Nutzertest direkt auf den Schieberegler, welcher durch ausprobieren direkt genutzt wurde. Für folgende Nutzertest sollte deshalb diese Funktionalität direkt zu Beginn der Test erforscht werden, woraufhin alle weiteren Funktionalität getestet werden. 
-Allgemein entstanden einige Fragestellungen mit welchen sich das Team im weiteren Verlauf auseinandersetzen sollte. Hierzu gehörten beispielsweise die Überlappung von zwei Reglern. Auch wurde angemerkt, dass die Reglern an sich zu viel Platz und Inhalt des Gemälde wegnehmen könnten und somit den Erkenntnisgewinn erschweren könnten. Hierfür sollte überlegt werden die Regler anders zu gestalten. Als eine mögliche Lösung wurde auf den Hironimus Bosch Curtonview verwiesen welcher eine gute Umsetzung zeigt. 
-
-### Bildvergleich
-
-In diesem Bereich wurden besonders die technischen Herausforderungen (Verzerrungen, Pixelgenauigkeit…) für dieses Vorgehen angesprochen, welche vom Team recherchiert und betrachtet werden müssen. Außerdem sollte in jedem Fall neben dem Bildvergleich eine Zoom Möglichkeit umgesetzt werden. Auch ohne den Konfigurator sollte dem Betrachter deutlich angezeigt werden welche Schichten in Vergleich ausgewählt sind und sich an welcher Position befinden.
-
-### Hilfetour
-
-Zu der Hilfetour wurden viele verschieden Meinungen genannt. Einerseits ist diese verständlich um die Funktionen der einzelnen Elemente des Bildvergleichs zu verstehen, andererseits ist bei den Nutzertext oft aufgefallen, dass selbst nach dem durchlaufen der Hilfetour die Nutzer eher selbstständig die Möglichkeiten entdecken wollten nach dem Prinzip des anklicken und sehen was passiert. Daraus lässt sich schließen, dass die Hilfetour evt. nicht nutzbringend ist und entfernt werden sollte. Falls dies nicht geschieht, muss diese in jedem Fall abbrechbar sein. 
-
-### Konfigurator
-
-Der Umgang mit dem Konfigurator löste viele kleine Fragen und Probleme aus. Es wurde besonders bemängelt das dieser im Prototypen sehr viel Platz der gesamten Seite weggenommen hat, auch wenn dieser nicht ausgeklappt also für die Benutzung geöffnet war. Eine Alternative für diese Problematik wäre den Konfigurator dauerhaft anzeigen zu lassen oder nur einzublenden um das Gemälde immer in der gesamten Größe betrachten zu können. Auch wurden nicht alle Funktionalitäten verständlich, beispielsweise das ab- und anwählen einer Schicht. Dieser Vorgang sollte mit weiteren Designmöglichkeiten auf ein besseres Verständnis geprüft werden. Auch hier wurde die Frage gestellt wie nutzbringend es ist mehr als drei Schichten für den Vergleich freizustellen, da ab einer gewissen Anzahl an Sichten kein größerer Erkenntnisgewinn kommt. Es wurde außerdem ein Verweis zu dem Prototyp von Gruppe zwei gemacht bezogen auf die Transparenz von Schichten. In diesem Zusammenhang wurde auch die Idee genannt, beide Lösungen umzusetzen, sodass der Nutzer zwischen beiden Alternativen wählen kann.   
- 
-## Sonstiges
+Pascal: Ich hab das mal auskommentiert, da ich keinen mehrwert für unser Projekt noch sehe.
 
 Alle Nutzerinterviews wurden gemeinsam mit der WTW Gruppe 2 durchgeführt. Da für beide Gruppen die selben Nutzer relevant sind und die entwickelten Lösungen von dem Feedback zu beiden Prototypen profitieren, wurde diese gemeinsame Durchführung als sinnvoll erachtet. Im folgendem ist das Feedback der Gruppe 2 stichpunktartig notiert.
 
@@ -749,6 +757,9 @@ Alle Nutzerinterviews wurden gemeinsam mit der WTW Gruppe 2 durchgeführt. Da f�
 * Hat alle Funktionen ohne Probleme erkannt und fand es sehr verständlich
 * Ist sich unsicher ob er die Informationen unter i benötigt
 * Schlägt ebenfalls vor den aktuellen Bildvergleich in Form eines Splitscreen zu implementieren (siehe unser Prototyp)
+
+-->
+
 ---
 
 [**Zurück zu Sprint-Tag 3**](Sprint-Day-3) | [**Zurück zur Übersicht**](Home)
