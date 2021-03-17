@@ -686,7 +686,7 @@ In diesem Bereich wurden besonders die technischen Herausforderungen (Verzerrung
 
 ### Hilfetour
 
-Zu der Hilfetour wurden viele verschieden Meinungen genannt. Einerseits ist diese verständlich um die Funktionen der einzelnen Elemente des Bildvergleichs zu verstehen, andererseits ist bei den Nutzertext oft aufgefallen, dass selbst nach dem durchlaufen der Hilfetour die Nutzer eher selbstständig die Möglichkeiten entdecken wollten nach dem Prinzip des anklicken und sehen was passiert. Daraus lässt sich schließen, dass die Hilfetour evt. nicht nutzbringend ist und entfernt werden sollte. Falls dies nicht geschieht muss diese in jedem Fall abbruchbar sein. 
+Zu der Hilfetour wurden viele verschieden Meinungen genannt. Einerseits ist diese verständlich um die Funktionen der einzelnen Elemente des Bildvergleichs zu verstehen, andererseits ist bei den Nutzertext oft aufgefallen, dass selbst nach dem durchlaufen der Hilfetour die Nutzer eher selbstständig die Möglichkeiten entdecken wollten nach dem Prinzip des anklicken und sehen was passiert. Daraus lässt sich schließen, dass die Hilfetour evt. nicht nutzbringend ist und entfernt werden sollte. Falls dies nicht geschieht, muss diese in jedem Fall abbrechbar sein. 
 
 ### Konfigurator
 
