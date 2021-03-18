@@ -24,9 +24,7 @@ Auf Basis der eigenen Ideen konnte jeder im nächsten Schritt der _Crazy 8's_ si
 Im letzten Schritt sollte jeder eine _Solution Sketch_ erstellen, die einen für sich konkreten Bereich detailliert und möglichst selbsterklärend (max. kleine textuelle Beschreibungen) darstellte.
 
 #### Crazy 8's
-[Anna Subach](https://github.com/annasubach)
-[Crazy 8 Anna.pdf](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/files/6165296/Crazy.8.Anna.pdf)
-/Users/annasubach/Downloads/Crazy 8 Anna.pdf
+
 > ToDo: Die jeweiligen (alle oder nur die C8's?) Artefakte einfügen!
 
 ### Vormittag
