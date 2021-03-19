@@ -81,7 +81,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 
 ### Icons
 
-Grundsätzlich gab es zu den eingesetzten Icons wenig direktes Feedback. Unsere Annahmen erhielten wir aus den Beobachtungen der Probanden whärend diese mit dem Prototypen interagierten und ihre Gedanken laut aussprachen.
+Grundsätzlich gab es zu den eingesetzten Icons wenig direktes Feedback. Unsere Annahmen erhielten wir aus den Beobachtungen der Probanden während diese mit dem Prototypen interagierten und ihre Gedanken laut aussprachen.
 
 Während der Interviews wurde deutlich, dass einige der gewählten Icons nicht die erwarteten mentalen Modelle der Probanden entsprachen. Im ersten Prototypen wurde das Icon (Galerie/Layers) der Bildergalerien geändert, da das zunächst benutzte, die Probanden eher mit der Konfiguration der Schichten verbant. Das daraufhin gewählte Icon (Haus) war in den Tests verständlicher.
 
