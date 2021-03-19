@@ -21,7 +21,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 <td colspan="2">Icons</td>
     <td>
         <ul>
-            <li>Machmal verwirrend. Sollten ganz genau an die jeweilige Funktion angepasst werden.</li>
+            <li>Manchmal verwirrend. Sollten ganz genau an die jeweilige Funktion angepasst werden.</li>
         </ul>
     </td>
 </tr>
