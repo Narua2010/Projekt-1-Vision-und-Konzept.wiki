@@ -15,5 +15,3 @@ Das ist aber noch nicht alles, was ein Proof of Concept leistet. Ein POC holt Fe
 
 **Fallback:**
 
-
-## Schieberegler
