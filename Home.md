@@ -7,7 +7,7 @@ Das _Projekt 1 - Vision und Konzept_ des Masters Medieninformatik - Schwerpunkt 
 
 ## Gruppe
 
-ProductOwner: [Prof. Christian Noss](https://github.com/cnoss)  
+Product Owner: [Prof. Christian Noss](https://github.com/cnoss)  
 Facilitytor: [Anna Subach](https://github.com/annasubach)  
 Decider: [Patrick Albus](https://github.com/Narua2010)  
 Documentory: [Pascal Schorde](https://github.com/p2sk)  
