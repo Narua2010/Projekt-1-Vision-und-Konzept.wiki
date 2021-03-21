@@ -10,6 +10,8 @@ Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden](Leitfaden-Nutz
 
 ## Zusammenfassung und Erkenntnisse
 
+Die Idee des Bildvergleichs mit überlagerten Bilder und Möglichkeiten der Einstellung mittels Konfigurator wurde grundsätzlich positiv aufgenommen. Im folgenden werden zu den einzelnen Bereichen die Anmerkungen zusammengetragen.
+
 Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle zusammengefasst.
 
 > Nach welchen Kriterien wurden die Aussagen der einzelnen Nutzertests ausgewählt und aufgenommen? Einige Punkte fehlen. Reicht die textuelle Zusammenfassung mit Verweis auf die einzelnen Interviews nicht aus?
@@ -109,7 +111,9 @@ Zu der Hilfetour wurde ausführliches Feedback gegeben. Einerseits ist diese ver
 
 ### Konfigurator
 
-Der Umgang mit dem Konfigurator löste viele kleine Fragen und Probleme aus. Es wurde besonders bemängelt das dieser im Prototypen sehr viel Platz eingenommen hat, selbst dann, wenn dieser nicht sichtbar war. Eine Alternative für diese Problematik wäre den Konfigurator dauerhaft anzeigen zu lassen oder nur einzublenden, um das Gemälde immer in der gesamten Größe betrachten zu können. Auch wurden nicht alle Funktionalitäten verständlich, beispielsweise das ab- und anwählen einer Schicht. Dieser Vorgang sollte mit weiteren Designmöglichkeiten auf ein besseres Verständnis geprüft werden. Auch hier wurde die Frage gestellt wie nutzbringend es ist mehr als drei Schichten für den Vergleich freizustellen, da ab einer gewissen Anzahl an Sichten kein größerer Erkenntnisgewinn kommt. Es wurde außerdem ein Verweis zu dem Prototyp von Gruppe zwei gemacht bezogen auf die Transparenz von Schichten. In diesem Zusammenhang wurde auch die Idee genannt, beide Lösungen umzusetzen, sodass der Nutzer zwischen beiden Alternativen wählen kann.
+> ToDo Pascal: umformulieren
+
+> Der Umgang mit dem Konfigurator löste viele kleine Fragen und Probleme aus. Es wurde besonders bemängelt das dieser im Prototypen sehr viel Platz eingenommen hat, selbst dann, wenn dieser nicht sichtbar war. Eine Alternative für diese Problematik wäre den Konfigurator dauerhaft anzeigen zu lassen oder nur einzublenden, um das Gemälde immer in der gesamten Größe betrachten zu können. Auch wurden nicht alle Funktionalitäten verständlich, beispielsweise das ab- und anwählen einer Schicht. Dieser Vorgang sollte mit weiteren Designmöglichkeiten auf ein besseres Verständnis geprüft werden. Auch hier wurde die Frage gestellt wie nutzbringend es ist mehr als drei Schichten für den Vergleich freizustellen, da ab einer gewissen Anzahl an Schichten kein größerer Erkenntnisgewinn kommt. Es wurde außerdem ein Verweis zu dem Prototyp von Gruppe zwei gemacht bezogen auf die Transparenz von Schichten. In diesem Zusammenhang wurde auch die Idee genannt, beide Lösungen umzusetzen, sodass der Nutzer zwischen beiden Alternativen wählen kann.
 
 
 Ein weitere Punkt bezieht sich auf den Konfigurator. Dieser verdeckt in geöffnetem Zustand ggf. wichtige Teile des zu untersuchenden Gemäldes. Demnach sollte über alternative Möglichenkeiten der _Konfiguration_ nachgedacht werden (z. B. über ein Kontextmenü) oder über einfache User Interaktionen die es das aus- und einblenden des Konfigurators ermöglicht (z. B. Hotkey).
@@ -344,7 +348,7 @@ Ein weitere Punkt bezieht sich auf den Konfigurator. Dieser verdeckt in geöffne
             <li>Pfeile an Regler damit diese verständlicher werden</li>
             <li><strong>Guide muss ausführlicher sein</strong></li>
             <li>Sieht Schwierigkeiten bei mehr als 3 Ebenen</li>
-            <li>mache Stellen sind intuitiv, manche nicht: z.B. sollte der Guide automatisch starten</li>
+            <li>manche Stellen sind intuitiv, manche nicht: z.B. sollte der Guide automatisch starten</li>
         </ul>
     </td>
     </tr>
