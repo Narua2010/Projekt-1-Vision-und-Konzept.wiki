@@ -2,7 +2,7 @@
 
 - [x] Tester für Prototyp finden
 - [x] Nutzertests durchführen
-- [ ] Erkenntnisse aus Tests zusammenfassen und ordnen
+- [x] Erkenntnisse aus Tests zusammenfassen und ordnen
 
 ## Nutzertests
 
@@ -11,6 +11,8 @@ Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden](Leitfaden-Nutz
 ## Zusammenfassung und Erkenntnisse
 
 Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle zusammengefasst.
+
+> Nach welchen Kriterien wurden die Aussagen der einzelnen Nutzertests ausgewählt und aufgenommen? Einige Punkte fehlen. Reicht die textuelle Zusammenfassung mit Verweis auf die einzelnen Interviews nicht aus?
 
 <table>
 <tr>
@@ -93,20 +95,17 @@ Die Möglichkeit sich weitere Informationen zu dem Gemälde anzeigen zu lassen, 
 
 ### Schieberegler
 
-Die prototypische Lösung des Schiebereglers erschwerte in manchen Fällen die Nutzung, wenngleich allen Probanden die erwartete Funktionalität auf anhieb klar war. Der erste Impuls  ging bei jedem Nutzertest direkt auf den Schieberegler, der direkt ausprobiert werden wollte.
-
-> Für folgende Nutzertest sollte deshalb diese Funktionalität direkt zu Beginn der Test erforscht werden, woraufhin alle weiteren Funktionalität getestet werden. Allgemein entstanden einige Fragen mit welchen sich das Team im weiteren Verlauf auseinandersetzen sollte. Hierzu gehörten beispielsweise die Überlappung von zwei Reglern. Auch wurde angemerkt, dass die Reglern an sich zu viel Platz und Inhalt des Gemälde wegnehmen könnten und somit den Erkenntnisgewinn erschweren könnten. Hierfür sollte überlegt werden die Regler anders zu gestalten. Als eine mögliche Lösung wurde auf den Hironimus Bosch Curtonview verwiesen welcher eine gute Umsetzung zeigt. 
+Die prototypische Lösung des Schiebereglers erschwerte in manchen Fällen die Nutzung, wenngleich allen Probanden die erwartete Funktionalität auf anhieb klar war. Der erste Impuls ging bei jedem Nutzertest direkt auf den Schieberegler, der direkt ausprobiert werden wollte. Auch schlossen sich weitere Fragen an, die in einer Umsetzung betrachtet werden sollten. Hierzu gehört beispielsweise die Überlappung von zwei Reglern, wenn mehrere Schichten eingeblendet sind. Oder die Frage, wie der Regler zu gestalten ist, damit dieser nicht zu viel Platz einnimmt und Bereiche des Gemäldes verdeckt der zu analysieren ist (z. B. durch unsichtbar machen). Zusätzlich wurde angemerkt, dass der Regler seine Position ggf. merken soll. Ein Lösungsansatz für einen Regler findet sich im [Hieronymus Bosch Projekt](http://boschproject.org/view.html?mode=sync&pointer=0.388,0.011&i=75MCPVIS[r=0.3667,0.0000,0.4351,1.1108],75IRREFL[r=0.3667,0.0000,0.4351,1.1108],75XRADGR[r=0.3668,0.0000,0.4351,1.1108]).
 
 ### Bildvergleich
 
 In diesem Bereich wurden besonders die technischen Herausforderungen (Verzerrung, Pixelgenauigkeit, Bildmaße, Überlagerung) angesprochen. Hier sollte zumindest in Teilen ein Proof-of-Concepts erstellt und mögliche Probleme identifiziert werden. Beispielsweise ist zu klären, ob eine pixelgenaue überlagerung effizient algorithmisch gelöst oder manuell (ggf. durch das LCA) vorbereitet werden müsste. Hier sehen wir die wichtigste Herausforderung für das Projekt 2.
 
-Außerdem sollte in jedem Fall eine Zoom Funktionalität umgesetzt werden. Auch hier stellt sich die Frage, inwieweit ein paralleles Zoom mit mehrere Schichten funktionieren könnte.
-
+Außerdem sollte in jedem Fall eine Zoom Funktionalität umgesetzt werden. Auch hier stellt sich die Frage, inwieweit ein paralleles Zoom mit mehrere Schichten funktionieren könnte. Auch hier sei als Ansicht auf das [Hieronymus Bosch Projekt](http://boschproject.org/view.html?mode=sync&pointer=0.432,0.000&i=75MCPVIS[r=0.3809,0.0000,0.3955,1.1108],75IRREFL[r=0.3809,0.0000,0.3955,1.1108],75XRADGR[r=0.3810,0.0000,0.3955,1.1108]) verwiesen.
 
 ### Hilfetour
 
-Zu der Hilfetour wurde ausführliches Feedback gegeben. Einerseits ist diese verständlich, um die Funktionen der einzelnen Elemente des Bildvergleichs zu verstehen, andererseits ist bei den Nutzertext oft aufgefallen, dass selbst nach dem durchlaufen der Hilfetour die Nutzer eher selbstständig die Möglichkeiten entdecken wollten nach dem Prinzip des anklicken und sehen was passiert. Daraus lässt sich schließen, dass die Hilfetour evt. nicht nutzbringend ist und entfernt werden sollte. Falls dies nicht geschieht, muss diese in jedem Fall abbrechbar sein. 
+Zu der Hilfetour wurde ausführliches Feedback gegeben. Einerseits ist diese verständlich, um die Funktionen der einzelnen Elemente des Bildvergleichs zu verstehen. Andererseits ist bei den Nutzertests aufgefallen, dass selbst nach dem durchlaufen der Hilfetour die Nutzer selbstständig die Möglichkeiten entdecken wollten nach dem Prinzip des _Learning-by-Doing_. Daraus lässt sich ableiten, dass die Hilfetour in der jetzigen Form nicht nutzbringend ist und im Entwicklungsprozess nur dann aufgenommen werden sollte, wenn die Funktionalitäten umfangreich werden. Auch sollte es möglich sein, die Hilfetour zu beenden. Eine der Sprintfragen bezieht sich auf die einfache Zugänglichkeit für nicht technisch affine Personen. Wenn eine Hilfetour nicht zielführend ist, sollte trotzdem die Interaktion soweit selbsterklärend wie möglich gestaltet.
 
 ### Konfigurator
 
