@@ -17,13 +17,13 @@ Das ist aber noch nicht alles, was ein Proof of Concept leistet. Ein POC holt Fe
 
 ## Bildvergleich
 
-**Beschreibung:**
+**Beschreibung:** Der Benutzer hat die Möglichkeit,die Artefakte zu vergleichen.
 
-**Exit:**
+**Exit:** Der Bildvergleich durchgeführt wurde.
 
-**Fail:**
+**Fail:** Der Bildvergleich wird abgebrochen.
 
-**Fallback:**
+**Fallback:** Der Konfigurator bietet eine Hilfe für den Bildvergleich
 
 ## Schieberegler
 
