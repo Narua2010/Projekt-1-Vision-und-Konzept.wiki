@@ -10,6 +10,8 @@ Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden](Leitfaden-Nutz
 
 ## Zusammenfassung und Erkenntnisse
 
+Alle Nutzerinterviews wurden gemeinsam mit der WTW Gruppe 2 durchgeführt. Da für beide Gruppen die selben Nutzer relevant sind und die entwickelten Lösungen von dem Feedback zu beiden Prototypen profitieren, wurde diese gemeinsame Durchführung als sinnvoll erachtet. Im folgendem ist das Feedback der Gruppe 2 stichpunktartig notiert.
+
 Die Idee des Bildvergleichs mit überlagerten Bilder und Möglichkeiten der Einstellung mittels Konfigurator wurde grundsätzlich positiv aufgenommen. Im folgenden werden zu den einzelnen Bereichen die Anmerkungen zusammengetragen.
 
 Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle zusammengefasst.
@@ -123,7 +125,7 @@ Ein weitere Punkt bezieht sich auf den Konfigurator. Dieser verdeckt in geöffne
  
 ### Sonstiges
 
-## Auswertung der einzlenen Nutzertests
+## Auswertung der einzelnen Nutzertests
 
 ### Nutzerinterview Herr Prof. Christian Noss
 
@@ -703,8 +705,6 @@ Ein weitere Punkt bezieht sich auf den Konfigurator. Dieser verdeckt in geöffne
 <!--
 
 Pascal: Ich hab das mal auskommentiert, da ich keinen mehrwert für unser Projekt noch sehe.
-
-Alle Nutzerinterviews wurden gemeinsam mit der WTW Gruppe 2 durchgeführt. Da für beide Gruppen die selben Nutzer relevant sind und die entwickelten Lösungen von dem Feedback zu beiden Prototypen profitieren, wurde diese gemeinsame Durchführung als sinnvoll erachtet. Im folgendem ist das Feedback der Gruppe 2 stichpunktartig notiert.
 
 ### Anja Bertels
 
