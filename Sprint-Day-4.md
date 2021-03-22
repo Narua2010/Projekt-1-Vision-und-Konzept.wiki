@@ -113,17 +113,15 @@ Zu der Hilfetour wurde ausführliches Feedback gegeben. Einerseits ist diese ver
 
 ### Konfigurator
 
-> ToDo Pascal: umformulieren
+Als zentrales Element für die Konfiguration des Bildvergleiches wurde ein Interaktionsbereich - der Konfigurator - im Prototyp getestet. Grundsätzlich wurde die Möglichkeit den Bildvergleich einzustellen als positiv aufgenommen. Wünschenswert wäre, den Konfigurator direkt anzeigen zu lassen, damit die Möglichkeiten nicht untergehen. Dabei wurde angemerkt, dass der Konfigurator in der prototypischen Form viel Platz einnimmt und ggf. für die Bildanalyse im Weg sein könnte. Hieraus folgt, dass eine Konfiguration sinnvoll, aber in der Ausgestaltung zu überdenken ist. Dabei sollte insb. die Form, die Funktionen und die User Interaktionen betrachtet werden (z. B. Kontextmenü, Hotkey).
 
-> Der Umgang mit dem Konfigurator löste viele kleine Fragen und Probleme aus. Es wurde besonders bemängelt das dieser im Prototypen sehr viel Platz eingenommen hat, selbst dann, wenn dieser nicht sichtbar war. Eine Alternative für diese Problematik wäre den Konfigurator dauerhaft anzeigen zu lassen oder nur einzublenden, um das Gemälde immer in der gesamten Größe betrachten zu können. Auch wurden nicht alle Funktionalitäten verständlich, beispielsweise das ab- und anwählen einer Schicht. Dieser Vorgang sollte mit weiteren Designmöglichkeiten auf ein besseres Verständnis geprüft werden. Auch hier wurde die Frage gestellt wie nutzbringend es ist mehr als drei Schichten für den Vergleich freizustellen, da ab einer gewissen Anzahl an Schichten kein größerer Erkenntnisgewinn kommt. Es wurde außerdem ein Verweis zu dem Prototyp von Gruppe zwei gemacht bezogen auf die Transparenz von Schichten. In diesem Zusammenhang wurde auch die Idee genannt, beide Lösungen umzusetzen, sodass der Nutzer zwischen beiden Alternativen wählen kann.
+Mit dem Konfigurator sollen die verschiedene Aufnahmen als Ebenen ein- bzw. ausgeblendet. Außerdem soll hierüber die Reihenfolge der Ebenen vertauscht werden. Das ein- bzw. ausblenden war teilweise unverständlich, teilweise eindeutig. Zudem wurde die Frage gestellt, wie nützlich der Bildvergleich mit mehr als drei Schichten sein kann (ab der dritten Schichten wird min. eine Schicht immer verdeckt). Es sollte hier bezogen auf das Feedback der anderen WTW Gruppe, sich mit dem Blendmode der Transparenz auseinanderngesetzt werden. In diesem Zusammenhang konnte nicht klar geklärt werden, ob weitere Blendmodes sinnvoll für den Bildvergleich eingesetzt werden können bzw. sollten. Herrn Görres verortet diese Option im Printbereich.
 
-
-Ein weitere Punkt bezieht sich auf den Konfigurator. Dieser verdeckt in geöffnetem Zustand ggf. wichtige Teile des zu untersuchenden Gemäldes. Demnach sollte über alternative Möglichenkeiten der _Konfiguration_ nachgedacht werden (z. B. über ein Kontextmenü) oder über einfache User Interaktionen die es das aus- und einblenden des Konfigurators ermöglicht (z. B. Hotkey).
-
-> sollte dem Betrachter deutlich angezeigt werden welche Schichten in Vergleich ausgewählt sind und sich an welcher Position befinden.
-
+Abschließend wird konstantiert, dass die Möglichkeit verschiedene Einstellung im Bildvergleich vornehmen zu können wünschenswert ist. Ob dies allerdings durch ein zentrales Element, wie den Konfigurator, zu realisieren ist kann in Frage gestellt werden. Für das Projekt 2 ist demnach zu überlegen, ob alternative Element die verschiedenen FUnktionen bereitstellen kann. Jedenfalls kann eine konfiguration als Alleinstellungsmerkmal identifiziert werden und sollte weiterhin beibehalten werden.
  
 ### Sonstiges
+
+Teilweise wurde umfangreiches und wertvolles sonstoges Feedback geben und wird für die weitere Betrachtung hier mit aufgenommen und soll dem folgenden Team als zusätzlich Perspektive dienen.
 
 ## Auswertung der einzelnen Nutzertests
 
