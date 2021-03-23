@@ -1,1 +1,1 @@
-Aus Datenschutzrechtlichen Gründen wird das Interview nicht in GitHub veröffentlicht. Verifizierte NutzerInnen können die Dokumentation des Interviews auf Ilias oder in Sciebo einsehen. (Link folgt)
+Aus Datenschutzrechtlichen Gründen wird das Interview nicht in GitHub veröffentlicht. Verifizierte NutzerInnen können die Dokumentation des Interviews auf Ilias oder in [Sciebo](https://th-koeln.sciebo.de/apps/files/?dir=/Interview_Heydenreich&fileid=505302286) einsehen. 
