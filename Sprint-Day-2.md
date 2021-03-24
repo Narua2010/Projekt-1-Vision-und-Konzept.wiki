@@ -27,6 +27,7 @@ Im letzten Schritt sollte jeder eine _Solution Sketch_ erstellen, die einen für
 
 > ToDo: Die jeweiligen (alle oder nur die C8's?) Artefakte einfügen!
 
+![Crazy 8 Subach](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/blob/main/poc/assets/C8_Subach.jpg)
 ![Crazy 8 Schorde](c8-schorde.jpg "C8 Schorde") 
 
 ![Crazy 8 Subach](c8-subach.jpg "C8 Subach") 
