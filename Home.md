@@ -41,7 +41,7 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ## Konzeption
 
-## [Proof-of-Concept](Proof-of-Concept)
+## [Proof-of-Concepts](https://narua2010.github.io/Projekt-1-Vision-und-Konzept/poc/)
 
 ## [Abschlusspräsentation](https://1drv.ms/p/s!AtfJufJcEpvBi0oSZmRgjnhkzzKx?e=1Ucbur)
 
