@@ -27,11 +27,15 @@ Im letzten Schritt sollte jeder eine _Solution Sketch_ erstellen, die einen für
 
 > ToDo: Die jeweiligen (alle oder nur die C8's?) Artefakte einfügen!
 
+![Crazy 8 Alamdar](c8-alamdar.jpg "C8 Alamdar")
+
+![Crazy 8 Albus](c8-albus.jpg "C8 Albus")
+
 ![Crazy 8 Schorde](c8-schorde.jpg "C8 Schorde") 
 
 ![Crazy 8 Subach](c8-subach.jpg "C8 Subach") 
 
-![Crazy 8 Albus](c8-albus.png "C8 Albus")
+
 
 ### Vormittag
 
