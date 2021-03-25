@@ -25,8 +25,6 @@ Im letzten Schritt sollte jeder eine _Solution Sketch_ erstellen, die einen für
 
 #### Crazy 8's
 
-> ToDo: Die jeweiligen (alle oder nur die C8's?) Artefakte einfügen!
-
 ![Crazy 8 Alamdar](c8-alamdar.jpg "C8 Alamdar")
 
 ![Crazy 8 Albus](c8-albus.jpg "C8 Albus")
@@ -36,12 +34,9 @@ Im letzten Schritt sollte jeder eine _Solution Sketch_ erstellen, die einen für
 ![Crazy 8 Subach](c8-subach.jpg "C8 Subach") 
 
 
-
 ### Vormittag
 
 Am Vormittag standen die vorbereiteten _Solution Sketches_ und die _Entscheidungen_ im Fokus. Jedes Teammitglied stellte seine mögliche Lösung in einer _Galerie_ auf dem Miroboard zur Verfügung. Das Team ging in die individuelle Betrachtung jeder einzelnen Lösung und hatte die Aufgabe an alle Stellen, die eine gute Idee darstellten, Punkte anzufügen. Dieses Vorgehen nennt sich _Heat-Map_ und hilft dabei interessante Funktionen direkt sichtbar zu machen. Nachdem jedes Teammitglied ausreichend Zeit erhalten hatte, stellte die Moderatorin (Facilitator [Anna Subach](https://github.com/annasubach)) jedes Konzept anhand der Selbstbeschreibung vor. Dabei ging sie neben der dargestellten Funktionen zusätzlich auf die _Big Ideas_, den _Most wanted Features_ und etwaige Fragen aus dem _Heat Map_ ein. Anschließend konnte der _Creator_ auf nicht genannte Punkte eingehen und sein Konzept kurz argumentieren. Zum Abschluss erhielt der _Entscheider_ ([Patrick Albus](https://github.com/Narua2010)) die Aufgabe seine finalen Punkte auf die anzustrebende _Solution Sketch_ anzupinnen. Im folgenden wird auf die einzelnen _Solution Sketches_ eingegangen.
-
-
 
 
 #### Solution Sketches
