@@ -1,4 +1,17 @@
-Das _Projekt 1 - Vision und Konzept_ des Masters Medieninformatik - Schwerpunkt Weaving the Web, befasst sich mit dem Lucas Cranach Archiv. Unter [Projekt Infos - Can't touch this](https://th-koeln.github.io/mi-master-wtw/projektthemen/2020-ws-project-1/index/) finden sich die initialen Projektdaten. In diesem Jahr wird im Rahmen des Master Projekts der Blick auf einzelnen Artefakte gerichtet. Im Kontext einer Web-Anwendung sollen die Möglichkeiten zur Darstellung der einzelnen Artefakte eruiert, konzipiert und eine technische Machbarkeiten evaluiert werden, um eine Erkundungsmöglichkeit zu schaffen, die im Realraum nicht umsetzbar wäre.
+Das _Projekt 1 - Vision und Konzept_ des Masters Medieninformatik - Schwerpunkt Weaving the Web, befasst sich mit dem Lucas Cranach Archiv. Unter [Projekt Infos - Can't touch this](https://th-koeln.github.io/mi-master-wtw/projektthemen/2020-ws-project-1/index/) finden sich die initialen Projektdaten. In diesem Jahr wird im Rahmen des Master Projekts der Blick auf einzelnen Artefakte gerichtet. Im Kontext einer Web-Anwendung sollen die Möglichkeiten zur Darstellung der einzelnen Artefakte eruiert, konzipiert und eine technische Machbarkeiten evaluiert werden, um eine Erkundungsmöglichkeit zu schaffen, die im Realraum nicht umsetzbar wäre. Im folgenden wir das Konzept des _Bildvergleiches_ der verschiedenen Aufnahmentypen eines Artefakts beschrieben, um allen Projektmitgliedern die im Sommersemester 2021 in das _Projekt 2 - Entwicklung_ einsteigen, einen klaren Einstieg geben zu können.
+
+
+## Abstract
+
+## Aufgabenstellung
+
+## Zielsetzung
+
+## Maßnahmen
+
+## Bewertung
+
+## Erfolgskontrolle
 
 ## Problemraum
 
@@ -43,7 +56,7 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ## [Proof-of-Concepts](https://narua2010.github.io/Projekt-1-Vision-und-Konzept/poc/)
 
-## [Abschlusspräsentation](https://1drv.ms/p/s!AtfJufJcEpvBi0oSZmRgjnhkzzKx?e=1Ucbur)
+## [Abschlusspräsentation](Abschlusspräsentation)
 
 
 <!-- ### [Business Innovation](Business-Innovation) -->
