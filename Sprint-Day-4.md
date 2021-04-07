@@ -10,13 +10,11 @@ Für die Durchführung der Nutzerinterviews wurde ein [Leitfaden](Leitfaden-Nutz
 
 ## Zusammenfassung und Erkenntnisse
 
-Alle Nutzerinterviews wurden gemeinsam mit der [WTW Gruppe 2](#) (link hinzufügen) durchgeführt. Da für beide Gruppen die selben Nutzer relevant sind und die entwickelten Lösungen von dem Feedback zu beiden Prototypen profitieren, wurde diese gemeinsame Durchführung als sinnvoll erachtet. Im folgendem ist das Feedback der Gruppe 2 stichpunktartig notiert.
+Alle Nutzerinterviews wurden gemeinsam mit der [WTW Gruppe 2](https://github.com/wihowe/Projekt-1-Vision-und-Konzeption) durchgeführt. Da für beide Gruppen die selben Nutzer relevant sind und die entwickelten Lösungen von dem Feedback zu beiden Prototypen profitieren, wurde diese gemeinsame Durchführung als sinnvoll erachtet. Im folgendem ist das Feedback der Gruppe 2 stichpunktartig notiert.
 
 Die Idee des Bildvergleichs mit überlagerten Bilder und Möglichkeiten der Einstellung mittels Konfigurator wurde grundsätzlich positiv aufgenommen. Im folgenden werden zu den einzelnen Bereichen die Anmerkungen zusammengetragen.
 
 Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Tabelle zusammengefasst.
-
-> Nach welchen Kriterien wurden die Aussagen der einzelnen Nutzertests ausgewählt und aufgenommen? Einige Punkte fehlen. Reicht die textuelle Zusammenfassung mit Verweis auf die einzelnen Interviews nicht aus?
 
 <table>
 <tr>
