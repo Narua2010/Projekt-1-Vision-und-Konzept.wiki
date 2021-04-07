@@ -36,7 +36,7 @@ Aus den Nutzertests erhielten wir umfangreiches Feedback zu den vorgestellten Id
 
 ## Phase 3 - Auswertung Nutzertests und Backlog
 
-Dieser Schritt steht als nächstes an und wird anschließend ergänzt.
+Die Auswertung der Nutzerinterviews verlief ohne große Schwierigkeiten. Besonders fiel auf, dass die von allen Gruppenmitgliedern während der Nutzertests notierten Stichpunkte eingepflegt werden konnten. Diese ermöglichten es einen kurzen Überblick jedes Tests zu bekommen sodass Mitglieder welchen nicht an einem Termin nicht teilnehmen konnten, die Erkenntnisse selbständig einsehen konnten. Die für die Finale Auswertung gewählte Dokumentations Form ermöglichte es strukturiert die Ergebnisse und Erkenntnisse aus den Nutzertest darzustellen. Für Nutzertest im weiteren Verlauf des Projekts sollte festgehalten werden, dass für einen fundierten Erkenntnisgewinn die Durchführung und Auswertung von 3-4 Nutzerinterviews ausreichend ist. Dabei ist es jedoch wichtig darauf zu achten das die Interviewpartner nicht aus dem gleichen Kontext kommen (beispielsweise nicht nur aus dem LCA).
 
 # Gesamteindruck
 

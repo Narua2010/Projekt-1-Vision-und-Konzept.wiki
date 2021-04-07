@@ -78,6 +78,8 @@ Das Team und der Entscheider haben sich für die Lösung _Der Konfigurator_ und 
 
 #### User-Test-Flows
 
+Um ein Gefühl dafür zu bekommen welche Schritte ein Nutzer durchgehen muss um unseren Bildvergleich nutzen zu können und welche Möglichkeiten wir mit dem Bildvergleich bieten wollen,   formulierten jeder einen User-Test-Flow. Dabei haben wir besonders darauf geachtet uns in den Nutzer hineinzuversetzen und aus der Perspektive dieses die Anbindung zu betrachten. Dies verhalft uns dazu den Nutzer besser zu verstehen und uns für die anstehende Gestaltung des Storyboards vorzubereiten.
+
 ![User-Test-Flows](user-test-flows.png "User-Test-Flows")
 
 #### Storyboard
