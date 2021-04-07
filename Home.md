@@ -2,7 +2,7 @@ Das _Projekt 1 - Vision und Konzept_ des Masters Medieninformatik - Schwerpunkt 
 
 Im folgenden wir das Konzept des _Bildvergleiches_ der verschiedenen Aufnahmentypen eines Artefakts beschrieben, um allen Projektmitgliedern die im Sommersemester 2021 in das _Projekt 2 - Entwicklung_ starten, einen einfachen Einstieg geben zu können. Die gewonnenen Erkenntnisse können auf den Methoden des [_Design Sprints_](https://designsprint.org/de/) und den [_Nutzertests_](Sprint-Day-4) zurückgeführt werden. Da wo es für diese Beschreibung sinnvoll ist, werden die Arbeitsergebnisse entsprechend zur Vertiefung referenziert.
 
-## _Bildvergleich_
+## Konzept: Bildvergleich
 
 Eine identifizierte Eigenschaft betraf die vielen verschiedenen Aufnahmen und insbesondere der Aufnahmetypen wie Infrarot, Infrarot-Reflektografie, Röntgen, UV-Fluoreszenzen und Detailaufnahmen eines Artefakts (z. B. [Frau eines Rechtsgelehrten - 1503](https://lucascranach.org/DE_smbGG_1907)). Für das Konzept wurde sich diesbezüglich überlegt, wie eine sinnvolle den _Sprint Fragen_ korrespondierenden Umsetzung aussehen könnte (vgl. [_Sprint Tag 1_](Sprint-Day-1#sprint-questions)). Der erste getestete Ansatz sah einen Vergleich mittels Slidern vor, der dem Nutzer erlaubt die verschiedenen Aufnahmetypen ein- oder auszublenden (vgl. [_Proof-of-Concept_](https://narua2010.github.io/Projekt-1-Vision-und-Konzept/poc/multislider/index.html) und [_Solution Sketches_](Sprint-Day-2)).
 
@@ -20,7 +20,7 @@ Diesem Ziel sollten sich die Projektbeteiligten im _Projekt 2 - Entwicklung_ wei
 
 Für die erreichung des Ziels wurde ein [Backlog]() mit den zur Entiwcklung benötigten Aufgaben erstellt. Diese 
 
-## _Projekt 2 - Entwicklung_
+## Projekt 2 - Entwicklung
 
 
 
