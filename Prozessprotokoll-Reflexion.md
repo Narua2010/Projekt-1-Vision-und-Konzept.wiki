@@ -36,10 +36,10 @@ Aus den Nutzertests erhielten wir umfangreiches Feedback zu den vorgestellten Id
 
 ## Phase 3 - Auswertung Nutzertests und Backlog
 
-#### Auswertung der [Nutzerinterviews](Sprint-Day-4)
+#### Reflexion zur [Auswertung der Nutzerinterviews](Sprint-Day-4)
 Die Auswertung der Nutzerinterviews verlief ohne große Schwierigkeiten. Besonders fiel auf, dass die von allen Gruppenmitgliedern während der Nutzertests notierten Stichpunkte eingepflegt werden konnten. Diese ermöglichten es einen kurzen Überblick jedes Tests zu bekommen sodass Mitglieder welchen nicht an einem Termin nicht teilnehmen konnten, die Erkenntnisse selbständig einsehen konnten. Die für die Finale Auswertung gewählte Dokumentations Form ermöglichte es strukturiert die Ergebnisse und Erkenntnisse aus den Nutzertest darzustellen. Für Nutzertest im weiteren Verlauf des Projekts sollte festgehalten werden, dass für einen fundierten Erkenntnisgewinn die Durchführung und Auswertung von 3-4 Nutzerinterviews ausreichend ist. Dabei ist es jedoch wichtig darauf zu achten das die Interviewpartner nicht aus dem gleichen Kontext kommen (beispielsweise nicht nur aus dem LCA).
 
-#### [Backlog](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/3)
+#### Reflexion zum [Backlog](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/projects/3)
 Bei der Erstellung des Backlogs sollte die [Gherkin Syntax](https://cucumber.io/docs/gherkin/) verwendet werden. Hierbei entstanden anfänglich Probleme, da die wenigsten mit den entsprechenden Vorgaben zuvor gearbeitet habe. Jedoch konnten diese dank der Vorgabe von [cucumber.io](https://cucumber.io/docs/gherkin/) relativ schnell ausgemerzt werden. Indem anschließend ein entsprechendes [Issue Template](https://github.com/Narua2010/Projekt-1-Vision-und-Konzept/blob/main/.github/ISSUE_TEMPLATE/backlog-template.md) hinterlegt wurde, konnte viel Zeit beim Anlegen der einzelnen Aufgaben gespart werden. Durch eine gute Gruppendynamik wurden die einzelnen Features und Erklärungen ergänzt, sodass alle offenen Fragen innerhalb eines Issues gelöst wurden. Dadurch konnte ein passender Backlog entworfen werden, mit welchem die Studenten im kommenden Semester weiterarbeiten können.
 
 # Gesamteindruck
