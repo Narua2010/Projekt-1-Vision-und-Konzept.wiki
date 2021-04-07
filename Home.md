@@ -15,15 +15,15 @@ Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
 ## ToDos
 
-- [x] Sprint Tag 1
-- [ ] Sprint Tag 2
-- [x] Sprint Tag 3
-- [ ] Sprint Tag 4
-- [ ] Prozessprotokoll + Retrospektive
-- [ ] Backlog für Projekt II
+- [x] Sprint Tag 1 (Mirobild nochmal aktualisieren)
+- [x] Sprint Tag 2 (User-Test-Flows etwas mehr Text)
+- [x] Sprint Tag 3 
+- [x] Sprint Tag 4
+- [ ] Prozessprotokoll + Retrospektive (Phase 3: Nutzertests + Erkenntnisgewinn & Backlog (Vorlage + Gherkin Sytax) ergänzen)
+- [x] Backlog für Projekt II
+- [x] Proof-of-Concept erstellen
+- [ ] Abschlusspräsentation (nicht direkt sondern als eigene Seite wo wir dann die einzelnen Files (Aufnahme + PDF Export) verlinken)
 - [ ] Konzept/Projektdokumentation (hier im Wiki)
-- [ ] Proof-of-Concept erstellen
-- [ ] Abschlusspräsentation
 
 ## Design Sprints
 
