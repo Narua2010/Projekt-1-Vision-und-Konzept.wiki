@@ -14,6 +14,7 @@
 
 * Nutzertests
   * [Leitfaden](Leitfaden-Nutzertests)
+  * [Auswertung und Ergebnisse](Sprint-Day-4)
 
 * Sonstiges
   * [Datenstrukturen LCA](Datenstrukturen)
