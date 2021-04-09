@@ -45,17 +45,6 @@ Decider: [Patrick Albus](https://github.com/Narua2010)
 Documentory: [Pascal Schorde](https://github.com/p2sk)  
 Coden/Scribbeln: [Javad Alamdar](https://github.com/javadalam)
 
-## ToDos
-
-- [x] Sprint Tag 1 (Mirobild nochmal aktualisieren)
-- [x] Sprint Tag 2 (User-Test-Flows etwas mehr Text)
-- [x] Sprint Tag 3 
-- [x] Sprint Tag 4
-- [ ] Prozessprotokoll + Retrospektive (Phase 3: Nutzertests + Erkenntnisgewinn & Backlog (Vorlage + Gherkin Sytax) ergänzen)
-- [x] Backlog für Projekt II
-- [x] Proof-of-Concept erstellen
-- [ ] Abschlusspräsentation (nicht direkt sondern als eigene Seite wo wir dann die einzelnen Files (Aufnahme + PDF Export) verlinken)
-- [ ] Konzept/Projektdokumentation (hier im Wiki)
 
 ## Design Sprints
 
