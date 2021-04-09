@@ -26,15 +26,14 @@ Diesem Ziel sollten sich die Projektbeteiligten im _Projekt 2 - Entwicklung_ wei
 
 ## Projekt 2 - Entwicklung
 
-Für die Erreichung des Ziels wurde ein [Backlog](../projects/3) mit den zur Entwicklung benötigten Aufgaben erstellt. Diese 
-
-
-### Herausforderungen
-
-Für die Entwicklung des Konzepts stehen die Studieren sich technischen und visuellen Herausforderungen gegebenüber, die aus unserer Sicht eng verwoben sind.
+Für die Entwicklung des Konzepts stehen die Studieren sich technischen und visuellen Herausforderungen gegebenüber, die aus unserer Sicht eng verwoben sind. Dazu sind insbesondere die folgenden Fragen zu kären und entsprechend umzusetzen:
 
 * Wie können viele Aufnahmen gleichzeitig im Bezug des Originals angezeigt, sich in ihnen bewegt und gezoomt werden?
+* Wie pixelgenau müssen die Aufnahmen zusammen passen?
+* Inwieweit müssen und können Aufnahmen algorithmisch bezüglich unterschiedlicher Seitenverhältnisse angeglichen werden?
+* Sind mögliche Anpassungen auch im Browser zu realsieren oder benötigt es eine Aufbereitung der Daten/Aufnahmen?
 
+Das [Backlog](../projects/3) gibt Ihnen einen Gesamtblick der Aufgaben im Sommersemester.
 
 
 <!--
