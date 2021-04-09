@@ -19,6 +19,8 @@
   * [Datenstrukturen LCA](Datenstrukturen)
   * [Ideensammlung](Ideensammlung)
   * [Prozessprotokoll/Reflexion](Prozessprotokoll-Reflexion)
+  * [Abschlusspräsentation Video + Slides](Abschlusspräsentation)
+ 
 
 * Externe Links
   * [Miro-Board](https://miro.com/app/board/o9J_kgM1N9U=/)
