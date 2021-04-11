@@ -87,7 +87,7 @@ Die aus den Nutzerinterviews gesammelten Erkenntnisse werden in der folgenden Ta
 
 Grundsätzlich gab es zu den eingesetzten Icons wenig direktes Feedback. Unsere Annahmen erhielten wir aus den Beobachtungen der Probanden während diese mit dem Prototypen interagierten und ihre Gedanken laut aussprachen.
 
-Während der Interviews wurde deutlich, dass einige der gewählten Icons nicht die erwarteten mentalen Modelle der Probanden entsprachen. Im ersten Prototypen wurde das Icon (Galerie/Layers) der Bildergalerien geändert, da das zunächst benutzte, die Probanden eher mit der Konfiguration der Schichten verbant. Das daraufhin gewählte Icon (Haus) war in den Tests verständlicher.
+Während der Interviews wurde deutlich, dass einige der gewählten Icons nicht die erwarteten mentalen Modelle der Probanden entsprachen. Im ersten Prototypen wurde das Icon (Galerie/Layers) der Bildergalerien geändert, da das zunächst benutzte, die Probanden eher mit der Konfiguration der Schichten verbanden. Das daraufhin gewählte Icon (Haus) war in den Tests verständlicher.
 
 Es sollte bei der Umsetzung darauf geachtet werden, alle Icons ihrer Funktion entsprechen verständlich auszuwählen und mit Tooltips zu unterstützen. Alternativ wäre zu überlegen, gar keine Icons einzusetzen, sondern die Funktionen textuelle zu beschreiben. Weitere Möglichkeiten der Auswahl wären denkbar (z. B. die Navigation zurück durch die Browser eigenen Schaltflächen).
 
@@ -116,10 +116,6 @@ Als zentrales Element für die Konfiguration des Bildvergleiches wurde ein Inter
 Mit dem Konfigurator sollen die verschiedene Aufnahmen als Ebenen ein- bzw. ausgeblendet. Außerdem soll hierüber die Reihenfolge der Ebenen vertauscht werden. Das ein- bzw. ausblenden war teilweise unverständlich, teilweise eindeutig. Zudem wurde die Frage gestellt, wie nützlich der Bildvergleich mit mehr als drei Schichten sein kann (ab der dritten Schichten wird min. eine Schicht immer verdeckt). Es sollte hier bezogen auf das Feedback der anderen WTW Gruppe, sich mit dem Blendmode der Transparenz auseinanderngesetzt werden. In diesem Zusammenhang konnte nicht klar geklärt werden, ob weitere Blendmodes sinnvoll für den Bildvergleich eingesetzt werden können bzw. sollten. Herrn Görres verortet diese Option im Printbereich.
 
 Abschließend wird konstantiert, dass die Möglichkeit verschiedene Einstellungen im Bildvergleich vornehmen zu können wünschenswert ist. Ob dies allerdings durch ein zentrales Element, wie den Konfigurator, zu realisieren ist kann in Frage gestellt werden. Für das Projekt 2 ist demnach zu überlegen, ob alternative Elemente die verschiedenen Funktionen bereitstellen können. Jedenfalls kann eine Konfiguration als Alleinstellungsmerkmal identifiziert und sollte weiterhin beibehalten werden.
- 
-### Sonstiges
-
-Teilweise wurde umfangreiches und wertvolles sonstoges Feedback geben und wird für die weitere Betrachtung hier mit aufgenommen und soll dem folgenden Team als zusätzlich Perspektive dienen.
 
 ## Auswertung der einzelnen Nutzertests
 
