@@ -158,8 +158,6 @@ Im Bereich **Use** findet die Interaktion mit dem Produk statt. Verschiedene Weg
 
 Zum Schluss erreicht der Nutzer dann das Ziel, eine neue Erkenntnis gewonnen zu haben.
 
-> @todo Exemplarisches Vorgehen einmal durchspielen
-
 ---
 
 ## Teil 5 - 6.1.21 | 11-13 Uhr
